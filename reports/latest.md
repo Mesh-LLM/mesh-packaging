@@ -1,6 +1,6 @@
 # CI timing history
 
-933 recorded attempts. 5302 separate job cohorts. 33 cohorts have a regression signal.
+943 recorded attempts. 5360 separate job cohorts. 33 cohorts have a regression signal.
 
 Signals require at least 5 known samples in each window and a 20% median increase. Queue and execution are evaluated separately. These are observations across different commits, not proof of a cause.
 
@@ -49,25 +49,25 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 
 | Repository / workflow | Attempt | Result | Attempt elapsed | Job execution sum | Rerun delay | Observed run artifact bytes |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Mesh-LLM/mesh-llm / PR · Quality | [45746116498/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45746116498/attempts/1) | cancelled | 117s | unknown | unknown | 541257 |
-| Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [45749988763/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45749988763/attempts/1) | success | 127s | 849s | unknown | 1284798 |
-| Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [45752261497/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45752261497/attempts/1) | success | 129s | 827s | unknown | 1284817 |
-| Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [45754802948/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45754802948/attempts/1) | success | 127s | 833s | unknown | 1284776 |
-| Mesh-LLM/mesh-llm / PR · Quality | [45911234275/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45911234275/attempts/1) | cancelled | 13s | 11s | unknown | 0 |
-| Mesh-LLM/mesh-llm / PR · macOS | [45911234371/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45911234371/attempts/1) | success | 46s | 36s | unknown | 0 |
-| Mesh-LLM/mesh-llm / PR · Windows | [45911234375/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45911234375/attempts/1) | failure | 1667s | 1653s | unknown | 693894 |
-| Mesh-LLM/mesh-llm / PR · Linux | [45911234468/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45911234468/attempts/1) | success | 2535s | 8566s | unknown | 573808508 |
-| Mesh-LLM/mesh-llm / PR · Quality | [45911248890/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45911248890/attempts/1) | success | 2504s | 4350s | unknown | 590763 |
-| Mesh-LLM/mesh-llm / PR · Quality | [45916077669/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45916077669/attempts/1) | cancelled | 11s | 7s | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Windows | [45916077697/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45916077697/attempts/1) | success | 2461s | 2444s | unknown | 693893 |
 | Mesh-LLM/mesh-llm / PR · macOS | [45916077926/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45916077926/attempts/1) | success | 41s | 36s | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Linux | [45916077976/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45916077976/attempts/1) | success | 2067s | 7792s | unknown | 573801992 |
 | Mesh-LLM/mesh-llm / PR · Quality | [45916088586/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45916088586/attempts/1) | success | 2548s | 4311s | unknown | 590845 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [45964104306/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45964104306/attempts/1) | success | 137s | 821s | unknown | 1284802 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [45967250836/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45967250836/attempts/1) | success | 129s | 808s | unknown | 1284751 |
+| Mesh-LLM/mesh-llm / PR · Quality | [45976434095/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976434095/attempts/1) | failure | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [45978518857/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45978518857/attempts/1) | success | 129s | 837s | unknown | 1284805 |
+| Mesh-LLM/mesh-llm / PR · Quality | [45982926910/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45982926910/attempts/1) | cancelled | 129s | unknown | unknown | 0 |
+| Mesh-LLM/mesh-llm / PR · Windows | [45982926912/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45982926912/attempts/1) | success | 2590s | 2575s | unknown | 0 |
+| Mesh-LLM/mesh-llm / PR · macOS | [45982926931/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45982926931/attempts/1) | success | 33s | 29s | unknown | 0 |
+| Mesh-LLM/mesh-llm / PR · Linux | [45982927150/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45982927150/attempts/1) | success | 1780s | 5564s | unknown | 407043944 |
+| Mesh-LLM/mesh-llm / PR · Quality | [45983210419/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45983210419/attempts/1) | success | 2593s | 3534s | unknown | 1237 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [45987682798/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45987682798/attempts/1) | cancelled | 112s | unknown | unknown | 1284031 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [45987912387/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45987912387/attempts/1) | success | 149s | 768s | unknown | 1284794 |
+| Mesh-LLM/mesh-llm / PR · Quality | [46000113776/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000113776/attempts/1) | action_required | unknown | unknown | unknown | 0 |
+| Mesh-LLM/mesh-llm / PR · Windows | [46000113845/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000113845/attempts/1) | action_required | unknown | unknown | unknown | 0 |
+| Mesh-LLM/mesh-llm / PR · macOS | [46000113881/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000113881/attempts/1) | action_required | unknown | unknown | unknown | 0 |
+| Mesh-LLM/mesh-llm / PR · Linux | [46000114402/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000114402/attempts/1) | action_required | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Quality | [46000466483/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000466483/attempts/1) | action_required | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Quality | [46046341332/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46046341332/attempts/1) | action_required | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Windows | [46046341424/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46046341424/attempts/1) | action_required | unknown | unknown | unknown | 0 |
@@ -84,12 +84,6 @@ Job execution sums include overlapping jobs and are not wall-clock durations. Ar
 
 ## Recent failures and cancellations
 
-- [Mesh-LLM/mesh-llm 45317039169/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45317039169/attempts/1): action_required.
-- [Mesh-LLM/mesh-llm 45317878788/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45317878788/attempts/1): action_required.
-- [Mesh-LLM/mesh-llm 45317878879/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45317878879/attempts/1): action_required.
-- [Mesh-LLM/mesh-llm 45317878893/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45317878893/attempts/1): action_required.
-- [Mesh-LLM/mesh-llm 45317879096/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45317879096/attempts/1): action_required.
-- [Mesh-LLM/mesh-llm 45526818246/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45526818246/attempts/1): cancelled.
 - [Mesh-LLM/mesh-llm 45530441114/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45530441114/attempts/1): cancelled.
 - [Mesh-LLM/mesh-llm 45530464153/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45530464153/attempts/1): cancelled.
 - [Mesh-LLM/mesh-llm 45530657322/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45530657322/attempts/1): cancelled.
@@ -116,7 +110,13 @@ Job execution sums include overlapping jobs and are not wall-clock durations. Ar
   - Windows / CI / Windows: Enforce Windows result.
   - PR / Windows: Enforce Windows result.
 - [Mesh-LLM/mesh-llm 45916077669/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45916077669/attempts/1): cancelled.
+- [Mesh-LLM/mesh-llm 45976434095/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976434095/attempts/1): failure.
+- [Mesh-LLM/mesh-llm 45982926910/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45982926910/attempts/1): cancelled.
 - [Mesh-LLM/mesh-llm-runner-images 45987682798/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45987682798/attempts/1): cancelled.
+- [Mesh-LLM/mesh-llm 46000113776/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000113776/attempts/1): action_required.
+- [Mesh-LLM/mesh-llm 46000113845/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000113845/attempts/1): action_required.
+- [Mesh-LLM/mesh-llm 46000113881/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000113881/attempts/1): action_required.
+- [Mesh-LLM/mesh-llm 46000114402/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000114402/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 46000466483/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000466483/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 46046341332/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46046341332/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 46046341424/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46046341424/attempts/1): action_required.

@@ -1,0 +1,1989 @@
+{
+  "artifacts": {
+    "aggregation": "cumulative_observed_artifact_ids",
+    "bytes": 1237,
+    "currently_listed_bytes": 1237,
+    "items": [
+      {
+        "created_at": "2026-11-27T10:41:08.000Z",
+        "expired": false,
+        "expires_at": "2026-12-11T10:41:08.000Z",
+        "id": 15190004597,
+        "listed_in_latest_response": true,
+        "name": "sccache-ci-quality-clippy-batch-0-1",
+        "size_in_bytes": 412
+      },
+      {
+        "created_at": "2026-11-27T10:40:35.000Z",
+        "expired": false,
+        "expires_at": "2026-12-11T10:40:34.000Z",
+        "id": 15190740936,
+        "listed_in_latest_response": true,
+        "name": "sccache-ci-quality-clippy-batch-2-1",
+        "size_in_bytes": 413
+      },
+      {
+        "created_at": "2026-11-27T10:41:51.000Z",
+        "expired": false,
+        "expires_at": "2026-12-11T10:41:51.000Z",
+        "id": 15190781181,
+        "listed_in_latest_response": true,
+        "name": "sccache-ci-quality-clippy-batch-1-1",
+        "size_in_bytes": 412
+      }
+    ],
+    "scope": "run_not_attempt"
+  },
+  "attempt_started_at": "2026-11-27T10:34:15.000Z",
+  "branch": "fix/plan-context-within-safety-margin",
+  "conclusion": "success",
+  "created_at": "2026-11-27T10:34:15.000Z",
+  "event": "pull_request",
+  "head_sha": "59e975650e8daaf1223c969063d15b1f68058891",
+  "jobs": [
+    {
+      "completed_at": "2026-11-27T10:34:59.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T10:34:24.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 32,
+      "id": 140452168985,
+      "name": "Plan quality",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000562952",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:34:27.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T10:34:29.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T10:34:28.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:34:42.000Z",
+          "conclusion": "success",
+          "execution_seconds": 12,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-27T10:34:30.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:34:43.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Validate immutable PR identity",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T10:34:42.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:34:54.000Z",
+          "conclusion": "success",
+          "execution_seconds": 11,
+          "name": "Compute changed files and affected crates",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-27T10:34:43.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:34:54.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Bound planner change input",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-27T10:34:54.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:34:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Build canonical plan",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-27T10:34:54.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:34:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Build canonical plan",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-27T10:34:55.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:34:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Compute changed files and affected crates",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-27T10:34:55.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:34:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-11-27T10:34:55.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:34:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-11-27T10:34:55.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T10:35:39.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T10:35:00.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 38,
+      "id": 140452455483,
+      "name": "Quality / Candidate source consistency",
+      "queue_seconds": 1,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000562956",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:35:01.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T10:35:03.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:02.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 7,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:03.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 12,
+          "name": "Run ./.github/actions/prepare-automation",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Check CI crate-list drift",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:22.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Check publish crate-chain drift",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 13,
+          "name": "Check release targets and embedded client dependency purity",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Check process environment mutation ownership",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:38.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run ./.github/actions/prepare-automation",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:38.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:38.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:38.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T10:35:11.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T10:35:00.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 10,
+      "id": 140452455485,
+      "name": "Quality / Freeze protected automation source",
+      "queue_seconds": 1,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000562957",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:35:01.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T10:35:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:02.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:09.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:04.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Freeze the protected commit",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:09.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:10.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T10:35:00.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-27T10:35:00.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 140452458397,
+      "name": "Quality / Runner and cache contracts",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:35:00.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-27T10:36:07.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T10:35:11.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 53,
+      "id": 140452552309,
+      "name": "Quality / Protected linux x64 automation / Protected automation (linux-x64)",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000562959",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:35:14.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T10:35:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:15.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:18.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Admit native protected executor",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:17.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 12,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:18.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:35:31.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Freeze protected automation source",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:30.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 33,
+          "name": "Produce immutable protected automation",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-27T10:35:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Produce immutable protected automation",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:04.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:04.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:04.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T10:36:17.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T10:36:08.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 8,
+      "id": 140453009597,
+      "name": "Quality / Quality / Select quality runner",
+      "queue_seconds": 1,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000562964",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:36:09.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T10:36:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:15.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:15.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Select provider for the semantic quality role",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:15.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:15.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Select provider for the protected authority sentinel",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:15.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:15.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Freeze protected authority automation source",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:15.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:15.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Admit protected hosted artifact service origin",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:15.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:15.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Publish protected authority automation",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:15.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:15.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:15.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:15.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:15.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T10:36:44.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T10:36:17.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 25,
+      "id": 140453086012,
+      "name": "Quality / Quality / Rust format",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000562966",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:36:19.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T10:36:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:20.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:22.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:22.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run dtolnay/rust-toolchain@4360b52568e2003a75bf9bc1d59f33a8e3fc893c",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:42.000Z",
+          "conclusion": "success",
+          "execution_seconds": 15,
+          "name": "Check formatting",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:42.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:42.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:42.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:42.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T11:00:13.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T10:36:17.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 1434,
+      "id": 140453086085,
+      "name": "Quality / Quality / CI contracts",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000562967",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:36:19.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T10:36:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:19.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:23.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:31.000Z",
+          "conclusion": "success",
+          "execution_seconds": 8,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:23.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:31.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run mozilla-actions/sccache-action@fc920bf0ec8de6ee65d409111f7ec508035751ba",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:32.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run ./.github/actions/configure-sccache-gha",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:49.000Z",
+          "conclusion": "success",
+          "execution_seconds": 77,
+          "name": "Run ./.github/actions/install-actionlint",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:32.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:49.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run taiki-e/install-action@3d23c1bbdafe696dfccad2664945a04f47d03dc3",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:49.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Validate GitHub Actions",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:49.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Prepare Node for required automation fixtures",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:51.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Admit in-tree Python SDK source",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:55.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:57.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Prepare external Python research contract source",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:55.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:00:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1333,
+          "name": "Test CI, packaging, and SDK contracts",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:57.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:00:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Prepare external Python research contract source",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-11-27T11:00:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:00:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Prepare Node for required automation fixtures",
+          "number": 22,
+          "phase": null,
+          "started_at": "2026-11-27T11:00:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:00:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run mozilla-actions/sccache-action@fc920bf0ec8de6ee65d409111f7ec508035751ba",
+          "number": 23,
+          "phase": null,
+          "started_at": "2026-11-27T11:00:11.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:00:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 24,
+          "phase": null,
+          "started_at": "2026-11-27T11:00:11.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:00:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 25,
+          "phase": null,
+          "started_at": "2026-11-27T11:00:11.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T10:36:39.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T10:36:17.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 19,
+      "id": 140453086118,
+      "name": "Quality / Quality / Unused dependency check",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000562968",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:36:20.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T10:36:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:21.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:24.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:33.000Z",
+          "conclusion": "success",
+          "execution_seconds": 8,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:33.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run taiki-e/install-action@26e9283f268b880168bdbd2c545dfcd60ec2c6ab",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:33.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Flag unused dependencies",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:33.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:36.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:36:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:36.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T10:40:39.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T10:36:17.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 260,
+      "id": 140453086143,
+      "name": "Quality / Quality / Rust Clippy (batch-2)",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000562965",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:36:19.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T10:36:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:20.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 58,
+          "name": "Initialize containers",
+          "number": 2,
+          "phase": "container_setup",
+          "started_at": "2026-11-27T10:36:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:23.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 7,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:23.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:33.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Verify prebuilt CI environment",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:30.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:57.000Z",
+          "conclusion": "success",
+          "execution_seconds": 24,
+          "name": "Run ./.github/actions/restore-sccache-seed",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:33.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run ./.github/actions/configure-sccache-gha",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:57.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve protected Clippy package names",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:58.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:37:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve planned batch crates against the checked-out workspace",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:58.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:39:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 110,
+          "name": "Run one Clippy invocation for the batch",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-27T10:37:58.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:40:35.000Z",
+          "conclusion": "success",
+          "execution_seconds": 47,
+          "name": "Capture Clippy cache evidence",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-27T10:39:48.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:40:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-11-27T10:40:35.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:40:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Stop containers",
+          "number": 22,
+          "phase": null,
+          "started_at": "2026-11-27T10:40:36.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:40:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 23,
+          "phase": null,
+          "started_at": "2026-11-27T10:40:36.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T10:41:54.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T10:36:17.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 335,
+      "id": 140453086217,
+      "name": "Quality / Quality / Rust Clippy (batch-1)",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000562969",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:36:19.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T10:36:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:20.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:01.000Z",
+          "conclusion": "success",
+          "execution_seconds": 96,
+          "name": "Initialize containers",
+          "number": 2,
+          "phase": "container_setup",
+          "started_at": "2026-11-27T10:36:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:01.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:01.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:01.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Verify prebuilt CI environment",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:06.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:20.000Z",
+          "conclusion": "success",
+          "execution_seconds": 10,
+          "name": "Run ./.github/actions/restore-sccache-seed",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:20.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run ./.github/actions/configure-sccache-gha",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:20.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:20.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve protected Clippy package names",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:20.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:20.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve planned batch crates against the checked-out workspace",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:20.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:40:57.000Z",
+          "conclusion": "success",
+          "execution_seconds": 157,
+          "name": "Run one Clippy invocation for the batch",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:20.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:41:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 54,
+          "name": "Capture Clippy cache evidence",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-27T10:40:57.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:41:52.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-11-27T10:41:51.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:41:52.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Stop containers",
+          "number": 22,
+          "phase": null,
+          "started_at": "2026-11-27T10:41:52.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:41:52.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 23,
+          "phase": null,
+          "started_at": "2026-11-27T10:41:52.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T10:41:11.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T10:36:17.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 292,
+      "id": 140453086285,
+      "name": "Quality / Quality / Rust Clippy (batch-0)",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000562970",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:36:19.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T10:36:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T10:36:20.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 118,
+          "name": "Initialize containers",
+          "number": 2,
+          "phase": "container_setup",
+          "started_at": "2026-11-27T10:36:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:23.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:23.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:31.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Verify prebuilt CI environment",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:42.000Z",
+          "conclusion": "success",
+          "execution_seconds": 11,
+          "name": "Run ./.github/actions/restore-sccache-seed",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:43.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run ./.github/actions/configure-sccache-gha",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:42.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:43.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve protected Clippy package names",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:43.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:38:43.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve planned batch crates against the checked-out workspace",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:43.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:40:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 98,
+          "name": "Run one Clippy invocation for the batch",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-27T10:38:43.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:41:08.000Z",
+          "conclusion": "success",
+          "execution_seconds": 47,
+          "name": "Capture Clippy cache evidence",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-27T10:40:21.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:41:09.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-11-27T10:41:08.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:41:09.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Stop containers",
+          "number": 22,
+          "phase": null,
+          "started_at": "2026-11-27T10:41:09.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T10:41:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Complete job",
+          "number": 23,
+          "phase": null,
+          "started_at": "2026-11-27T10:41:09.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T10:36:17.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-27T10:36:18.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 140453088311,
+      "name": "Quality / Quality / Depot PR authority sentinel",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": null,
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:36:18.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-27T10:36:17.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-27T10:36:18.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 140453088851,
+      "name": "Quality / Quality / CLI inventory freshness",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": null,
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T10:36:18.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-27T11:16:58.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T11:00:13.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 1003,
+      "id": 140464402338,
+      "name": "Quality / Quality / Standalone Skippy C++ API and Rust bridge",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000562988",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T11:00:15.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T11:00:19.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T11:00:16.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 111,
+          "name": "Initialize containers",
+          "number": 2,
+          "phase": "container_setup",
+          "started_at": "2026-11-27T11:00:19.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:14.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:14.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Admit standalone API source",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:14.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:16.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Verify C++ API toolchain",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:14.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:16.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run ./.github/actions/configure-sccache-gha",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:16.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Restore protected model-resolution automation",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:16.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Select API fixture cadence",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:17.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:19.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Restore BERT embedding fixture",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:17.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Restore reranking fixture",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:19.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Restore causal stage-chain fixture",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:21.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 27,
+          "name": "Prepare branch-local patched native source",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:23.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:02:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 8,
+          "name": "Check C++ API formatting",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:50.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:06:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 206,
+          "name": "Compile every C++ API target",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-11-27T11:02:58.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:06:37.000Z",
+          "conclusion": "success",
+          "execution_seconds": 13,
+          "name": "Verify a real three-stage causal pipeline",
+          "number": 16,
+          "phase": null,
+          "started_at": "2026-11-27T11:06:24.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:07:35.000Z",
+          "conclusion": "success",
+          "execution_seconds": 58,
+          "name": "Run the complete C++ API suite",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-11-27T11:06:37.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:08:33.000Z",
+          "conclusion": "success",
+          "execution_seconds": 58,
+          "name": "Run API address and undefined-behavior sanitizers and corpus replay",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-11-27T11:07:35.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:11:42.000Z",
+          "conclusion": "success",
+          "execution_seconds": 189,
+          "name": "Check standalone Rust formatting and Clippy",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-11-27T11:08:33.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:12:42.000Z",
+          "conclusion": "success",
+          "execution_seconds": 60,
+          "name": "Run every Rust bridge test with required real models",
+          "number": 20,
+          "phase": null,
+          "started_at": "2026-11-27T11:11:42.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:13:19.000Z",
+          "conclusion": "success",
+          "execution_seconds": 37,
+          "name": "Run an external Rust consumer without Cargo loader paths",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-11-27T11:12:42.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:14:09.000Z",
+          "conclusion": "success",
+          "execution_seconds": 50,
+          "name": "Build and exercise the C++ boundary lint plugin",
+          "number": 22,
+          "phase": null,
+          "started_at": "2026-11-27T11:13:19.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:16:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 166,
+          "name": "Run every configured C++ and Rust-bridge boundary lint",
+          "number": 23,
+          "phase": null,
+          "started_at": "2026-11-27T11:14:09.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:16:56.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Retain native test diagnostics",
+          "number": 24,
+          "phase": null,
+          "started_at": "2026-11-27T11:16:55.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:16:57.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 47,
+          "phase": null,
+          "started_at": "2026-11-27T11:16:56.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:16:57.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Stop containers",
+          "number": 48,
+          "phase": null,
+          "started_at": "2026-11-27T11:16:57.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:16:57.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 49,
+          "phase": null,
+          "started_at": "2026-11-27T11:16:57.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T11:17:24.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T11:16:59.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 23,
+      "id": 140472359790,
+      "name": "Quality / CI / Quality",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000563049",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T11:17:01.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T11:17:02.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T11:17:02.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:17:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 11,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-27T11:17:02.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:17:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 8,
+          "name": "Run ./.github/actions/prepare-ci-controller",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T11:17:13.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:17:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Guard PR llama.cpp upstream pin monotonicity",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-27T11:17:21.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:17:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Validate planned quality jobs",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-27T11:17:21.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:17:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run ./.github/actions/report-ci-lane",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-27T11:17:21.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:17:21.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Enforce quality result",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-27T11:17:21.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:17:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-11-27T11:17:21.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:17:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-11-27T11:17:22.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-27T11:17:28.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-27T11:17:24.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 2,
+      "id": 140472558338,
+      "name": "PR / Quality",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000563054",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-27T11:17:26.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-27T11:17:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-27T11:17:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:17:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Enforce quality result",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-27T11:17:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-27T11:17:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-27T11:17:27.000Z"
+        }
+      ]
+    }
+  ],
+  "repository": "Mesh-LLM/mesh-llm",
+  "run_attempt": 1,
+  "run_id": 45983210419,
+  "schema_version": 1,
+  "status": "completed",
+  "timing": {
+    "attempt_elapsed_seconds": 2593,
+    "execution_span_seconds": 2581,
+    "first_job_delay_seconds": 12,
+    "job_execution_seconds": 3534,
+    "rerun_delay_seconds": null
+  },
+  "updated_at": "2026-11-27T11:17:29.000Z",
+  "url": "https://github.com/Mesh-LLM/mesh-llm/actions/runs/45983210419/attempts/1",
+  "workflow": {
+    "id": 276565378,
+    "name": "PR · Quality",
+    "path": ".github/workflows/pr_quality.yml"
+  }
+}
