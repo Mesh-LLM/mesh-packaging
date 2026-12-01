@@ -1,6 +1,6 @@
 # CI timing history
 
-954 recorded attempts. 5429 separate job cohorts. 42 cohorts have a regression signal.
+966 recorded attempts. 5464 separate job cohorts. 42 cohorts have a regression signal.
 
 Signals require at least 5 known samples in each window and a 20% median increase. Queue and execution are evaluated separately. These are observations across different commits, not proof of a cause.
 
@@ -59,8 +59,6 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 
 | Repository / workflow | Attempt | Result | Attempt elapsed | Job execution sum | Rerun delay | Observed run artifact bytes |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Mesh-LLM/mesh-llm / PR · Linux | [45973637527/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45973637527/attempts/1) | success | 2340s | 8578s | unknown | 407041395 |
-| Mesh-LLM/mesh-llm / PR · Windows | [45976027647/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976027647/attempts/1) | failure | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · macOS | [45976027732/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976027732/attempts/1) | failure | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Linux | [45976028036/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976028036/attempts/1) | failure | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Quality | [45976028188/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976028188/attempts/1) | failure | unknown | unknown | unknown | 0 |
@@ -88,34 +86,27 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-llm / PR · Linux | [46087189343/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46087189343/attempts/1) | failure | 508s | 670s | unknown | 16270377 |
 | Mesh-LLM/mesh-llm / PR · Quality | [46087297862/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46087297862/attempts/1) | success | 2743s | 4098s | unknown | 591202 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [46102167582/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1) | success | 439s | 5971s | unknown | 1281903 |
+| Mesh-LLM/mesh-llm / PR · Linux | [45910740703/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740703/attempts/2) | startup_failure | unknown | unknown | 172604s | 0 |
+| Mesh-LLM/mesh-llm / PR · Windows | [45910740620/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740620/attempts/2) | startup_failure | unknown | unknown | 172597s | 0 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [46353807078/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46353807078/attempts/1) | success | 616s | 5989s | unknown | 1298364 |
 
 Job execution sums include overlapping jobs and are not wall-clock durations. Artifact bytes preserve unique IDs ever observed for the whole run, including artifacts no longer listed by GitHub, and must not be summed across rerun attempts. Reused successful jobs are excluded from rerun execution. Attempt elapsed includes queueing and gaps between jobs.
 
 ## Recent failures and cancellations
 
-- [Mesh-LLM/mesh-llm 45533952507/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45533952507/attempts/1): cancelled.
-- [Mesh-LLM/mesh-llm 45745427863/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45745427863/attempts/1): failure.
-  - Linux / Static ABI / Static ABI input (x86_64-unknown-linux-gnu, cpu): Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16, Capture static ABI sccache evidence.
+- [Mesh-LLM/mesh-llm 45910740703/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740703/attempts/1): cancelled.
   - Linux / Console artifact / Build immutable console UI: Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16.
-  - Linux / CI / Linux: Enforce Linux result.
-  - PR / Linux: Enforce Linux result.
-- [Mesh-LLM/mesh-llm 45745588433/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45745588433/attempts/1): cancelled.
-- [Mesh-LLM/mesh-llm 45745893599/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45745893599/attempts/1): cancelled.
-- [Mesh-LLM/mesh-llm 45746015545/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45746015545/attempts/1): cancelled.
-- [Mesh-LLM/mesh-llm 45746015665/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45746015665/attempts/1): failure.
-  - Linux / Console artifact / Build immutable console UI: Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16.
-  - Linux / Static ABI / Static ABI input (x86_64-unknown-linux-gnu, cpu): Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16, Capture static ABI sccache evidence.
-  - Linux / CI / Linux: Enforce Linux result.
-  - PR / Linux: Enforce Linux result.
-- [Mesh-LLM/mesh-llm 45746024946/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45746024946/attempts/1): cancelled.
-- [Mesh-LLM/mesh-llm 45746116498/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45746116498/attempts/1): cancelled.
 - [Mesh-LLM/mesh-llm 45911234275/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45911234275/attempts/1): cancelled.
 - [Mesh-LLM/mesh-llm 45911234375/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45911234375/attempts/1): failure.
   - Windows / Windows checks / Platform checks (windows-unit): Run Windows unit tests.
   - Windows / CI / Windows: Enforce Windows result.
   - PR / Windows: Enforce Windows result.
 - [Mesh-LLM/mesh-llm 45916077669/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45916077669/attempts/1): cancelled.
+- [Mesh-LLM/mesh-llm 45965044923/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965044923/attempts/1): action_required.
+- [Mesh-LLM/mesh-llm 45965044931/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965044931/attempts/1): action_required.
+- [Mesh-LLM/mesh-llm 45965044970/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965044970/attempts/1): action_required.
+- [Mesh-LLM/mesh-llm 45965045435/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965045435/attempts/1): action_required.
+- [Mesh-LLM/mesh-llm 45965329113/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965329113/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 45976027647/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976027647/attempts/1): failure.
 - [Mesh-LLM/mesh-llm 45976027732/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976027732/attempts/1): failure.
 - [Mesh-LLM/mesh-llm 45976028036/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976028036/attempts/1): failure.
@@ -146,6 +137,8 @@ Job execution sums include overlapping jobs and are not wall-clock durations. Ar
   - Linux / Native Linux vulkan runtime / Select Linux native runner: Select provider for the native runtime role.
   - Linux / CI / Linux: Enforce Linux result.
   - PR / Linux: Enforce Linux result.
+- [Mesh-LLM/mesh-llm 45910740703/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740703/attempts/2): startup_failure.
+- [Mesh-LLM/mesh-llm 45910740620/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740620/attempts/2): startup_failure.
 
 ## Optional runner image producer evidence
 
