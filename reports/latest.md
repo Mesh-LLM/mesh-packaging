@@ -1,6 +1,6 @@
 # CI timing history
 
-966 recorded attempts. 5464 separate job cohorts. 42 cohorts have a regression signal.
+977 recorded attempts. 5502 separate job cohorts. 42 cohorts have a regression signal.
 
 Signals require at least 5 known samples in each window and a 20% median increase. Queue and execution are evaluated separately. These are observations across different commits, not proof of a cause.
 
@@ -59,7 +59,6 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 
 | Repository / workflow | Attempt | Result | Attempt elapsed | Job execution sum | Rerun delay | Observed run artifact bytes |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Mesh-LLM/mesh-llm / PR · macOS | [45976027732/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976027732/attempts/1) | failure | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Linux | [45976028036/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976028036/attempts/1) | failure | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Quality | [45976028188/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976028188/attempts/1) | failure | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Quality | [45976434095/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976434095/attempts/1) | failure | unknown | unknown | unknown | 0 |
@@ -86,6 +85,7 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-llm / PR · Linux | [46087189343/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46087189343/attempts/1) | failure | 508s | 670s | unknown | 16270377 |
 | Mesh-LLM/mesh-llm / PR · Quality | [46087297862/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46087297862/attempts/1) | success | 2743s | 4098s | unknown | 591202 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [46102167582/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1) | success | 439s | 5971s | unknown | 1281903 |
+| Mesh-LLM/mesh-llm / PR · Quality | [45910740460/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740460/attempts/2) | startup_failure | unknown | unknown | 172544s | 0 |
 | Mesh-LLM/mesh-llm / PR · Linux | [45910740703/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740703/attempts/2) | startup_failure | unknown | unknown | 172604s | 0 |
 | Mesh-LLM/mesh-llm / PR · Windows | [45910740620/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740620/attempts/2) | startup_failure | unknown | unknown | 172597s | 0 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [46353807078/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46353807078/attempts/1) | success | 616s | 5989s | unknown | 1298364 |
@@ -94,8 +94,6 @@ Job execution sums include overlapping jobs and are not wall-clock durations. Ar
 
 ## Recent failures and cancellations
 
-- [Mesh-LLM/mesh-llm 45910740703/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740703/attempts/1): cancelled.
-  - Linux / Console artifact / Build immutable console UI: Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16.
 - [Mesh-LLM/mesh-llm 45911234275/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45911234275/attempts/1): cancelled.
 - [Mesh-LLM/mesh-llm 45911234375/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45911234375/attempts/1): failure.
   - Windows / Windows checks / Platform checks (windows-unit): Run Windows unit tests.
@@ -137,6 +135,7 @@ Job execution sums include overlapping jobs and are not wall-clock durations. Ar
   - Linux / Native Linux vulkan runtime / Select Linux native runner: Select provider for the native runtime role.
   - Linux / CI / Linux: Enforce Linux result.
   - PR / Linux: Enforce Linux result.
+- [Mesh-LLM/mesh-llm 45910740460/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740460/attempts/2): startup_failure.
 - [Mesh-LLM/mesh-llm 45910740703/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740703/attempts/2): startup_failure.
 - [Mesh-LLM/mesh-llm 45910740620/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740620/attempts/2): startup_failure.
 
