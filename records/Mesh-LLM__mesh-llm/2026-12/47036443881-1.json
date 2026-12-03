@@ -1,0 +1,2915 @@
+{
+  "artifacts": {
+    "aggregation": "cumulative_observed_artifact_ids",
+    "bytes": 824163750,
+    "currently_listed_bytes": 824163750,
+    "items": [
+      {
+        "created_at": "2026-12-03T05:14:38.000Z",
+        "expired": false,
+        "expires_at": "2027-03-03T04:36:00.000Z",
+        "id": 15686649157,
+        "listed_in_latest_response": true,
+        "name": "sdk-node-darwin-arm64",
+        "size_in_bytes": 33173145
+      },
+      {
+        "created_at": "2026-12-03T04:54:50.000Z",
+        "expired": false,
+        "expires_at": "2027-03-03T04:36:00.000Z",
+        "id": 15686761715,
+        "listed_in_latest_response": true,
+        "name": "sdk-node-linux-x64",
+        "size_in_bytes": 39739836
+      },
+      {
+        "created_at": "2026-12-03T04:54:48.000Z",
+        "expired": false,
+        "expires_at": "2027-03-03T04:36:00.000Z",
+        "id": 15686816775,
+        "listed_in_latest_response": true,
+        "name": "sdk-kotlin-aarch64-unknown-linux-gnu",
+        "size_in_bytes": 71570625
+      },
+      {
+        "created_at": "2026-12-03T04:54:00.000Z",
+        "expired": false,
+        "expires_at": "2027-03-03T04:36:00.000Z",
+        "id": 15687366065,
+        "listed_in_latest_response": true,
+        "name": "sdk-node-linux-arm64",
+        "size_in_bytes": 37562341
+      },
+      {
+        "created_at": "2026-12-03T04:57:06.000Z",
+        "expired": false,
+        "expires_at": "2027-03-03T04:36:00.000Z",
+        "id": 15687596214,
+        "listed_in_latest_response": true,
+        "name": "release-x86_64-unknown-linux-gnu",
+        "size_in_bytes": 165061952
+      },
+      {
+        "created_at": "2026-12-03T04:57:44.000Z",
+        "expired": false,
+        "expires_at": "2027-03-03T04:36:00.000Z",
+        "id": 15687616667,
+        "listed_in_latest_response": true,
+        "name": "release-aarch64-unknown-linux-gnu",
+        "size_in_bytes": 156307570
+      },
+      {
+        "created_at": "2026-12-03T04:53:26.000Z",
+        "expired": false,
+        "expires_at": "2027-03-03T04:36:00.000Z",
+        "id": 15688060756,
+        "listed_in_latest_response": true,
+        "name": "sdk-kotlin-x86_64-unknown-linux-gnu",
+        "size_in_bytes": 75530536
+      },
+      {
+        "created_at": "2026-12-03T05:05:05.000Z",
+        "expired": false,
+        "expires_at": "2027-03-03T04:36:00.000Z",
+        "id": 15688073283,
+        "listed_in_latest_response": true,
+        "name": "release-aarch64-apple-darwin",
+        "size_in_bytes": 144894508
+      },
+      {
+        "created_at": "2026-12-03T05:09:55.000Z",
+        "expired": false,
+        "expires_at": "2027-03-03T04:36:00.000Z",
+        "id": 15688401817,
+        "listed_in_latest_response": true,
+        "name": "sdk-node-win32-x64",
+        "size_in_bytes": 36060291
+      },
+      {
+        "created_at": "2026-12-03T05:33:30.000Z",
+        "expired": false,
+        "expires_at": "2027-03-03T04:36:00.000Z",
+        "id": 15689725955,
+        "listed_in_latest_response": true,
+        "name": "sdk-kotlin-aarch64-apple-darwin",
+        "size_in_bytes": 64262946
+      }
+    ],
+    "scope": "run_not_attempt"
+  },
+  "attempt_started_at": "2026-12-03T04:35:59.000Z",
+  "branch": "main",
+  "conclusion": "failure",
+  "created_at": "2026-12-03T04:35:59.000Z",
+  "event": "workflow_dispatch",
+  "head_sha": "74ee84e5a34c5b4454d74e6133276cfffca230c9",
+  "jobs": [
+    {
+      "completed_at": "2026-12-03T04:36:16.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:36:01.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 13,
+      "id": 144013721006,
+      "name": "Check release readiness",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000569516",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:36:03.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:36:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:36:04.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:36:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Require the trusted release ref",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:36:06.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:36:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 7,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:36:06.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:36:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Validate the version and report missing checks",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:36:13.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:36:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-12-03T04:36:13.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:36:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-12-03T04:36:13.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T04:37:54.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:36:16.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 96,
+      "id": 144013826360,
+      "name": "Prepare the release source",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000569517",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:36:18.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:36:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:36:19.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:36:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 14,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:36:22.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:36:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Reject an existing release tag",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:36:36.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:37:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 47,
+          "name": "Run ./.github/actions/setup",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:36:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:37:29.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:25.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:37:49.000Z",
+          "conclusion": "success",
+          "execution_seconds": 20,
+          "name": "Commit the version update to main",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:29.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:37:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:49.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:37:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:50.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:37:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:50.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:37:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:50.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T05:33:40.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 3341,
+      "id": 144014488652,
+      "name": "Kotlin SDK native library (aarch64-apple-darwin)",
+      "queue_seconds": 5,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "macos-15"
+        ],
+        "name": "GitHub Actions 1000569518",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:59.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:38:02.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:01.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:02.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:54.000Z",
+          "conclusion": "success",
+          "execution_seconds": 47,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:07.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:39:15.000Z",
+          "conclusion": "success",
+          "execution_seconds": 21,
+          "name": "Run scripts/release-version.sh \"$RELEASE_TAG\"",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:54.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:33:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3250,
+          "name": "Build, package and verify the native library",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:39:15.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:33:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 6,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T05:33:25.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:33:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-03T05:33:30.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:33:31.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T05:33:30.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:33:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 7,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T05:33:31.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T04:46:16.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 499,
+      "id": 144014488683,
+      "name": "Swift SDK",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "macos-15"
+        ],
+        "name": "GitHub Actions 1000569530",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:57.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:38:01.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:01.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 44,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:06.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:50.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:39:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 12,
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:55.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:39:29.000Z",
+          "conclusion": "success",
+          "execution_seconds": 22,
+          "name": "Run scripts/release-version.sh \"$RELEASE_TAG\"",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-03T04:39:07.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:46:10.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 401,
+          "name": "Run scripts/prepare-swift-package-release.sh \"$RELEASE_TAG\"",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-03T04:39:29.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:46:10.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Check that all four Apple targets are in the artifact",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-12-03T04:46:10.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:46:10.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Stage what the release publishes and what the tag commit carries",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-12-03T04:46:10.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:46:10.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 10,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T04:46:10.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:46:10.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-03T04:46:10.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:46:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-03T04:46:10.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:46:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-03T04:46:10.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:46:12.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 20,
+          "phase": null,
+          "started_at": "2026-12-03T04:46:11.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:46:14.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Complete job",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-12-03T04:46:12.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T04:53:29.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 932,
+      "id": 144014488685,
+      "name": "Kotlin SDK native library (x86_64-unknown-linux-gnu)",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000569521",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:57.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:38:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:57.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 7,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:39:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 59,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:07.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:39:15.000Z",
+          "conclusion": "success",
+          "execution_seconds": 9,
+          "name": "Run scripts/release-version.sh \"$RELEASE_TAG\"",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:39:06.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:53:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 847,
+          "name": "Build, package and verify the native library",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:39:15.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:53:26.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 6,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T04:53:22.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:53:26.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-03T04:53:26.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:53:26.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T04:53:26.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:53:26.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T04:53:26.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T05:14:06.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 2170,
+      "id": 144014488695,
+      "name": "Build and package Windows ARM64",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "windows-11-arm"
+        ],
+        "name": "GitHub Actions 1000569520",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:56.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:37:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:57.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 13,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:58.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 16,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:11.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Set the build environment",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:27.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:57.000Z",
+          "conclusion": "success",
+          "execution_seconds": 30,
+          "name": "Run pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:27.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:39:09.000Z",
+          "conclusion": "success",
+          "execution_seconds": 12,
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:57.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:40:56.000Z",
+          "conclusion": "success",
+          "execution_seconds": 107,
+          "name": "Apply the release version",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-03T04:39:09.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:45:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 250,
+          "name": "Download the default Skippy runtime for this platform",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-12-03T04:40:56.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1695,
+          "name": "Build the host",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-12-03T04:45:06.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Select the Windows ARM64 build output",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:21.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Write the release signing keys",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:21.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:57.000Z",
+          "conclusion": "success",
+          "execution_seconds": 36,
+          "name": "Sign and package",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:21.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:57.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Remove the signing key",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:57.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:59.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 2,
+          "name": "Unpack the archive that will be published",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:57.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Check the signature of the packaged host",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Check the packaged host's imports, glibc floor and import report",
+          "number": 16,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Restore the test model",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download the test model",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Check the test model",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run inference from the packaged archive",
+          "number": 20,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run macOS and Windows CPU host smokes",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 22,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T05:13:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 41,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:13:59.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86",
+          "number": 42,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:14:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 43,
+          "phase": null,
+          "started_at": "2026-12-03T05:13:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:14:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 44,
+          "phase": null,
+          "started_at": "2026-12-03T05:14:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:14:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 45,
+          "phase": null,
+          "started_at": "2026-12-03T05:14:04.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T04:40:27.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 151,
+      "id": 144014488701,
+      "name": "Refuse runtimes that differ from their catalog entry",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000569526",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:56.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:37:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:57.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:01.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:58.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:20.000Z",
+          "conclusion": "success",
+          "execution_seconds": 19,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:01.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:40:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 124,
+          "name": "Run cargo test --locked -p mesh-llm-system --test native_runtime_download -- --include-ignored",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:20.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:40:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-03T04:40:24.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:40:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-12-03T04:40:24.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:40:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-12-03T04:40:25.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T04:54:55.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 1019,
+      "id": 144014488716,
+      "name": "Node SDK addon (linux-x64)",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000569522",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:56.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:38:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:57.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 6,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:56.000Z",
+          "conclusion": "success",
+          "execution_seconds": 50,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:06.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:39:01.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:56.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:39:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run scripts/release-version.sh \"$RELEASE_TAG\"",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:39:01.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:46.000Z",
+          "conclusion": "success",
+          "execution_seconds": 941,
+          "name": "Test, build and stage the addon",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-03T04:39:05.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 7,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T04:54:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T04:54:51.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T04:54:51.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-12-03T04:54:51.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-12-03T04:54:51.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T05:14:45.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 2208,
+      "id": 144014488717,
+      "name": "Node SDK addon (darwin-arm64)",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "macos-15"
+        ],
+        "name": "GitHub Actions 1000569531",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:57.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:37:59.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:58.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 47,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:04.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:59.000Z",
+          "conclusion": "success",
+          "execution_seconds": 8,
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:51.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:39:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 23,
+          "name": "Run scripts/release-version.sh \"$RELEASE_TAG\"",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:14:34.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2112,
+          "name": "Test, build and stage the addon",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-03T04:39:22.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:14:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 7,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T05:14:34.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:14:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T05:14:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:14:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T05:14:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:14:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-12-03T05:14:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:14:43.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Complete job",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-12-03T05:14:39.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T05:09:59.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 1923,
+      "id": 144014488720,
+      "name": "Node SDK addon (win32-x64)",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "windows-2022"
+        ],
+        "name": "GitHub Actions 1000569525",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:56.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:37:59.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:57.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 17,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 30,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:17.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 11,
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:47.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:40:18.000Z",
+          "conclusion": "success",
+          "execution_seconds": 80,
+          "name": "Run scripts/release-version.sh \"$RELEASE_TAG\"",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:58.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:09:53.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1775,
+          "name": "Test, build and stage the addon",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-03T04:40:18.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:09:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 7,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T05:09:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:09:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T05:09:55.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:09:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T05:09:55.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:09:57.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-12-03T05:09:55.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:09:57.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-12-03T05:09:57.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T05:05:11.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 1634,
+      "id": 144014488730,
+      "name": "Build and package macOS aarch64",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "macos-15"
+        ],
+        "name": "GitHub Actions 1000569528",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:57.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:37:59.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:57.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 40,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:04.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Set the build environment",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:52.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:48.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:39:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 14,
+          "name": "Apply the release version",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:52.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:41:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 144,
+          "name": "Download the default Skippy runtime for this platform",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-12-03T04:39:06.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:04:20.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1370,
+          "name": "Build the host",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-12-03T04:41:30.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:04:20.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Select the Windows ARM64 build output",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-12-03T05:04:20.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:04:20.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Write the release signing keys",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-03T05:04:20.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:04:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 30,
+          "name": "Sign and package",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T05:04:20.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:04:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Remove the signing key",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T05:04:50.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:04:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Unpack the archive that will be published",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-12-03T05:04:50.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:04:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Check the signature of the packaged host",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-12-03T05:04:51.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:04:52.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Check the packaged host's imports, glibc floor and import report",
+          "number": 16,
+          "phase": null,
+          "started_at": "2026-12-03T05:04:51.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:04:54.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Restore the test model",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-03T05:04:52.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:04:54.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download the test model",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-03T05:04:54.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:04:54.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Check the test model",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-03T05:04:54.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:04:54.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run inference from the packaged archive",
+          "number": 20,
+          "phase": null,
+          "started_at": "2026-12-03T05:04:54.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:05:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 6,
+          "name": "Run macOS and Windows CPU host smokes",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-12-03T05:04:54.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:05:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 22,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T05:05:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:05:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Restore the test model",
+          "number": 40,
+          "phase": null,
+          "started_at": "2026-12-03T05:05:05.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:05:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 41,
+          "phase": null,
+          "started_at": "2026-12-03T05:05:05.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:05:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86",
+          "number": 42,
+          "phase": null,
+          "started_at": "2026-12-03T05:05:05.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:05:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 43,
+          "phase": null,
+          "started_at": "2026-12-03T05:05:05.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:05:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 44,
+          "phase": null,
+          "started_at": "2026-12-03T05:05:06.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:05:09.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Complete job",
+          "number": 45,
+          "phase": null,
+          "started_at": "2026-12-03T05:05:06.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T04:57:12.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 1156,
+      "id": 144014488734,
+      "name": "Build and package Linux x86_64",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000569527",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:56.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:38:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:57.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 39,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:05.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Set the build environment",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 7,
+          "name": "Run pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:51.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:59.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Apply the release version",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:55.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:40:12.000Z",
+          "conclusion": "success",
+          "execution_seconds": 73,
+          "name": "Download the default Skippy runtime for this platform",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:56:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 973,
+          "name": "Build the host",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-12-03T04:40:12.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:56:25.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Select the Windows ARM64 build output",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-12-03T04:56:25.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:56:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Write the release signing keys",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-03T04:56:25.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:56:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 25,
+          "name": "Sign and package",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T04:56:25.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:56:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Remove the signing key",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T04:56:50.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:56:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Unpack the archive that will be published",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-12-03T04:56:50.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:56:52.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Check the signature of the packaged host",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-12-03T04:56:51.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:56:52.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Check the packaged host's imports, glibc floor and import report",
+          "number": 16,
+          "phase": null,
+          "started_at": "2026-12-03T04:56:52.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:56:56.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Restore the test model",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-03T04:56:52.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:56:56.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download the test model",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-03T04:56:56.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:56:56.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Check the test model",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-03T04:56:56.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:01.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run inference from the packaged archive",
+          "number": 20,
+          "phase": null,
+          "started_at": "2026-12-03T04:56:56.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:01.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run macOS and Windows CPU host smokes",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:01.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 22,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T04:57:01.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Restore the test model",
+          "number": 40,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:06.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 41,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:07.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86",
+          "number": 42,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:07.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 43,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:07.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 44,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:07.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 45,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:07.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T04:57:47.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 1189,
+      "id": 144014488735,
+      "name": "Build and package Linux aarch64",
+      "queue_seconds": 4,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "name": "GitHub Actions 1000569519",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:58.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:38:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:03.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:34.000Z",
+          "conclusion": "success",
+          "execution_seconds": 31,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:03.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:34.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Set the build environment",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:34.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:34.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:43.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:49.000Z",
+          "conclusion": "success",
+          "execution_seconds": 6,
+          "name": "Apply the release version",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:43.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:40:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 84,
+          "name": "Download the default Skippy runtime for this platform",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:49.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1024,
+          "name": "Build the host",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-12-03T04:40:13.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:17.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Select the Windows ARM64 build output",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:17.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Write the release signing keys",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:17.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 21,
+          "name": "Sign and package",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:17.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Remove the signing key",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Unpack the archive that will be published",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Check the signature of the packaged host",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Check the packaged host's imports, glibc floor and import report",
+          "number": 16,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:39.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Restore the test model",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:39.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download the test model",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:39.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Check the test model",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:39.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run inference from the packaged archive",
+          "number": 20,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:39.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run macOS and Windows CPU host smokes",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 22,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T04:57:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 41,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86",
+          "number": 42,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:45.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 43,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:45.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 44,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:45.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:57:45.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 45,
+          "phase": null,
+          "started_at": "2026-12-03T04:57:45.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T04:54:50.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 1012,
+      "id": 144014488745,
+      "name": "Kotlin SDK native library (aarch64-unknown-linux-gnu)",
+      "queue_seconds": 4,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "name": "GitHub Actions 1000569523",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:58.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:38:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:03.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:28.000Z",
+          "conclusion": "success",
+          "execution_seconds": 25,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:03.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 10,
+          "name": "Run scripts/release-version.sh \"$RELEASE_TAG\"",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:28.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:45.000Z",
+          "conclusion": "success",
+          "execution_seconds": 967,
+          "name": "Build, package and verify the native library",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 6,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T04:54:45.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-03T04:54:48.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T04:54:48.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T04:54:48.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T04:54:02.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 964,
+      "id": 144014488829,
+      "name": "Node SDK addon (linux-arm64)",
+      "queue_seconds": 4,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "name": "GitHub Actions 1000569529",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:58.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:38:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:02.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:31.000Z",
+          "conclusion": "success",
+          "execution_seconds": 29,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:02.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:35.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:31.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 12,
+          "name": "Run scripts/release-version.sh \"$RELEASE_TAG\"",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:35.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:53:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 911,
+          "name": "Test, build and stage the addon",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:47.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 7,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T04:53:58.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T04:54:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T04:54:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-12-03T04:54:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:54:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-12-03T04:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T05:17:58.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-03T04:37:54.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 2402,
+      "id": 144014488833,
+      "name": "Build and package Windows x86_64",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "windows-2022"
+        ],
+        "name": "GitHub Actions 1000569524",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T04:37:56.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-03T04:37:59.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:57.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 8,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-03T04:37:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 31,
+          "name": "Run ./.github/actions/setup",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:07.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:38:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Set the build environment",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:39:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 22,
+          "name": "Run pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-03T04:38:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:39:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 10,
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-03T04:39:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:40:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 67,
+          "name": "Apply the release version",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-03T04:39:10.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T04:43:26.000Z",
+          "conclusion": "success",
+          "execution_seconds": 189,
+          "name": "Download the default Skippy runtime for this platform",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-12-03T04:40:17.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:14.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2028,
+          "name": "Build the host",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-12-03T04:43:26.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:14.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Select the Windows ARM64 build output",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:14.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:14.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Write the release signing keys",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:14.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 37,
+          "name": "Sign and package",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:14.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Remove the signing key",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:51.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:53.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 2,
+          "name": "Unpack the archive that will be published",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:51.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:53.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Check the signature of the packaged host",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:53.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Check the packaged host's imports, glibc floor and import report",
+          "number": 16,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:53.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Restore the test model",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:53.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download the test model",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:53.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Check the test model",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:53.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run inference from the packaged archive",
+          "number": 20,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:53.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run macOS and Windows CPU host smokes",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:53.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+          "number": 22,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-03T05:17:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:53.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "number": 41,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:53.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86",
+          "number": 42,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:54.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run ./.github/actions/setup",
+          "number": 43,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:56.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 44,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:54.000Z"
+        },
+        {
+          "completed_at": "2026-12-03T05:17:56.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 45,
+          "phase": null,
+          "started_at": "2026-12-03T05:17:56.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-03T05:33:40.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-12-03T05:33:40.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 144037347488,
+      "name": "Publish the GitHub release",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": null,
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T05:33:40.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-12-03T05:33:40.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-12-03T05:33:40.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 144037347965,
+      "name": "Dispatch package and image publishing",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": null,
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-03T05:33:40.000Z",
+      "status": "completed",
+      "steps": []
+    }
+  ],
+  "repository": "Mesh-LLM/mesh-llm",
+  "run_attempt": 1,
+  "run_id": 47036443881,
+  "schema_version": 1,
+  "status": "completed",
+  "timing": {
+    "attempt_elapsed_seconds": 3461,
+    "execution_span_seconds": 3457,
+    "first_job_delay_seconds": 4,
+    "job_execution_seconds": 20709,
+    "rerun_delay_seconds": null
+  },
+  "updated_at": "2026-12-03T05:33:41.000Z",
+  "url": "https://github.com/Mesh-LLM/mesh-llm/actions/runs/47036443881/attempts/1",
+  "workflow": {
+    "id": 252778426,
+    "name": "Release",
+    "path": ".github/workflows/release.yml"
+  }
+}

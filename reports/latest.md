@@ -1,6 +1,6 @@
 # CI timing history
 
-977 recorded attempts. 5502 separate job cohorts. 42 cohorts have a regression signal.
+987 recorded attempts. 5562 separate job cohorts. 42 cohorts have a regression signal.
 
 Signals require at least 5 known samples in each window and a 20% median increase. Queue and execution are evaluated separately. These are observations across different commits, not proof of a cause.
 
@@ -59,7 +59,6 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 
 | Repository / workflow | Attempt | Result | Attempt elapsed | Job execution sum | Rerun delay | Observed run artifact bytes |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Mesh-LLM/mesh-llm / PR · Linux | [45976028036/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976028036/attempts/1) | failure | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Quality | [45976028188/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976028188/attempts/1) | failure | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Quality | [45976434095/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976434095/attempts/1) | failure | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [45978518857/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45978518857/attempts/1) | success | 129s | 837s | unknown | 1284805 |
@@ -89,12 +88,12 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-llm / PR · Linux | [45910740703/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740703/attempts/2) | startup_failure | unknown | unknown | 172604s | 0 |
 | Mesh-LLM/mesh-llm / PR · Windows | [45910740620/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740620/attempts/2) | startup_failure | unknown | unknown | 172597s | 0 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [46353807078/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46353807078/attempts/1) | success | 616s | 5989s | unknown | 1298364 |
+| Mesh-LLM/mesh-llm / Release | [47036443881/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/47036443881/attempts/1) | failure | 3461s | 20709s | unknown | 824163750 |
 
 Job execution sums include overlapping jobs and are not wall-clock durations. Artifact bytes preserve unique IDs ever observed for the whole run, including artifacts no longer listed by GitHub, and must not be summed across rerun attempts. Reused successful jobs are excluded from rerun execution. Attempt elapsed includes queueing and gaps between jobs.
 
 ## Recent failures and cancellations
 
-- [Mesh-LLM/mesh-llm 45911234275/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45911234275/attempts/1): cancelled.
 - [Mesh-LLM/mesh-llm 45911234375/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45911234375/attempts/1): failure.
   - Windows / Windows checks / Platform checks (windows-unit): Run Windows unit tests.
   - Windows / CI / Windows: Enforce Windows result.
@@ -138,6 +137,10 @@ Job execution sums include overlapping jobs and are not wall-clock durations. Ar
 - [Mesh-LLM/mesh-llm 45910740460/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740460/attempts/2): startup_failure.
 - [Mesh-LLM/mesh-llm 45910740703/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740703/attempts/2): startup_failure.
 - [Mesh-LLM/mesh-llm 45910740620/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740620/attempts/2): startup_failure.
+- [Mesh-LLM/mesh-llm 47036443881/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/47036443881/attempts/1): failure.
+  - Swift SDK: Run scripts/prepare-swift-package-release.sh "$RELEASE_TAG".
+  - Build and package Windows ARM64: Unpack the archive that will be published.
+  - Build and package Windows x86_64: Unpack the archive that will be published.
 
 ## Optional runner image producer evidence
 
