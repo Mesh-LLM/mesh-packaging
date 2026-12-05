@@ -1,6 +1,6 @@
 # CI timing history
 
-1006 recorded attempts. 5659 separate job cohorts. 42 cohorts have a regression signal.
+1007 recorded attempts. 5659 separate job cohorts. 42 cohorts have a regression signal.
 
 Signals require at least 5 known samples in each window and a 20% median increase. Queue and execution are evaluated separately. These are observations across different commits, not proof of a cause.
 
@@ -59,7 +59,6 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 
 | Repository / workflow | Attempt | Result | Attempt elapsed | Job execution sum | Rerun delay | Observed run artifact bytes |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Mesh-LLM/mesh-llm / PR · Quality | [46000113776/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000113776/attempts/1) | action_required | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Windows | [46000113845/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000113845/attempts/1) | action_required | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · macOS | [46000113881/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000113881/attempts/1) | action_required | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Linux | [46000114402/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000114402/attempts/1) | action_required | unknown | unknown | unknown | 0 |
@@ -89,6 +88,7 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-packaging / Packaging Precheck | [47475948922/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948922/attempts/1) | success | 128s | 126s | unknown | 0 |
 | Mesh-LLM/mesh-packaging / Packaging Precheck | [47480018729/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480018729/attempts/1) | success | 158s | 156s | unknown | 0 |
 | Mesh-LLM/mesh-packaging / Packaging · v0.81.0-rc.2 | [47480034922/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1) | success | 1190s | 5346s | unknown | 17289945056 |
+| Mesh-LLM/mesh-packaging / Packaging Precheck | [47486375792/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47486375792/attempts/1) | success | 142s | 140s | unknown | 0 |
 
 Job execution sums include overlapping jobs and are not wall-clock durations. Artifact bytes preserve unique IDs ever observed for the whole run, including artifacts no longer listed by GitHub, and must not be summed across rerun attempts. Reused successful jobs are excluded from rerun execution. Attempt elapsed includes queueing and gaps between jobs.
 
