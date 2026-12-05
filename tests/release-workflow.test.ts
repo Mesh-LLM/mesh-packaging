@@ -97,18 +97,19 @@ test("split releases bind both upstream identities and restrict fixtures to dry 
     DISPATCH_SKIPPY_RELEASE: "v0.80.12", DISPATCH_EXPECTED_SKIPPY_CATALOG_SHA256: "c".repeat(64),
   };
   const run = (values: Record<string, string>) => spawnSync(
-    "bash", ["-c", `${guard}\nprintf '%s/%s' "$split_release" "$skippy_release"`],
-    { encoding: "utf8", env: { ...process.env, ...values } },
+    "bash", ["-c", `${guard}\nprintf '%s/%s/%s' "$split_release" "$skippy_release" "$repository"`],
+    { encoding: "utf8", env: { ...process.env, DISPATCH_REPOSITORY: "", INPUT_REPOSITORY: "", ...values } },
   );
   const bound = run(dispatch);
   assert.equal(bound.status, 0, bound.stderr);
-  assert.equal(bound.stdout, "true/v0.80.12");
+  assert.equal(bound.stdout, "true/v0.80.12/Mesh-LLM/mesh-llm");
   for (const invalid of [
     { DISPATCH_EXPECTED_MESH_SHA: "" },
     { DISPATCH_EXPECTED_MESH_ASSETS_SHA256: "" },
     { DISPATCH_EXPECTED_SKIPPY_CATALOG_SHA256: "" },
     { DISPATCH_EXPECTED_MANIFEST_SHA256: "d".repeat(64) },
     { DISPATCH_CORRELATION_ID: "mesh-123-1-v0.81.0" },
+    { DISPATCH_REPOSITORY: "wrong/mesh-llm" },
     { DISPATCH_SKIPPY_REPOSITORY: "wrong/skippy" },
     { DISPATCH_INVENTORY_ARTIFACT_ID: "456" },
     { DISPATCH_INVENTORY_FIXTURE_BASE64: "dGVzdA==" },

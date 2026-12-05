@@ -228,6 +228,12 @@ test("composes one split CUDA product from the verified host and catalog runtime
   const rejected = { ...inputs, output: invalidOutput };
   await assert.rejects(composeSplitRelease({ ...rejected, inventory: new Map() }), /missing from the release inventory/);
   await assert.rejects(composeSplitRelease({ ...rejected, keepBundled: true }), /bundled runtime differs/);
+  const entryWithoutTools: Record<string, unknown> = { ...entry };
+  delete entryWithoutTools.tools;
+  await assert.rejects(
+    composeSplitRelease({ ...rejected, catalog: { ...catalog, entries: [entryWithoutTools] } }),
+    /runtime tools do not match/,
+  );
   const unexpectedMetadata = resolve(runtimeRoot, "vulkan-toolchain.json");
   writeFileSync(unexpectedMetadata, "{}\n");
   assert.equal(packRuntime().status, 0);
@@ -240,6 +246,19 @@ test("composes one split CUDA product from the verified host and catalog runtime
   const tamperedEntry = { ...entry, sha256: await sha256File(runtimeArchive) };
   await assert.rejects(composeSplitRelease({ ...rejected, catalog: { ...catalog, entries: [tamperedEntry] } }), /runtime file does not match the catalog digest/);
   assert.equal(existsSync(invalidOutput), false);
+
+  writeFileSync(library, "cuda library");
+  rmSync(tool);
+  writeFileSync(resolve(runtimeRoot, "manifest.json"), JSON.stringify({
+    schema_version: 2, runtime: { ...identity, tools: {} },
+  }));
+  assert.equal(packRuntime().status, 0);
+  const toolFreeCatalog = {
+    ...catalog, entries: [{ ...entryWithoutTools, sha256: await sha256File(runtimeArchive) }],
+  };
+  const toolFreeOutput = resolve(data.directory, "tool-free-output");
+  await composeSplitRelease({ ...inputs, output: toolFreeOutput, catalog: toolFreeCatalog });
+  assert.equal(sha256Tree(resolve(toolFreeOutput, "native-runtimes", identity.id)), sha256Tree(runtimeRoot));
 });
 
 test("accepts only root Vulkan toolchain metadata bound to runtime provenance", async (t) => {

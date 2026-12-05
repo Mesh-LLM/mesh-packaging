@@ -190,10 +190,13 @@ async function extractRuntime(archive: string, entry: RuntimeEntry, directory: s
   const root = resolve(directory, relativeRoot);
   const manifest = object(JSON.parse(readFileSync(resolve(root, "manifest.json"), "utf8")), "Skippy runtime manifest");
   const runtime = object(manifest.runtime, "Skippy runtime identity");
-  for (const field of ["id", "release_version", "skippy_abi", "backend", "platform", "files", "tools", "libraries"] as const) {
+  for (const field of ["id", "release_version", "skippy_abi", "backend", "platform", "files", "libraries"] as const) {
     if (!isDeepStrictEqual(runtime[field], entry.raw[field])) {
       throw new Error(`Skippy runtime ${field} does not match the verified catalog`);
     }
+  }
+  if (!isDeepStrictEqual(runtimeDigests(runtime.tools, "tools"), entry.tools)) {
+    throw new Error("Skippy runtime tools do not match the verified catalog");
   }
 
   const backend = object(runtime.backend, "Skippy runtime backend").kind;
