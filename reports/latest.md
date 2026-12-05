@@ -1,6 +1,6 @@
 # CI timing history
 
-1008 recorded attempts. 5659 separate job cohorts. 42 cohorts have a regression signal.
+1019 recorded attempts. 5717 separate job cohorts. 42 cohorts have a regression signal.
 
 Signals require at least 5 known samples in each window and a 20% median increase. Queue and execution are evaluated separately. These are observations across different commits, not proof of a cause.
 
@@ -59,8 +59,6 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 
 | Repository / workflow | Attempt | Result | Attempt elapsed | Job execution sum | Rerun delay | Observed run artifact bytes |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Mesh-LLM/mesh-llm / PR · macOS | [46000113881/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000113881/attempts/1) | action_required | unknown | unknown | unknown | 0 |
-| Mesh-LLM/mesh-llm / PR · Linux | [46000114402/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000114402/attempts/1) | action_required | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Quality | [46000466483/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000466483/attempts/1) | action_required | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Quality | [46046341332/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46046341332/attempts/1) | action_required | unknown | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Windows | [46046341424/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46046341424/attempts/1) | action_required | unknown | unknown | unknown | 0 |
@@ -79,6 +77,8 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-llm / Release | [47036443881/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/47036443881/attempts/1) | failure | 3461s | 20709s | unknown | 824163750 |
 | Mesh-LLM/mesh-llm / Release | [47184549631/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/47184549631/attempts/1) | cancelled | 7337s | 28703s | unknown | 1915081177 |
 | Mesh-LLM/mesh-llm / Release | [47184549631/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/47184549631/attempts/2) | success | 6753s | 6745s | 1700s | 1915081177 |
+| Mesh-LLM/mesh-llm / Release | [47430924303/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/47430924303/attempts/1) | cancelled | 7315s | 28087s | unknown | 1933208796 |
+| Mesh-LLM/mesh-llm / Release | [47430924303/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/47430924303/attempts/2) | success | 4665s | 4658s | 65s | 1933208796 |
 | Mesh-LLM/mesh-packaging / Packaging Precheck | [47474857294/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474857294/attempts/1) | failure | 50s | 48s | unknown | 0 |
 | Mesh-LLM/mesh-packaging / Packaging · v0.81.0-rc.2 | [47474875466/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1) | failure | 176s | 803s | unknown | 309671336 |
 | Mesh-LLM/mesh-packaging / Packaging · v0.81.0-rc.2 | [47475246244/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1) | failure | 186s | 1126s | unknown | 8369584093 |
@@ -94,7 +94,6 @@ Job execution sums include overlapping jobs and are not wall-clock durations. Ar
 
 ## Recent failures and cancellations
 
-- [Mesh-LLM/mesh-llm 45965045435/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965045435/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 45965329113/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965329113/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 45976027647/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976027647/attempts/1): failure.
 - [Mesh-LLM/mesh-llm 45976027732/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976027732/attempts/1): failure.
@@ -134,6 +133,7 @@ Job execution sums include overlapping jobs and are not wall-clock durations. Ar
   - Build and package Windows ARM64: Unpack the archive that will be published.
   - Build and package Windows x86_64: Unpack the archive that will be published.
 - [Mesh-LLM/mesh-llm 47184549631/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/47184549631/attempts/1): cancelled.
+- [Mesh-LLM/mesh-llm 47430924303/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/47430924303/attempts/1): cancelled.
 - [Mesh-LLM/mesh-packaging 47474857294/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474857294/attempts/1): failure.
   - validate: Run TypeScript tests.
 - [Mesh-LLM/mesh-packaging 47474875466/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1): failure.
