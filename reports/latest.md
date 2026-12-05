@@ -1,6 +1,6 @@
 # CI timing history
 
-1003 recorded attempts. 5622 separate job cohorts. 42 cohorts have a regression signal.
+1004 recorded attempts. 5635 separate job cohorts. 42 cohorts have a regression signal.
 
 Signals require at least 5 known samples in each window and a 20% median increase. Queue and execution are evaluated separately. These are observations across different commits, not proof of a cause.
 
@@ -59,7 +59,6 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 
 | Repository / workflow | Attempt | Result | Attempt elapsed | Job execution sum | Rerun delay | Observed run artifact bytes |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Mesh-LLM/mesh-llm / PR · Quality | [45983210419/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45983210419/attempts/1) | success | 2593s | 3534s | unknown | 1237 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [45987682798/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45987682798/attempts/1) | cancelled | 112s | unknown | unknown | 1284031 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [45987912387/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45987912387/attempts/1) | success | 149s | 768s | unknown | 1284794 |
 | Mesh-LLM/mesh-llm / PR · Quality | [46000113776/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46000113776/attempts/1) | action_required | unknown | unknown | unknown | 0 |
@@ -88,13 +87,13 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-packaging / Packaging · v0.81.0-rc.2 | [47474875466/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1) | failure | 176s | 803s | unknown | 309671336 |
 | Mesh-LLM/mesh-packaging / Packaging · v0.81.0-rc.2 | [47475246244/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1) | failure | 186s | 1126s | unknown | 8369584093 |
 | Mesh-LLM/mesh-packaging / Packaging Precheck | [47475247105/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475247105/attempts/1) | success | 142s | 139s | unknown | 0 |
+| Mesh-LLM/mesh-packaging / Packaging · v0.81.0-rc.2 | [47475948847/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1) | failure | 666s | 3303s | unknown | 8495301922 |
 | Mesh-LLM/mesh-packaging / Packaging Precheck | [47475948922/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948922/attempts/1) | success | 128s | 126s | unknown | 0 |
 
 Job execution sums include overlapping jobs and are not wall-clock durations. Artifact bytes preserve unique IDs ever observed for the whole run, including artifacts no longer listed by GitHub, and must not be summed across rerun attempts. Reused successful jobs are excluded from rerun execution. Attempt elapsed includes queueing and gaps between jobs.
 
 ## Recent failures and cancellations
 
-- [Mesh-LLM/mesh-llm 45965044970/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965044970/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 45965045435/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965045435/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 45965329113/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965329113/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 45976027647/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976027647/attempts/1): failure.
@@ -150,6 +149,19 @@ Job execution sums include overlapping jobs and are not wall-clock durations. Ar
   - Packaging readiness manifest: Enforce packaging readiness.
 - [Mesh-LLM/mesh-packaging 47475246244/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1): failure.
   - Verify upstream mesh-llm-v0.81.0-rc.2-x86_64-unknown-linux-gnu-vulkan.tar.gz: Compose verified MeshLLM host and Skippy runtime.
+  - Packaging readiness manifest: Enforce packaging readiness.
+- [Mesh-LLM/mesh-packaging 47475948847/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1): failure.
+  - Package and image ubuntu-cuda-12.9.2-amd64 / Produce native package: Verify and install package.
+  - Package and image ubuntu-cpu-amd64 / Produce native package: Verify and install package.
+  - Package and image ubuntu-vulkan-amd64 / Produce native package: Verify and install package.
+  - Package and image arch-cpu-amd64 / Produce native package: Verify and install package.
+  - Package and image ubuntu-cuda-12.9.2-arm64 / Produce native package: Verify and install package.
+  - Package and image ubuntu-cpu-arm64 / Produce native package: Verify and install package.
+  - Package and image ubuntu-cuda-13.1.2-amd64 / Produce native package: Verify and install package.
+  - Package and image arch-vulkan-amd64 / Produce native package: Verify and install package.
+  - Package and image ubuntu-cuda-13.1.2-arm64 / Produce native package: Verify and install package.
+  - Package and image ubuntu-rocm-7.0-amd64 / Produce native package: Verify and install package.
+  - Package and image arch-cuda-13.3.1-amd64 / Produce native package: Verify and install package.
   - Packaging readiness manifest: Enforce packaging readiness.
 
 ## Optional runner image producer evidence
