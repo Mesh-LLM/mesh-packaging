@@ -20,6 +20,10 @@ plan downloads that schema at the immutable upstream source SHA and byte-checks
 it against this checkout before any archive, package, or image job starts.
 Contract changes update both copies in the same cross-repository change; a
 release must not proceed with unexplained schema drift.
+The verified bundle moves from the verification job to each package job as a
+single tar inside the workflow artifact. Artifact downloads reset file modes to
+0644, which would leave runtime tools such as `tools/skippy-package-builder`
+installed but not executable.
 `packaging/native/build-package.sh` stages that verified bundle and produces
 exactly one package with version, distro, architecture, backend, and backend
 version in its filename.
@@ -92,8 +96,9 @@ retained package archives, and verify that changed sidecars retain the install
 cache hit. These use synthetic package contents and do not replace the
 release workflow's real MeshLLM readiness and exact-digest QA.
 
-Packages install the host at `/usr/local/bin/mesh-llm` and the selected runtime
-at `/usr/local/lib/mesh-llm/<version>/native-runtimes/<runtime-id>`, alongside
-the product manifest and host import report.
+Packages expose `/usr/local/bin/mesh-llm` as a symlink to the host at
+`/usr/local/lib/mesh-llm/<version>/mesh-llm`. Skippy discovers its selected runtime
+under `native-runtimes/<runtime-id>` beside that host, in the same versioned
+directory as the product manifest and host import report.
 
 Native package repositories are not a current release channel. GitHub Release assets may be published with checksums and SBOMs; apt/apk/pacman repositories remain blocked until the signing requirements in `package-signing.md` are implemented.
