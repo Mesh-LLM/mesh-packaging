@@ -58,7 +58,7 @@ class MeshLlm < Formula
     # exits 0, so assert that the runtime was actually discovered rather than
     # matching text that a rejection also prints.
     runtimes = shell_output("#{bin}/mesh-llm runtime list")
-    assert_match "meshllm-native-runtime-darwin-aarch64-metal", runtimes
+    assert_match manifest.fetch("runtime").fetch("id"), runtimes
     refute_match "malformed native runtime", runtimes
     refute_match "No local native runtimes found", runtimes
 

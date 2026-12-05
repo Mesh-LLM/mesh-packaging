@@ -23,7 +23,7 @@ function isRuntimeLicenseEntry(relative: string): boolean {
 }
 
 function isStructuralRuntimeFile(relative: string): boolean {
-  return relative === "manifest.json" || relative === "README.md"
+  return relative === "manifest.json" || relative === "README.md" || relative === "provenance.json"
     || relative.startsWith("lib/") || relative.startsWith("tools/");
 }
 
@@ -260,7 +260,7 @@ export function sha256Tree(root: string): string {
   return digest.digest("hex");
 }
 
-function runTar(args: string[]): string {
+export function runTar(args: string[]): string {
   const result = spawnSync("tar", args, { encoding: "utf8" });
   if (result.status !== 0) throw new Error(`tar ${args[0]} failed: ${result.stderr.trim()}`);
   return result.stdout;

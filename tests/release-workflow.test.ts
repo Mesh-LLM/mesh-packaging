@@ -85,6 +85,54 @@ test("identity-bound dispatch is all-or-none during legacy rollout", () => {
   assert.notEqual(run({ DISPATCH_CORRELATION_ID: "mesh-123-1-v0.78.0" }).status, 0);
 });
 
+test("split releases bind both upstream identities and restrict fixtures to dry runs", () => {
+  const meta = section(release, "      - id: meta", "      - id: matrix");
+  const guard = section(meta, "          set -euo pipefail", '          release_json=')
+    .replace(/^ {10}/gm, "");
+  const dispatch = {
+    GITHUB_EVENT_NAME: "repository_dispatch", GITHUB_RUN_ID: "123", GITHUB_RUN_ATTEMPT: "1",
+    DISPATCH_REF: "v0.81.0", DISPATCH_VERSION: "0.81.0",
+    DISPATCH_CORRELATION_ID: "mesh-123-1", DISPATCH_EXPECTED_MESH_SHA: "a".repeat(40),
+    DISPATCH_EXPECTED_MESH_ASSETS_SHA256: "b".repeat(64), DISPATCH_SKIPPY_REPOSITORY: "Mesh-LLM/skippy",
+    DISPATCH_SKIPPY_RELEASE: "v0.80.12", DISPATCH_EXPECTED_SKIPPY_CATALOG_SHA256: "c".repeat(64),
+  };
+  const run = (values: Record<string, string>) => spawnSync(
+    "bash", ["-c", `${guard}\nprintf '%s/%s' "$split_release" "$skippy_release"`],
+    { encoding: "utf8", env: { ...process.env, ...values } },
+  );
+  const bound = run(dispatch);
+  assert.equal(bound.status, 0, bound.stderr);
+  assert.equal(bound.stdout, "true/v0.80.12");
+  for (const invalid of [
+    { DISPATCH_EXPECTED_MESH_SHA: "" },
+    { DISPATCH_EXPECTED_MESH_ASSETS_SHA256: "" },
+    { DISPATCH_EXPECTED_SKIPPY_CATALOG_SHA256: "" },
+    { DISPATCH_EXPECTED_MANIFEST_SHA256: "d".repeat(64) },
+    { DISPATCH_CORRELATION_ID: "mesh-123-1-v0.81.0" },
+    { DISPATCH_SKIPPY_REPOSITORY: "wrong/skippy" },
+    { DISPATCH_INVENTORY_ARTIFACT_ID: "456" },
+    { DISPATCH_INVENTORY_FIXTURE_BASE64: "dGVzdA==" },
+  ]) {
+    assert.notEqual(run({ ...dispatch, ...invalid }).status, 0, JSON.stringify(invalid));
+  }
+  const manual = {
+    GITHUB_EVENT_NAME: "workflow_dispatch", GITHUB_RUN_ID: "123", GITHUB_RUN_ATTEMPT: "1",
+    INPUT_REF: "v0.81.0-rc.2", INPUT_VERSION: "0.81.0-rc.2",
+    INPUT_EXPECTED_MESH_SHA: "a".repeat(40), INPUT_EXPECTED_MESH_ASSETS_SHA256: "b".repeat(64),
+    INPUT_SKIPPY_RELEASE: "v0.80.11", INPUT_EXPECTED_SKIPPY_CATALOG_SHA256: "c".repeat(64),
+    INPUT_INVENTORY_FIXTURE_BASE64: "dGVzdA==",
+  };
+  assert.equal(run(manual).status, 0);
+  for (const invalid of [
+    { INPUT_DRY_RUN: "false" },
+    { INPUT_PUBLISH_IMAGES: "true" },
+    { INPUT_PUBLISH_RELEASE_ASSETS: "true" },
+    { INPUT_PUBLISH_NPM: "true" },
+  ]) {
+    assert.notEqual(run({ ...manual, ...invalid }).status, 0, JSON.stringify(invalid));
+  }
+});
+
 test("published release prerelease metadata is required and passed to the planner", () => {
   const assignment = release.split("\n").find((line) => line.trimStart().startsWith('upstream_prerelease="$('));
   assert.ok(assignment);
@@ -134,6 +182,24 @@ test("terminal readiness records exact release identity and rejects every requir
   assert.equal(success.upstream.manifest_sha256, env.MANIFEST_SHA256);
   assert.deepEqual(success.requested, { publish_images: "true", publish_release_assets: "true", publish_npm: "true" });
   assert.equal(success.results.npm_package, "success");
+  const split = {
+    SPLIT_RELEASE: "true", CORRELATION_ID: "mesh-123-1", MANIFEST_SHA256: "",
+    MESH_ASSETS_SHA256: "c".repeat(64), SKIPPY_REPOSITORY: "Mesh-LLM/skippy",
+    SKIPPY_RELEASE: "v0.80.12", SKIPPY_CATALOG_SHA256: "d".repeat(64),
+  };
+  const splitRun = run(split);
+  assert.equal(splitRun.status, 0, splitRun.stderr);
+  const splitReceipt = JSON.parse(readFileSync(resolve(cwd, "packaging-readiness.json"), "utf8"));
+  assert.equal(splitReceipt.schema, "mesh-packaging-readiness-v2");
+  assert.deepEqual(splitReceipt.upstream, {
+    repository: env.MESH_REPOSITORY, ref: env.MESH_REF, sha: env.MESH_SHA,
+    assets_sha256: split.MESH_ASSETS_SHA256,
+  });
+  assert.deepEqual(splitReceipt.skippy, {
+    repository: split.SKIPPY_REPOSITORY, release: split.SKIPPY_RELEASE,
+    catalog_sha256: split.SKIPPY_CATALOG_SHA256,
+  });
+  assert.notEqual(run({ ...split, UPSTREAM: "failure" }).status, 0);
   for (const [environment, resultField] of [
     ["NPM_ADDONS", "npm_addons"], ["NPM_PACKAGE", "npm_package"], ["NPM_PREFLIGHT", "npm_preflight"],
   ]) {

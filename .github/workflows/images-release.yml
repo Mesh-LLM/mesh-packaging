@@ -29,6 +29,31 @@ on:
         required: false
         default: ''
         type: string
+      expected_mesh_assets_sha256:
+        description: Expected SHA-256 of the MeshLLM release inventory for a split release
+        required: false
+        default: ''
+        type: string
+      expected_mesh_inventory_artifact_id:
+        description: Optional MeshLLM inventory fixture artifact ID for manual dry runs only
+        required: false
+        default: ''
+        type: string
+      mesh_inventory_fixture_base64:
+        description: Optional base64 of the authenticated inventory fixture for manual dry runs only
+        required: false
+        default: ''
+        type: string
+      skippy_release:
+        description: Published Skippy runtime release tag for a split release
+        required: false
+        default: ''
+        type: string
+      expected_skippy_catalog_sha256:
+        description: Expected SHA-256 of the published Skippy native runtime catalog
+        required: false
+        default: ''
+        type: string
       dry_run:
         description: Build and test everything without publishing
         required: true
@@ -103,6 +128,12 @@ jobs:
       mesh_ref: ${{ steps.meta.outputs.mesh_ref }}
       mesh_sha: ${{ steps.meta.outputs.mesh_sha }}
       manifest_sha256: ${{ steps.meta.outputs.manifest_sha256 }}
+      split_release: ${{ steps.meta.outputs.split_release }}
+      mesh_assets_sha256: ${{ steps.meta.outputs.mesh_assets_sha256 }}
+      skippy_repository: ${{ steps.meta.outputs.skippy_repository }}
+      skippy_release: ${{ steps.meta.outputs.skippy_release }}
+      skippy_catalog_sha256: ${{ steps.meta.outputs.skippy_catalog_sha256 }}
+      split_sources_id: ${{ steps.split-sources.outputs.artifact-id }}
       correlation_id: ${{ steps.meta.outputs.correlation_id }}
       source_date_epoch: ${{ steps.meta.outputs.source_date_epoch }}
       mesh_version: ${{ steps.meta.outputs.mesh_version }}
@@ -124,6 +155,12 @@ jobs:
           DISPATCH_VERSION: ${{ github.event.client_payload.version }}
           DISPATCH_EXPECTED_MESH_SHA: ${{ github.event.client_payload.expected_mesh_sha }}
           DISPATCH_EXPECTED_MANIFEST_SHA256: ${{ github.event.client_payload.expected_manifest_sha256 }}
+          DISPATCH_EXPECTED_MESH_ASSETS_SHA256: ${{ github.event.client_payload.expected_mesh_assets_sha256 }}
+          DISPATCH_INVENTORY_ARTIFACT_ID: ${{ github.event.client_payload.expected_mesh_inventory_artifact_id }}
+          DISPATCH_INVENTORY_FIXTURE_BASE64: ${{ github.event.client_payload.mesh_inventory_fixture_base64 }}
+          DISPATCH_SKIPPY_REPOSITORY: ${{ github.event.client_payload.skippy.repository }}
+          DISPATCH_SKIPPY_RELEASE: ${{ github.event.client_payload.skippy.release }}
+          DISPATCH_EXPECTED_SKIPPY_CATALOG_SHA256: ${{ github.event.client_payload.skippy.expected_catalog_sha256 }}
           DISPATCH_CORRELATION_ID: ${{ github.event.client_payload.correlation_id }}
           DISPATCH_DRY_RUN: ${{ github.event.client_payload.dry_run }}
           DISPATCH_PUBLISH_IMAGES: ${{ github.event.client_payload.publish_images }}
@@ -134,6 +171,11 @@ jobs:
           INPUT_VERSION: ${{ inputs.mesh_version }}
           INPUT_EXPECTED_MESH_SHA: ${{ inputs.expected_mesh_sha }}
           INPUT_EXPECTED_MANIFEST_SHA256: ${{ inputs.expected_manifest_sha256 }}
+          INPUT_EXPECTED_MESH_ASSETS_SHA256: ${{ inputs.expected_mesh_assets_sha256 }}
+          INPUT_INVENTORY_ARTIFACT_ID: ${{ inputs.expected_mesh_inventory_artifact_id }}
+          INPUT_INVENTORY_FIXTURE_BASE64: ${{ inputs.mesh_inventory_fixture_base64 }}
+          INPUT_SKIPPY_RELEASE: ${{ inputs.skippy_release }}
+          INPUT_EXPECTED_SKIPPY_CATALOG_SHA256: ${{ inputs.expected_skippy_catalog_sha256 }}
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
           INPUT_PUBLISH_IMAGES: ${{ inputs.publish_images }}
           INPUT_PUBLISH_RELEASE_ASSETS: ${{ inputs.publish_release_assets }}
@@ -151,6 +193,12 @@ jobs:
           version="${DISPATCH_VERSION:-${INPUT_VERSION:-}}"
           expected_mesh_sha="${DISPATCH_EXPECTED_MESH_SHA:-${INPUT_EXPECTED_MESH_SHA:-}}"
           expected_manifest_sha256="${DISPATCH_EXPECTED_MANIFEST_SHA256:-${INPUT_EXPECTED_MANIFEST_SHA256:-}}"
+          expected_mesh_assets_sha256="${DISPATCH_EXPECTED_MESH_ASSETS_SHA256:-${INPUT_EXPECTED_MESH_ASSETS_SHA256:-}}"
+          inventory_artifact_id="${INPUT_INVENTORY_ARTIFACT_ID:-}"
+          inventory_fixture_base64="${INPUT_INVENTORY_FIXTURE_BASE64:-}"
+          skippy_repository="${DISPATCH_SKIPPY_REPOSITORY:-}"
+          skippy_release="${DISPATCH_SKIPPY_RELEASE:-${INPUT_SKIPPY_RELEASE:-}}"
+          expected_skippy_catalog_sha256="${DISPATCH_EXPECTED_SKIPPY_CATALOG_SHA256:-${INPUT_EXPECTED_SKIPPY_CATALOG_SHA256:-}}"
           correlation_id="${DISPATCH_CORRELATION_ID:-manual-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}}"
           dry_run="${DISPATCH_DRY_RUN:-${INPUT_DRY_RUN:-true}}"
           publish_images="${DISPATCH_PUBLISH_IMAGES:-${INPUT_PUBLISH_IMAGES:-false}}"
@@ -180,7 +228,26 @@ jobs:
           [[ "$publish_release_assets" == true || "$publish_release_assets" == false ]] || { echo "publish_release_assets must be boolean" >&2; exit 1; }
           [[ "$publish_npm" == true || "$publish_npm" == false ]] || { echo "publish_npm must be boolean" >&2; exit 1; }
           [[ "$correlation_id" =~ ^[A-Za-z0-9._-]{1,128}$ ]] || { echo "invalid release correlation_id" >&2; exit 1; }
+          split_release=false
+          if [[ -n "${expected_mesh_assets_sha256:-}${skippy_repository:-}${skippy_release:-}${expected_skippy_catalog_sha256:-}${inventory_artifact_id:-}${inventory_fixture_base64:-}" ]]; then
+            split_release=true
+            [[ -z "$expected_manifest_sha256" ]] || { echo "split release cannot include the legacy manifest digest" >&2; exit 1; }
+            [[ "$expected_mesh_sha" =~ ^[0-9a-f]{40}$ ]] || { echo "split release requires expected_mesh_sha" >&2; exit 1; }
+            [[ "$expected_mesh_assets_sha256" =~ ^[0-9a-f]{64}$ ]] || { echo "split release requires expected_mesh_assets_sha256" >&2; exit 1; }
+            [[ "$skippy_release" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]] || { echo "split release requires a Skippy release tag" >&2; exit 1; }
+            [[ "$expected_skippy_catalog_sha256" =~ ^[0-9a-f]{64}$ ]] || { echo "split release requires expected_skippy_catalog_sha256" >&2; exit 1; }
+            if [[ "$GITHUB_EVENT_NAME" == repository_dispatch ]]; then
+              [[ "$correlation_id" =~ ^mesh-[1-9][0-9]*-[1-9][0-9]*$ && -n "${DISPATCH_CORRELATION_ID:-}" ]] || { echo "split release requires a MeshLLM dispatch correlation ID" >&2; exit 1; }
+            else
+              [[ "$dry_run" == true && "$publish_images" == false && "$publish_release_assets" == false && "$publish_npm" == false ]] || { echo "manual split release is validation-only" >&2; exit 1; }
+              skippy_repository=Mesh-LLM/skippy
+            fi
+            [[ "$skippy_repository" == Mesh-LLM/skippy ]] || { echo "only Mesh-LLM/skippy is accepted" >&2; exit 1; }
+          fi
           if [[ "$GITHUB_EVENT_NAME" == repository_dispatch ]]; then
+            [[ -z "${DISPATCH_INVENTORY_ARTIFACT_ID:-}${inventory_artifact_id:-}${DISPATCH_INVENTORY_FIXTURE_BASE64:-}${inventory_fixture_base64:-}" ]] || { echo "inventory fixtures are manual dry-run inputs only" >&2; exit 1; }
+          fi
+          if [[ "$GITHUB_EVENT_NAME" == repository_dispatch && "$split_release" == false ]]; then
             if [[ -n "${DISPATCH_EXPECTED_MESH_SHA:-}" || -n "${DISPATCH_EXPECTED_MANIFEST_SHA256:-}" || -n "${DISPATCH_CORRELATION_ID:-}" ]]; then
               [[ "$expected_mesh_sha" =~ ^[0-9a-f]{40}$ ]] || { echo "identity-bound dispatch requires expected_mesh_sha" >&2; exit 1; }
               [[ "$expected_manifest_sha256" =~ ^[0-9a-f]{64}$ ]] || { echo "identity-bound dispatch requires expected_manifest_sha256" >&2; exit 1; }
@@ -214,15 +281,51 @@ jobs:
             }
           }
           validate_expected_mesh_sha "$expected_mesh_sha" "$mesh_sha"
-          manifest_file="$RUNNER_TEMP/native-runtimes.json"
-          gh release download "$ref" --repo "$repository" --pattern native-runtimes.json --dir "$RUNNER_TEMP" --clobber
-          [[ -s "$manifest_file" ]] || { echo "upstream native runtime manifest is missing" >&2; exit 1; }
-          manifest_sha256="$(sha256sum "$manifest_file" | cut -d ' ' -f 1)"
-          if [[ -n "$expected_manifest_sha256" ]]; then
-            [[ "$expected_manifest_sha256" =~ ^[0-9a-f]{64}$ && "$manifest_sha256" == "$expected_manifest_sha256" ]] || {
-              echo "upstream native runtime manifest digest does not match dispatch" >&2
-              exit 1
-            }
+          manifest_sha256=
+          mesh_assets_sha256=
+          skippy_catalog_sha256=
+          if [[ "$split_release" == true ]]; then
+            sources="$(mktemp -d "$RUNNER_TEMP/split-release.XXXXXX")"
+            [[ -z "$inventory_artifact_id" || -z "$inventory_fixture_base64" ]] || { echo "supply only one inventory fixture source" >&2; exit 1; }
+            if [[ -n "$inventory_artifact_id" ]]; then
+              [[ "$upstream_prerelease" == true && "$inventory_artifact_id" =~ ^[1-9][0-9]*$ ]] || { echo "invalid inventory fixture request" >&2; exit 1; }
+              artifact_api="repos/$repository/actions/artifacts/$inventory_artifact_id"
+              workflow_id="$(gh api "$artifact_api" --jq '. | select(.name == "mesh-packaging-inventory" and .expired == false and (.size_in_bytes > 0 and .size_in_bytes < 1048576)) | .workflow_run.id')"
+              [[ "$workflow_id" =~ ^[1-9][0-9]*$ ]] || { echo "invalid inventory fixture artifact" >&2; exit 1; }
+              gh api "repos/$repository/actions/runs/$workflow_id" | jq -e \
+                '.path == ".github/workflows/packaging-inventory.yml" and .event == "workflow_dispatch" and .head_branch == "main" and .conclusion == "success"' >/dev/null
+              gh api "$artifact_api/zip" > "$sources/fixture.zip"
+              [[ "$(unzip -Z1 "$sources/fixture.zip")" == release-assets.sha256 ]] || { echo "unexpected inventory fixture ZIP contents" >&2; exit 1; }
+              # Read the single member without honoring any path or type metadata.
+              [[ "$(unzip -l "$sources/fixture.zip" release-assets.sha256 | awk '/^[[:space:]]*[0-9]+[[:space:]].* release-assets\.sha256$/ { print $1 }')" =~ ^[1-9][0-9]{0,5}$ ]] || { echo "oversize inventory fixture" >&2; exit 1; }
+              unzip -p "$sources/fixture.zip" release-assets.sha256 > "$sources/release-assets.sha256"
+              rm "$sources/fixture.zip"
+            elif [[ -n "$inventory_fixture_base64" ]]; then
+              [[ "$upstream_prerelease" == true && ${#inventory_fixture_base64} -le 65536 && "$inventory_fixture_base64" =~ ^[A-Za-z0-9+/]+=*$ ]] || { echo "invalid base64 inventory fixture" >&2; exit 1; }
+              printf '%s' "$inventory_fixture_base64" | base64 --decode > "$sources/release-assets.sha256"
+            else
+              gh release download "$ref" --repo "$repository" --pattern release-assets.sha256 --dir "$sources"
+            fi
+            gh api "repos/$skippy_repository/releases/tags/$skippy_release" | jq -e '.draft == false' >/dev/null
+            gh release download "$skippy_release" --repo "$skippy_repository" --pattern native-runtimes.json --dir "$sources"
+            node --experimental-strip-types scripts/split-release.ts validate \
+              --inventory "$sources/release-assets.sha256" --inventory-sha256 "$expected_mesh_assets_sha256" \
+              --catalog "$sources/native-runtimes.json" --catalog-sha256 "$expected_skippy_catalog_sha256" \
+              --skippy-tag "$skippy_release"
+            mesh_assets_sha256="$(sha256sum "$sources/release-assets.sha256" | cut -d ' ' -f 1)"
+            skippy_catalog_sha256="$(sha256sum "$sources/native-runtimes.json" | cut -d ' ' -f 1)"
+            echo "split_sources=$sources" >> "$GITHUB_OUTPUT"
+          else
+            manifest_file="$RUNNER_TEMP/native-runtimes.json"
+            gh release download "$ref" --repo "$repository" --pattern native-runtimes.json --dir "$RUNNER_TEMP" --clobber
+            [[ -s "$manifest_file" ]] || { echo "upstream native runtime manifest is missing" >&2; exit 1; }
+            manifest_sha256="$(sha256sum "$manifest_file" | cut -d ' ' -f 1)"
+            if [[ -n "$expected_manifest_sha256" ]]; then
+              [[ "$expected_manifest_sha256" =~ ^[0-9a-f]{64}$ && "$manifest_sha256" == "$expected_manifest_sha256" ]] || {
+                echo "upstream native runtime manifest digest does not match dispatch" >&2
+                exit 1
+              }
+            fi
           fi
           source_date_epoch="$(gh api "repos/$repository/commits/$mesh_sha" --jq '.commit.committer.date' | xargs -I{} date -u -d '{}' +%s)"
           [[ "$source_date_epoch" =~ ^[0-9]+$ ]] || { echo "invalid immutable source epoch" >&2; exit 1; }
@@ -232,6 +335,11 @@ jobs:
             echo "mesh_ref=$ref"
             echo "mesh_sha=$mesh_sha"
             echo "manifest_sha256=$manifest_sha256"
+            echo "split_release=$split_release"
+            echo "mesh_assets_sha256=$mesh_assets_sha256"
+            echo "skippy_repository=$skippy_repository"
+            echo "skippy_release=$skippy_release"
+            echo "skippy_catalog_sha256=$skippy_catalog_sha256"
             echo "correlation_id=$correlation_id"
             echo "source_date_epoch=$source_date_epoch"
             echo "mesh_version=$version"
@@ -246,6 +354,15 @@ jobs:
             echo "native_selector=$native_selector"
             echo "npm_selector=$npm_selector"
           } >> "$GITHUB_OUTPUT"
+      - id: split-sources
+        name: Retain verified split release inputs
+        if: steps.meta.outputs.split_release == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: split-release-inputs
+          path: ${{ steps.meta.outputs.split_sources }}
+          if-no-files-found: error
+          retention-days: 14
       - id: matrix
         env:
           VERSION: ${{ steps.meta.outputs.mesh_version }}
@@ -322,7 +439,14 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: '24'
+      - uses: actions/download-artifact@v8
+        if: needs.plan.outputs.split_release == 'true'
+        with:
+          artifact-ids: ${{ needs.plan.outputs.split_sources_id }}
+          path: split-release-inputs
+          merge-multiple: true
       - name: Download archive and checksum sidecar
+        if: needs.plan.outputs.split_release != 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -336,6 +460,38 @@ jobs:
             --source-url "${{ matrix.upstream_asset_url }}" \
             --version "${{ matrix.mesh_version }}" \
             --flavor "${{ matrix.upstream_flavor }}"
+      - name: Compose verified MeshLLM host and Skippy runtime
+        if: needs.plan.outputs.split_release == 'true'
+        env:
+          PLATFORM: ${{ matrix.platform }}
+          FLAVOR: ${{ matrix.upstream_flavor }}
+          MESH_TAG: ${{ needs.plan.outputs.mesh_ref }}
+          INVENTORY_SHA256: ${{ needs.plan.outputs.mesh_assets_sha256 }}
+          SKIPPY_TAG: ${{ needs.plan.outputs.skippy_release }}
+          CATALOG_SHA256: ${{ needs.plan.outputs.skippy_catalog_sha256 }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$PLATFORM" in
+            linux/amd64) target=x86_64-unknown-linux-gnu ;;
+            linux/arm64) target=aarch64-unknown-linux-gnu ;;
+            *) echo "unsupported split release platform" >&2; exit 1 ;;
+          esac
+          archive="mesh-llm-$MESH_TAG-$target.tar.gz"
+          url="https://github.com/Mesh-LLM/mesh-llm/releases/download/$MESH_TAG/$archive"
+          mkdir -p downloads
+          curl --fail --location --retry 3 --proto '=https' --tlsv1.2 --output "downloads/$archive" "$url"
+          curl --fail --location --retry 3 --proto '=https' --tlsv1.2 --output "downloads/$archive.sha256" "$url.sha256"
+          node --experimental-strip-types scripts/split-release.ts compose \
+            --inventory split-release-inputs/release-assets.sha256 --inventory-sha256 "$INVENTORY_SHA256" \
+            --catalog split-release-inputs/native-runtimes.json --catalog-sha256 "$CATALOG_SHA256" \
+            --skippy-tag "$SKIPPY_TAG" --mesh-tag "$MESH_TAG" \
+            --archive "downloads/$archive" --checksum "downloads/$archive.sha256" \
+            --output-dir artifacts/upstream --target "$target" --flavor "$FLAVOR"
+      - name: Prepare verified bundle and provenance artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
           mkdir -p artifacts/provenance
           jq --arg arch "${{ matrix.arch }}" --arg platform "${{ matrix.platform }}" \
             '. + {arch: $arch, platform: $platform}' \
@@ -412,9 +568,20 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: '24'
+      - uses: actions/download-artifact@v8
+        if: needs.plan.outputs.split_release == 'true'
+        with:
+          artifact-ids: ${{ needs.plan.outputs.split_sources_id }}
+          path: split-release-inputs
+          merge-multiple: true
       - name: Download, verify, and render formula
         env:
           PLAN: ${{ needs.plan.outputs.homebrew_plan }}
+          SPLIT_RELEASE: ${{ needs.plan.outputs.split_release }}
+          MESH_TAG: ${{ needs.plan.outputs.mesh_ref }}
+          INVENTORY_SHA256: ${{ needs.plan.outputs.mesh_assets_sha256 }}
+          SKIPPY_TAG: ${{ needs.plan.outputs.skippy_release }}
+          CATALOG_SHA256: ${{ needs.plan.outputs.skippy_catalog_sha256 }}
         shell: bash
         run: |
           set -euo pipefail
@@ -424,7 +591,16 @@ jobs:
           checksum_url="$(jq -r .upstream_checksum_url <<<"$PLAN")"
           curl --fail --location --retry 3 --output "$asset" "$asset_url"
           curl --fail --location --retry 3 --output "$checksum" "$checksum_url"
-          node --experimental-strip-types scripts/upstream-archive.ts --archive "$asset" --checksum "$checksum" --output-dir verified --source-url "$asset_url" --version "${{ needs.plan.outputs.mesh_version }}" --flavor metal
+          if [[ "$SPLIT_RELEASE" == true ]]; then
+            node --experimental-strip-types scripts/split-release.ts compose \
+              --inventory split-release-inputs/release-assets.sha256 --inventory-sha256 "$INVENTORY_SHA256" \
+              --catalog split-release-inputs/native-runtimes.json --catalog-sha256 "$CATALOG_SHA256" \
+              --skippy-tag "$SKIPPY_TAG" --mesh-tag "$MESH_TAG" \
+              --archive "$asset" --checksum "$checksum" --output-dir verified \
+              --target aarch64-apple-darwin --flavor metal --keep-bundled true
+          else
+            node --experimental-strip-types scripts/upstream-archive.ts --archive "$asset" --checksum "$checksum" --output-dir verified --source-url "$asset_url" --version "${{ needs.plan.outputs.mesh_version }}" --flavor metal
+          fi
           digest="$(jq -r .sha256 verified/upstream-provenance.json)"
           node --experimental-strip-types scripts/homebrew-release.ts --version "${{ needs.plan.outputs.mesh_version }}" --sha256 "$digest" --formula-output artifacts/homebrew/Formula/mesh-llm.rb
           # The hosted image currently carries an unrelated untrusted AWS tap.
@@ -459,6 +635,12 @@ jobs:
         with:
           node-version: '24'
           package-manager-cache: false
+      - uses: actions/download-artifact@v8
+        if: needs.plan.outputs.split_release == 'true'
+        with:
+          artifact-ids: ${{ needs.plan.outputs.split_sources_id }}
+          path: split-release-inputs
+          merge-multiple: true
       - name: Download, verify, and safely extract immutable addon
         shell: bash
         env:
@@ -466,6 +648,8 @@ jobs:
           NODE_SDK_TARGET: ${{ matrix.target }}
           MESH_REPOSITORY: ${{ needs.plan.outputs.mesh_repository }}
           MESH_REF: ${{ needs.plan.outputs.mesh_ref }}
+          SPLIT_RELEASE: ${{ needs.plan.outputs.split_release }}
+          INVENTORY_SHA256: ${{ needs.plan.outputs.mesh_assets_sha256 }}
         run: |
           set -euo pipefail
           archive="mesh-llm-node-sdk-addon-$MESH_VERSION-$NODE_SDK_TARGET.tar.gz"
@@ -475,6 +659,11 @@ jobs:
             --output "downloads/$archive" "$url"
           curl --fail --location --retry 3 --proto '=https' --tlsv1.2 \
             --output "downloads/$archive.sha256" "$url.sha256"
+          if [[ "$SPLIT_RELEASE" == true ]]; then
+            node --experimental-strip-types scripts/split-release.ts verify-assets \
+              --inventory split-release-inputs/release-assets.sha256 --inventory-sha256 "$INVENTORY_SHA256" \
+              --archive "downloads/$archive" --checksum "downloads/$archive.sha256"
+          fi
           node --experimental-strip-types scripts/upstream-node-addon.ts \
             --archive "downloads/$archive" \
             --checksum "downloads/$archive.sha256" \
@@ -1046,6 +1235,11 @@ jobs:
           MESH_REF: ${{ needs.plan.outputs.mesh_ref }}
           MESH_SHA: ${{ needs.plan.outputs.mesh_sha }}
           MANIFEST_SHA256: ${{ needs.plan.outputs.manifest_sha256 }}
+          SPLIT_RELEASE: ${{ needs.plan.outputs.split_release }}
+          MESH_ASSETS_SHA256: ${{ needs.plan.outputs.mesh_assets_sha256 }}
+          SKIPPY_REPOSITORY: ${{ needs.plan.outputs.skippy_repository }}
+          SKIPPY_RELEASE: ${{ needs.plan.outputs.skippy_release }}
+          SKIPPY_CATALOG_SHA256: ${{ needs.plan.outputs.skippy_catalog_sha256 }}
         shell: bash
         run: |
           set -euo pipefail
@@ -1071,6 +1265,9 @@ jobs:
             --arg status "$status" --arg correlation_id "$CORRELATION_ID" \
             --arg repository "$MESH_REPOSITORY" --arg ref "$MESH_REF" \
             --arg sha "$MESH_SHA" --arg manifest_sha256 "$MANIFEST_SHA256" \
+            --arg split "${SPLIT_RELEASE:-false}" --arg assets_sha256 "${MESH_ASSETS_SHA256:-}" \
+            --arg skippy_repository "${SKIPPY_REPOSITORY:-}" --arg skippy_release "${SKIPPY_RELEASE:-}" \
+            --arg catalog_sha256 "${SKIPPY_CATALOG_SHA256:-}" \
             --argjson run_id "$GITHUB_RUN_ID" --argjson run_attempt "$GITHUB_RUN_ATTEMPT" \
             --arg plan "$PLAN" --arg upstream "$UPSTREAM" --arg package_images "$PACKAGE_IMAGES" \
             --arg homebrew "$HOMEBREW" --arg release_assembly "$RELEASE_ASSEMBLY" \
@@ -1079,7 +1276,17 @@ jobs:
             --arg publish_images_requested "$PUBLISH_IMAGES_REQUESTED" \
             --arg publish_assets_requested "$PUBLISH_ASSETS_REQUESTED" \
             --arg publish_npm_requested "$PUBLISH_NPM_REQUESTED" \
-            '{schema:"mesh-packaging-readiness-v1",status:$status,correlation_id:$correlation_id,packaging_run_id:$run_id,packaging_run_attempt:$run_attempt,upstream:{repository:$repository,ref:$ref,sha:$sha,manifest_sha256:$manifest_sha256},requested:{publish_images:$publish_images_requested,publish_release_assets:$publish_assets_requested,publish_npm:$publish_npm_requested},results:{plan:$plan,upstream:$upstream,package_images:$package_images,homebrew:$homebrew,release_assembly:$release_assembly,npm_addons:$npm_addons,npm_package:$npm_package,npm_preflight:$npm_preflight,publish_npm:$publish_npm,image_index:$image_index,promote_images:$promote_images,publish_release_assets:$publish_assets}}' \
+            '{
+               status:$status,correlation_id:$correlation_id,packaging_run_id:$run_id,packaging_run_attempt:$run_attempt,
+               upstream:{repository:$repository,ref:$ref,sha:$sha},
+               requested:{publish_images:$publish_images_requested,publish_release_assets:$publish_assets_requested,publish_npm:$publish_npm_requested},
+               results:{plan:$plan,upstream:$upstream,package_images:$package_images,homebrew:$homebrew,release_assembly:$release_assembly,npm_addons:$npm_addons,npm_package:$npm_package,npm_preflight:$npm_preflight,publish_npm:$publish_npm,image_index:$image_index,promote_images:$promote_images,publish_release_assets:$publish_assets}
+             } | if $split == "true" then
+               .schema = "mesh-packaging-readiness-v2" | .upstream.assets_sha256 = $assets_sha256 |
+               .skippy = {repository:$skippy_repository,release:$skippy_release,catalog_sha256:$catalog_sha256}
+             else
+               .schema = "mesh-packaging-readiness-v1" | .upstream.manifest_sha256 = $manifest_sha256
+             end' \
             | tee packaging-readiness.json
           [[ "$status" == success ]]
       - uses: actions/upload-artifact@v7

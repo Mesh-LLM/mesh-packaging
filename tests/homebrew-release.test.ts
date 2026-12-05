@@ -131,7 +131,7 @@ test("formula ships the native runtime past keg relocation and proves it loads",
   // `runtime list` exits 0 and still prints a warning naming any rejected
   // runtime, so asserting on "native runtime" alone passes on a broken install.
   assert.doesNotMatch(template, /assert_match "native runtime"/);
-  assert.match(template, /assert_match "meshllm-native-runtime-darwin-aarch64-metal", runtimes/);
+  assert.match(template, /assert_match manifest\.fetch\("runtime"\)\.fetch\("id"\), runtimes/);
   assert.match(template, /refute_match "malformed native runtime", runtimes/);
   assert.match(template, /refute_match "No local native runtimes found", runtimes/);
 });

@@ -1,5 +1,12 @@
 # Production Readiness TODO
 
+- [ ] Validate the split MeshLLM and Skippy release handoff through packaging.
+  QA: verify the tag, asset inventory, host-import report, catalog, and archive
+  digests and reject wrong inputs in local fixtures. Run all native, Docker,
+  Homebrew, and npm lanes using published MeshLLM and Skippy assets with
+  publication disabled, then check the v2 readiness receipt and original
+  executable modes. Keep legacy release validation passing.
+
 - [x] Keep runtime tools executable in native packages and images.
   QA: reproduce the mode loss with the workflow's artifact actions; build a
   `.deb` and an Arch package from the published 0.80.0 CPU archive through the

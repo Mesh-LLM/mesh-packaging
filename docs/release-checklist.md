@@ -16,10 +16,20 @@
   Packaging checks every recorded digest and rejects unexpected or
   traversal-prone outer entries.
 - [ ] The full matrix matches the current release asset inventory. Unsupported channels remain disabled rather than inferred.
+- [ ] For a split release, verify the dispatched SHA-256 of `release-assets.sha256`
+  and every consumed MeshLLM asset. Bind each runtime archive and its declared
+  files to the separately verified Skippy `native-runtimes.json` catalog.
+  Match each host-import report to the binary in its host archive.
 
 ## Dry-run QA
 
 - [ ] A full `dry_run=true` workflow succeeds with publish jobs skipped.
+- [ ] For a split release rehearsal, set `expected_mesh_sha`,
+  `expected_mesh_assets_sha256`, `skippy_release`, and
+  `expected_skippy_catalog_sha256`. For an already-published prerelease, supply
+  the producer's exact `expected_mesh_inventory_artifact_id` or the bytes of
+  its downloaded inventory via `mesh_inventory_fixture_base64`. Leave all
+  publication switches off. Live dispatch uses the upstream inventory asset.
 - [ ] The unfiltered dry run assembles exactly 11 package rows and 47 release
   assets. `SHA256SUMS` exactly covers every non-manifest asset, and the single
   aggregate `provenance.json` contains 11 unique package name/SHA-256 subjects.
@@ -53,11 +63,13 @@
 - [ ] For a stable upstream release with the complete GPU matrix, the upstream
   packaging verification job succeeds. It waits for the matching terminal
   packaging run and attempt, verifies the
-  receipt's exact upstream tag commit, native manifest digest, supplied
+  receipt's exact upstream tag commit, MeshLLM asset inventory digest,
+  Skippy release and catalog digest, supplied
   `mesh-<upstream-run>-<attempt>` correlation ID, and every requested channel
   result. A failed or missing receipt fails the job. For manual backfills and
   historical legacy dispatches, the operator verifies the receipt directly.
-  Legacy dispatches use `legacy-<run>-<attempt>`.
+  Historical v1 receipts record the MeshLLM native manifest digest. Legacy
+  dispatches without a correlation ID use `legacy-<run>-<attempt>`.
 - [ ] A reviewer confirms the selected publish switches and the `release` environment gate.
 - [ ] GHCR tags match `docs/tagging.md`; pushed digests receive provenance attestations.
 - [ ] The canonical image index binds every selected row to its digest-qualified
