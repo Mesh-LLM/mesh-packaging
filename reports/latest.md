@@ -1,6 +1,6 @@
 # CI timing history
 
-1001 recorded attempts. 5614 separate job cohorts. 42 cohorts have a regression signal.
+1002 recorded attempts. 5622 separate job cohorts. 42 cohorts have a regression signal.
 
 Signals require at least 5 known samples in each window and a 20% median increase. Queue and execution are evaluated separately. These are observations across different commits, not proof of a cause.
 
@@ -59,7 +59,6 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 
 | Repository / workflow | Attempt | Result | Attempt elapsed | Job execution sum | Rerun delay | Observed run artifact bytes |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Mesh-LLM/mesh-llm / PR · macOS | [45982926931/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45982926931/attempts/1) | success | 33s | 29s | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Linux | [45982927150/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45982927150/attempts/1) | success | 1780s | 5564s | unknown | 407043944 |
 | Mesh-LLM/mesh-llm / PR · Quality | [45983210419/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45983210419/attempts/1) | success | 2593s | 3534s | unknown | 1237 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [45987682798/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45987682798/attempts/1) | cancelled | 112s | unknown | unknown | 1284031 |
@@ -88,13 +87,13 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-llm / Release | [47184549631/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/47184549631/attempts/2) | success | 6753s | 6745s | 1700s | 1915081177 |
 | Mesh-LLM/mesh-packaging / Packaging Precheck | [47474857294/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474857294/attempts/1) | failure | 50s | 48s | unknown | 0 |
 | Mesh-LLM/mesh-packaging / Packaging · v0.81.0-rc.2 | [47474875466/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1) | failure | 176s | 803s | unknown | 309671336 |
+| Mesh-LLM/mesh-packaging / Packaging · v0.81.0-rc.2 | [47475246244/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1) | failure | 186s | 1126s | unknown | 8369584093 |
 | Mesh-LLM/mesh-packaging / Packaging Precheck | [47475247105/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475247105/attempts/1) | success | 142s | 139s | unknown | 0 |
 
 Job execution sums include overlapping jobs and are not wall-clock durations. Artifact bytes preserve unique IDs ever observed for the whole run, including artifacts no longer listed by GitHub, and must not be summed across rerun attempts. Reused successful jobs are excluded from rerun execution. Attempt elapsed includes queueing and gaps between jobs.
 
 ## Recent failures and cancellations
 
-- [Mesh-LLM/mesh-llm 45965044931/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965044931/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 45965044970/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965044970/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 45965045435/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965045435/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 45965329113/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965329113/attempts/1): action_required.
@@ -148,6 +147,9 @@ Job execution sums include overlapping jobs and are not wall-clock durations. Ar
   - Verify upstream mesh-llm-v0.81.0-rc.2-x86_64-unknown-linux-gnu-vulkan.tar.gz: Compose verified MeshLLM host and Skippy runtime.
   - Verify upstream mesh-llm-v0.81.0-rc.2-x86_64-unknown-linux-gnu-rocm.tar.gz: Compose verified MeshLLM host and Skippy runtime.
   - Verify upstream mesh-llm-v0.81.0-rc.2-aarch64-unknown-linux-gnu-cuda-13.tar.gz: Compose verified MeshLLM host and Skippy runtime.
+  - Packaging readiness manifest: Enforce packaging readiness.
+- [Mesh-LLM/mesh-packaging 47475246244/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1): failure.
+  - Verify upstream mesh-llm-v0.81.0-rc.2-x86_64-unknown-linux-gnu-vulkan.tar.gz: Compose verified MeshLLM host and Skippy runtime.
   - Packaging readiness manifest: Enforce packaging readiness.
 
 ## Optional runner image producer evidence
