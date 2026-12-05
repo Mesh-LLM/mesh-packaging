@@ -1,5 +1,5 @@
 {
-  "attempts": 1005,
+  "attempts": 1006,
   "cohorts": [
     {
       "baseline_samples": [
@@ -1888,6 +1888,72 @@
           "ubuntu-24.04"
         ],
         "workflow": ".github/workflows/pr_quality.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 293,
+          "job_id": 145551564006,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 293,
+          "p95": 293
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "018125820fd50576",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": "12.9.2",
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-cuda-12.9.2-amd64 / Build and test local final image",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-cuda-12.9.2-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
       },
       "queue": {
         "baseline": {
@@ -10033,6 +10099,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 477,
+          "job_id": 145549374910,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 477,
+          "p95": 477
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "0693bfe9c083ccff",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": "12.9.2",
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-cuda-12.9.2-amd64 / Produce native package",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-cuda-12.9.2-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": null,
           "job_id": 132353835498,
           "observed_at": "2026-11-14T05:40:08.000Z",
@@ -13635,6 +13767,72 @@
           "count": 1,
           "median": 123,
           "p95": 123
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 243,
+          "job_id": 145549374914,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 243,
+          "p95": 243
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "0930679e2e92b498",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "rocm",
+        "backend_version": "7.0",
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-rocm-7.0-amd64 / Produce native package",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-rocm-7.0-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -18086,17 +18284,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 100,
-          "job_id": 145533086080,
-          "observed_at": "2026-12-05T03:48:17.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 47475246244,
-          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1"
-        }
-      ],
-      "candidate_samples": [
-        {
           "execution_seconds": 98,
           "job_id": 145535411999,
           "observed_at": "2026-12-05T03:56:29.000Z",
@@ -18106,18 +18293,29 @@
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
         }
       ],
+      "candidate_samples": [
+        {
+          "execution_seconds": 115,
+          "job_id": 145548628874,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
           "count": 1,
-          "median": 100,
-          "p95": 100
+          "median": 98,
+          "p95": 98
         },
         "candidate": {
           "count": 1,
-          "median": 98,
-          "p95": 98
+          "median": 115,
+          "p95": 115
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -18146,8 +18344,8 @@
       "queue": {
         "baseline": {
           "count": 1,
-          "median": 3,
-          "p95": 3
+          "median": 2,
+          "p95": 2
         },
         "candidate": {
           "count": 1,
@@ -18157,7 +18355,7 @@
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 2
+      "total_samples": 3
     },
     {
       "baseline_samples": [
@@ -28045,6 +28243,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 38,
+          "job_id": 145549700141,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 1,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 38,
+          "p95": 38
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "1231357683a30e74",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "vulkan",
+        "backend_version": null,
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-vulkan-amd64 / Build and test local final image",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-vulkan-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 1,
+          "p95": 1
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 89,
           "job_id": 128303046635,
           "observed_at": "2026-11-07T04:32:55.000Z",
@@ -28372,8 +28636,7 @@
       "total_samples": 1
     },
     {
-      "baseline_samples": [],
-      "candidate_samples": [
+      "baseline_samples": [
         {
           "execution_seconds": 38,
           "job_id": 145535412161,
@@ -28384,13 +28647,24 @@
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
         }
       ],
+      "candidate_samples": [
+        {
+          "execution_seconds": 38,
+          "job_id": 145548628987,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 0,
-          "median": null,
-          "p95": null
+          "count": 1,
+          "median": 38,
+          "p95": 38
         },
         "candidate": {
           "count": 1,
@@ -28423,9 +28697,9 @@
       },
       "queue": {
         "baseline": {
-          "count": 0,
-          "median": null,
-          "p95": null
+          "count": 1,
+          "median": 2,
+          "p95": 2
         },
         "candidate": {
           "count": 1,
@@ -28435,7 +28709,7 @@
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 1
+      "total_samples": 2
     },
     {
       "baseline_samples": [],
@@ -30338,6 +30612,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 9,
+          "job_id": 145531933049,
+          "observed_at": "2026-12-05T03:44:10.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47474875466,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1"
+        },
+        {
           "execution_seconds": 12,
           "job_id": 145533085992,
           "observed_at": "2026-12-05T03:48:17.000Z",
@@ -30356,19 +30639,28 @@
           "run_attempt": 1,
           "run_id": 47475948847,
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
+        },
+        {
+          "execution_seconds": 21,
+          "job_id": 145548628930,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 1,
-          "median": 12,
+          "count": 2,
+          "median": 10.5,
           "p95": 12
         },
         "candidate": {
-          "count": 1,
-          "median": 23,
+          "count": 2,
+          "median": 22,
           "p95": 23
         },
         "change_percent": null,
@@ -30397,19 +30689,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 1,
-          "median": 1,
-          "p95": 1
+          "count": 2,
+          "median": 1.5,
+          "p95": 2
         },
         "candidate": {
-          "count": 1,
-          "median": 3,
+          "count": 2,
+          "median": 2.5,
           "p95": 3
         },
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 3
+      "total_samples": 4
     },
     {
       "baseline_samples": [],
@@ -32266,6 +32558,72 @@
         "status": "insufficient_samples"
       },
       "total_samples": 2
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 80,
+          "job_id": 145549374776,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 80,
+          "p95": 80
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "15226fcf4244b087",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "cpu",
+        "backend_version": null,
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-cpu-arm64 / Produce native package",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-cpu-arm64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 4,
+          "p95": 4
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
     },
     {
       "baseline_samples": [
@@ -52700,6 +53058,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 55,
+          "job_id": 145532383992,
+          "observed_at": "2026-12-05T03:44:10.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 47474875466,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1"
+        },
+        {
           "execution_seconds": 50,
           "job_id": 145533519870,
           "observed_at": "2026-12-05T03:48:17.000Z",
@@ -52718,19 +53085,28 @@
           "run_attempt": 1,
           "run_id": 47475948847,
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
+        },
+        {
+          "execution_seconds": 45,
+          "job_id": 145549023842,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 1,
-          "median": 50,
-          "p95": 50
+          "count": 2,
+          "median": 52.5,
+          "p95": 55
         },
         "candidate": {
-          "count": 1,
-          "median": 57,
+          "count": 2,
+          "median": 51,
           "p95": 57
         },
         "change_percent": null,
@@ -52759,19 +53135,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 1,
-          "median": 2,
-          "p95": 2
+          "count": 2,
+          "median": 2.5,
+          "p95": 3
         },
         "candidate": {
-          "count": 1,
+          "count": 2,
           "median": 2,
           "p95": 2
         },
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 3
+      "total_samples": 4
     },
     {
       "baseline_samples": [],
@@ -58146,6 +58522,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 40,
+          "job_id": 145532384025,
+          "observed_at": "2026-12-05T03:44:10.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 47474875466,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1"
+        },
+        {
           "execution_seconds": 44,
           "job_id": 145533519861,
           "observed_at": "2026-12-05T03:48:17.000Z",
@@ -58164,20 +58549,29 @@
           "run_attempt": 1,
           "run_id": 47475948847,
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
+        },
+        {
+          "execution_seconds": 41,
+          "job_id": 145549023862,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 1,
-          "median": 44,
+          "count": 2,
+          "median": 42,
           "p95": 44
         },
         "candidate": {
-          "count": 1,
-          "median": 28,
-          "p95": 28
+          "count": 2,
+          "median": 34.5,
+          "p95": 41
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -58205,19 +58599,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 1,
+          "count": 2,
           "median": 3,
           "p95": 3
         },
         "candidate": {
-          "count": 1,
-          "median": 1,
-          "p95": 1
+          "count": 2,
+          "median": 2,
+          "p95": 3
         },
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 3
+      "total_samples": 4
     },
     {
       "baseline_samples": [
@@ -63056,6 +63450,72 @@
           "ubuntu-24.04"
         ],
         "workflow": ".github/workflows/pr_quality.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 51,
+          "job_id": 145549857897,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 51,
+          "p95": 51
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "291d4e0de96cf5e1",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cpu",
+        "backend_version": null,
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-cpu-amd64 / Build and test local final image",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-cpu-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
       },
       "queue": {
         "baseline": {
@@ -70901,6 +71361,72 @@
           "count": 1,
           "median": 38,
           "p95": 38
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 184,
+          "job_id": 145549374825,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 184,
+          "p95": 184
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "2d160fc3a8a4729a",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": "13.3.1",
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image arch-cuda-13.3.1-amd64 / Produce native package",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "arch-cuda-13.3.1-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -106829,6 +107355,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 17,
+          "job_id": 145532384033,
+          "observed_at": "2026-12-05T03:44:10.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47474875466,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1"
+        },
+        {
           "execution_seconds": 21,
           "job_id": 145533519884,
           "observed_at": "2026-12-05T03:48:17.000Z",
@@ -106847,19 +107382,28 @@
           "run_attempt": 1,
           "run_id": 47475948847,
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
+        },
+        {
+          "execution_seconds": 17,
+          "job_id": 145549023839,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 1,
-          "median": 21,
+          "count": 2,
+          "median": 19,
           "p95": 21
         },
         "candidate": {
-          "count": 1,
-          "median": 21,
+          "count": 2,
+          "median": 19,
           "p95": 21
         },
         "change_percent": null,
@@ -106888,19 +107432,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 1,
+          "count": 2,
           "median": 2,
           "p95": 2
         },
         "candidate": {
-          "count": 1,
+          "count": 2,
           "median": 2,
           "p95": 2
         },
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 3
+      "total_samples": 4
     },
     {
       "baseline_samples": [
@@ -109832,6 +110376,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 67,
+          "job_id": 145549374859,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 67,
+          "p95": 67
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "449cb822b22fdc7a",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "vulkan",
+        "backend_version": null,
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-vulkan-amd64 / Produce native package",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-vulkan-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 7,
           "job_id": 130343520574,
           "observed_at": "2026-11-11T05:22:29.000Z",
@@ -110455,17 +111065,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 131,
-          "job_id": 145533086096,
-          "observed_at": "2026-12-05T03:48:17.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 47475246244,
-          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1"
-        }
-      ],
-      "candidate_samples": [
-        {
           "execution_seconds": 118,
           "job_id": 145535412245,
           "observed_at": "2026-12-05T03:56:29.000Z",
@@ -110475,18 +111074,29 @@
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
         }
       ],
+      "candidate_samples": [
+        {
+          "execution_seconds": 119,
+          "job_id": 145548629005,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
           "count": 1,
-          "median": 131,
-          "p95": 131
+          "median": 118,
+          "p95": 118
         },
         "candidate": {
           "count": 1,
-          "median": 118,
-          "p95": 118
+          "median": 119,
+          "p95": 119
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -110515,8 +111125,8 @@
       "queue": {
         "baseline": {
           "count": 1,
-          "median": 3,
-          "p95": 3
+          "median": 4,
+          "p95": 4
         },
         "candidate": {
           "count": 1,
@@ -110526,7 +111136,7 @@
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 2
+      "total_samples": 3
     },
     {
       "baseline_samples": [],
@@ -112151,6 +112761,72 @@
         "status": "insufficient_samples"
       },
       "total_samples": 2
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 229,
+          "job_id": 145550496430,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 1,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 229,
+          "p95": 229
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "45b4daaa0d8e1130",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "rocm",
+        "backend_version": "7.0",
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-rocm-7.0-amd64 / Build and test local final image",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-rocm-7.0-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 1,
+          "p95": 1
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
     },
     {
       "baseline_samples": [],
@@ -121083,6 +121759,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 17,
+          "job_id": 145531933103,
+          "observed_at": "2026-12-05T03:44:10.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47474875466,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1"
+        },
+        {
           "execution_seconds": 21,
           "job_id": 145533086050,
           "observed_at": "2026-12-05T03:48:17.000Z",
@@ -121101,19 +121786,28 @@
           "run_attempt": 1,
           "run_id": 47475948847,
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
+        },
+        {
+          "execution_seconds": 12,
+          "job_id": 145548628946,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 1,
-          "median": 21,
+          "count": 2,
+          "median": 19,
           "p95": 21
         },
         "candidate": {
-          "count": 1,
-          "median": 15,
+          "count": 2,
+          "median": 13.5,
           "p95": 15
         },
         "change_percent": null,
@@ -121142,19 +121836,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 1,
-          "median": 1,
-          "p95": 1
+          "count": 2,
+          "median": 1.5,
+          "p95": 2
         },
         "candidate": {
-          "count": 1,
+          "count": 2,
           "median": 2,
           "p95": 2
         },
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 3
+      "total_samples": 4
     },
     {
       "baseline_samples": [
@@ -122175,6 +122869,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 26,
+          "job_id": 145531933081,
+          "observed_at": "2026-12-05T03:44:10.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 47474875466,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1"
+        },
+        {
           "execution_seconds": 24,
           "job_id": 145533086079,
           "observed_at": "2026-12-05T03:48:17.000Z",
@@ -122193,20 +122896,29 @@
           "run_attempt": 1,
           "run_id": 47475948847,
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
+        },
+        {
+          "execution_seconds": 16,
+          "job_id": 145548628919,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 1,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 1,
-          "median": 24,
-          "p95": 24
+          "count": 2,
+          "median": 25,
+          "p95": 26
         },
         "candidate": {
-          "count": 1,
-          "median": 11,
-          "p95": 11
+          "count": 2,
+          "median": 13.5,
+          "p95": 16
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -122234,19 +122946,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 1,
-          "median": 2,
-          "p95": 2
+          "count": 2,
+          "median": 2.5,
+          "p95": 3
         },
         "candidate": {
-          "count": 1,
-          "median": 2,
+          "count": 2,
+          "median": 1.5,
           "p95": 2
         },
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 3
+      "total_samples": 4
     },
     {
       "baseline_samples": [
@@ -136021,17 +136733,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 142,
-          "job_id": 145533086172,
-          "observed_at": "2026-12-05T03:48:17.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 47475246244,
-          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1"
-        }
-      ],
-      "candidate_samples": [
-        {
           "execution_seconds": 137,
           "job_id": 145535412167,
           "observed_at": "2026-12-05T03:56:29.000Z",
@@ -136041,18 +136742,29 @@
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
         }
       ],
+      "candidate_samples": [
+        {
+          "execution_seconds": 141,
+          "job_id": 145548628968,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
           "count": 1,
-          "median": 142,
-          "p95": 142
+          "median": 137,
+          "p95": 137
         },
         "candidate": {
           "count": 1,
-          "median": 137,
-          "p95": 137
+          "median": 141,
+          "p95": 141
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -136092,7 +136804,7 @@
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 2
+      "total_samples": 3
     },
     {
       "baseline_samples": [],
@@ -136494,6 +137206,72 @@
           "count": 1,
           "median": 1,
           "p95": 1
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 67,
+          "job_id": 145549774299,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 67,
+          "p95": 67
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "539b03e6043d5d6e",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "cpu",
+        "backend_version": null,
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-cpu-arm64 / Build and test local final image",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-cpu-arm64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 4,
+          "p95": 4
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -137676,6 +138454,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 269,
+          "job_id": 145549374757,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 269,
+          "p95": 269
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "548908f681b8a8a3",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": "12.9.2",
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-cuda-12.9.2-arm64 / Produce native package",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-cuda-12.9.2-arm64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 4,
+          "p95": 4
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 107,
           "job_id": 103918734710,
           "observed_at": "2026-09-14T09:05:23.000Z",
@@ -137732,6 +138576,72 @@
           "count": 1,
           "median": 2545,
           "p95": 2545
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 132,
+          "job_id": 145550627798,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 132,
+          "p95": 132
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "54b9a9ce69a56302",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": "13.1.2",
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-cuda-13.1.2-arm64 / Build and test local final image",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-cuda-13.1.2-arm64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 4,
+          "p95": 4
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -140779,17 +141689,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 122,
-          "job_id": 145533086088,
-          "observed_at": "2026-12-05T03:48:17.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 47475246244,
-          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1"
-        }
-      ],
-      "candidate_samples": [
-        {
           "execution_seconds": 162,
           "job_id": 145535412139,
           "observed_at": "2026-12-05T03:56:29.000Z",
@@ -140799,18 +141698,29 @@
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
         }
       ],
+      "candidate_samples": [
+        {
+          "execution_seconds": 124,
+          "job_id": 145548629050,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
           "count": 1,
-          "median": 122,
-          "p95": 122
+          "median": 162,
+          "p95": 162
         },
         "candidate": {
           "count": 1,
-          "median": 162,
-          "p95": 162
+          "median": 124,
+          "p95": 124
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -140839,8 +141749,8 @@
       "queue": {
         "baseline": {
           "count": 1,
-          "median": 3,
-          "p95": 3
+          "median": 4,
+          "p95": 4
         },
         "candidate": {
           "count": 1,
@@ -140850,7 +141760,7 @@
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 2
+      "total_samples": 3
     },
     {
       "baseline_samples": [],
@@ -178691,6 +179601,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 356,
+          "job_id": 145549374863,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 356,
+          "p95": 356
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "6ec959e30fac4251",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": "13.1.2",
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-cuda-13.1.2-amd64 / Produce native package",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-cuda-13.1.2-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 731,
           "job_id": 121150147486,
           "observed_at": "2026-10-25T10:39:54.000Z",
@@ -184696,6 +185672,72 @@
         "status": "insufficient_samples"
       },
       "total_samples": 3
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 74,
+          "job_id": 145549637162,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 74,
+          "p95": 74
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "727180df659beabb",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "vulkan",
+        "backend_version": null,
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image arch-vulkan-amd64 / Build and test local final image",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "arch-vulkan-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
     },
     {
       "baseline_samples": [],
@@ -194482,6 +195524,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 16,
+          "job_id": 145531846540,
+          "observed_at": "2026-12-05T03:44:10.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47474875466,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1"
+        },
+        {
           "execution_seconds": 12,
           "job_id": 145533023755,
           "observed_at": "2026-12-05T03:48:17.000Z",
@@ -194500,20 +195551,29 @@
           "run_attempt": 1,
           "run_id": 47475948847,
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
+        },
+        {
+          "execution_seconds": 20,
+          "job_id": 145548532352,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 1,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 1,
-          "median": 12,
-          "p95": 12
+          "count": 2,
+          "median": 14,
+          "p95": 16
         },
         "candidate": {
-          "count": 1,
-          "median": 18,
-          "p95": 18
+          "count": 2,
+          "median": 19,
+          "p95": 20
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -194541,19 +195601,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 1,
+          "count": 2,
           "median": 2,
           "p95": 2
         },
         "candidate": {
-          "count": 1,
-          "median": 3,
+          "count": 2,
+          "median": 2,
           "p95": 3
         },
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 3
+      "total_samples": 4
     },
     {
       "baseline_samples": [],
@@ -205151,6 +206211,72 @@
           "count": 1,
           "median": 2,
           "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 219,
+          "job_id": 145552858278,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 1,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 219,
+          "p95": 219
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "7f7289072cf7071b",
+      "identity": {
+        "arch": null,
+        "attempt_kind": "first_attempt",
+        "backend": null,
+        "backend_version": null,
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Assemble immutable native package release evidence",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 1,
+          "p95": 1
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -235429,6 +236555,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 302,
+          "job_id": 145550227870,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 302,
+          "p95": 302
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "9268aa8dc4768559",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": "13.3.1",
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image arch-cuda-13.3.1-amd64 / Build and test local final image",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "arch-cuda-13.3.1-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 455,
           "job_id": 128304171120,
           "observed_at": "2026-11-07T04:34:51.000Z",
@@ -237400,17 +238592,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 20,
-          "job_id": 145533086195,
-          "observed_at": "2026-12-05T03:48:17.000Z",
-          "queue_seconds": 4,
-          "run_attempt": 1,
-          "run_id": 47475246244,
-          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1"
-        }
-      ],
-      "candidate_samples": [
-        {
           "execution_seconds": 24,
           "job_id": 145535412155,
           "observed_at": "2026-12-05T03:56:29.000Z",
@@ -237420,18 +238601,29 @@
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
         }
       ],
+      "candidate_samples": [
+        {
+          "execution_seconds": 25,
+          "job_id": 145548628990,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
           "count": 1,
-          "median": 20,
-          "p95": 20
+          "median": 24,
+          "p95": 24
         },
         "candidate": {
           "count": 1,
-          "median": 24,
-          "p95": 24
+          "median": 25,
+          "p95": 25
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -237471,7 +238663,7 @@
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 2
+      "total_samples": 3
     },
     {
       "baseline_samples": [],
@@ -252565,6 +253757,72 @@
           "count": 1,
           "median": 1,
           "p95": 1
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 198,
+          "job_id": 145550625692,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 198,
+          "p95": 198
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "9d60d796ca3e8c10",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": "12.9.2",
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-cuda-12.9.2-arm64 / Build and test local final image",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-cuda-12.9.2-arm64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 4,
+          "p95": 4
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -275493,8 +276751,7 @@
       "total_samples": 1
     },
     {
-      "baseline_samples": [],
-      "candidate_samples": [
+      "baseline_samples": [
         {
           "execution_seconds": 10,
           "job_id": 145536210969,
@@ -275505,18 +276762,29 @@
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
         }
       ],
+      "candidate_samples": [
+        {
+          "execution_seconds": 19,
+          "job_id": 145549273731,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 0,
-          "median": null,
-          "p95": null
-        },
-        "candidate": {
           "count": 1,
           "median": 10,
           "p95": 10
+        },
+        "candidate": {
+          "count": 1,
+          "median": 19,
+          "p95": 19
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -275544,19 +276812,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 0,
-          "median": null,
-          "p95": null
-        },
-        "candidate": {
           "count": 1,
           "median": 1,
           "p95": 1
         },
+        "candidate": {
+          "count": 1,
+          "median": 3,
+          "p95": 3
+        },
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 1
+      "total_samples": 2
     },
     {
       "baseline_samples": [],
@@ -284101,6 +285369,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 62,
+          "job_id": 145532065638,
+          "observed_at": "2026-12-05T03:44:10.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47474875466,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1"
+        },
+        {
           "execution_seconds": 59,
           "job_id": 145533223380,
           "observed_at": "2026-12-05T03:48:17.000Z",
@@ -284119,20 +285396,29 @@
           "run_attempt": 1,
           "run_id": 47475948847,
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
+        },
+        {
+          "execution_seconds": 60,
+          "job_id": 145548744267,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 1,
-          "median": 59,
-          "p95": 59
+          "count": 2,
+          "median": 60.5,
+          "p95": 62
         },
         "candidate": {
-          "count": 1,
-          "median": 56,
-          "p95": 56
+          "count": 2,
+          "median": 58,
+          "p95": 60
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -284160,19 +285446,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 1,
-          "median": 3,
+          "count": 2,
+          "median": 2.5,
           "p95": 3
         },
         "candidate": {
-          "count": 1,
+          "count": 2,
           "median": 2,
           "p95": 2
         },
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 3
+      "total_samples": 4
     },
     {
       "baseline_samples": [],
@@ -284457,6 +285743,72 @@
         "status": "insufficient_samples"
       },
       "total_samples": 2
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 5,
+          "job_id": 145553860543,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 5,
+          "p95": 5
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "b1bd36547c64984c",
+      "identity": {
+        "arch": null,
+        "attempt_kind": "first_attempt",
+        "backend": null,
+        "backend_version": null,
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Packaging readiness manifest",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
     },
     {
       "baseline_samples": [],
@@ -297927,6 +299279,72 @@
           "ubuntu-24.04"
         ],
         "workflow": ".github/workflows/pr_linux.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 366,
+          "job_id": 145551017626,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 366,
+          "p95": 366
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "ba3ee59425553992",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": "13.1.2",
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-cuda-13.1.2-amd64 / Build and test local final image",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-cuda-13.1.2-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
       },
       "queue": {
         "baseline": {
@@ -317750,17 +319168,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 102,
-          "job_id": 145533086156,
-          "observed_at": "2026-12-05T03:48:17.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 47475246244,
-          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1"
-        }
-      ],
-      "candidate_samples": [
-        {
           "execution_seconds": 87,
           "job_id": 145535412154,
           "observed_at": "2026-12-05T03:56:29.000Z",
@@ -317770,18 +319177,29 @@
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
         }
       ],
+      "candidate_samples": [
+        {
+          "execution_seconds": 94,
+          "job_id": 145548629010,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
           "count": 1,
-          "median": 102,
-          "p95": 102
+          "median": 87,
+          "p95": 87
         },
         "candidate": {
           "count": 1,
-          "median": 87,
-          "p95": 87
+          "median": 94,
+          "p95": 94
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -317821,7 +319239,7 @@
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 2
+      "total_samples": 3
     },
     {
       "baseline_samples": [],
@@ -334545,6 +335963,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 102,
+          "job_id": 145549374745,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 102,
+          "p95": 102
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "d19c73487c372e79",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cpu",
+        "backend_version": null,
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image arch-cpu-amd64 / Produce native package",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "arch-cpu-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 15,
           "job_id": 133127233031,
           "observed_at": "2026-11-16T06:11:01.000Z",
@@ -343933,6 +345417,72 @@
       "total_samples": 1
     },
     {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 101,
+          "job_id": 145549374680,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 101,
+          "p95": 101
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "d820b0b339848e0c",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cpu",
+        "backend_version": null,
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-cpu-amd64 / Produce native package",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-cpu-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
       "baseline_samples": [
         {
           "execution_seconds": 210,
@@ -349356,6 +350906,72 @@
           "count": 1,
           "median": 109,
           "p95": 109
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 69,
+          "job_id": 145549862244,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 69,
+          "p95": 69
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "db86ff408ec628b9",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cpu",
+        "backend_version": null,
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image arch-cpu-amd64 / Build and test local final image",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "arch-cpu-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 3,
+          "p95": 3
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -354829,6 +356445,72 @@
         "status": "within_threshold"
       },
       "total_samples": 10
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 53,
+          "job_id": 145549374712,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 53,
+          "p95": 53
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "ded3c71fac3ae1ef",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "vulkan",
+        "backend_version": null,
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image arch-vulkan-amd64 / Produce native package",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "arch-vulkan-amd64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
     },
     {
       "baseline_samples": [],
@@ -360606,6 +362288,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 270,
+          "job_id": 145549374860,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 270,
+          "p95": 270
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "e31b56b697ff9b30",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": "13.1.2",
+        "branch": "sunny/mesh-packaging-split-release",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Package and image ubuntu-cuda-13.1.2-arm64 / Produce native package",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-packaging",
+        "row_id": "ubuntu-cuda-13.1.2-arm64",
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/images-release.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 4,
+          "p95": 4
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 244,
           "job_id": 117597912444,
           "observed_at": "2026-10-18T05:38:29.000Z",
@@ -360737,6 +362485,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 15,
+          "job_id": 145531933135,
+          "observed_at": "2026-12-05T03:44:10.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47474875466,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1"
+        },
+        {
           "execution_seconds": 26,
           "job_id": 145533086084,
           "observed_at": "2026-12-05T03:48:17.000Z",
@@ -360755,20 +362512,29 @@
           "run_attempt": 1,
           "run_id": 47475948847,
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
+        },
+        {
+          "execution_seconds": 22,
+          "job_id": 145548628948,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 1,
-          "median": 26,
+          "count": 2,
+          "median": 20.5,
           "p95": 26
         },
         "candidate": {
-          "count": 1,
-          "median": 19,
-          "p95": 19
+          "count": 2,
+          "median": 20.5,
+          "p95": 22
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -360796,19 +362562,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 1,
+          "count": 2,
           "median": 2,
           "p95": 2
         },
         "candidate": {
-          "count": 1,
-          "median": 1,
-          "p95": 1
+          "count": 2,
+          "median": 2,
+          "p95": 3
         },
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 3
+      "total_samples": 4
     },
     {
       "baseline_samples": [
@@ -368351,6 +370117,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 19,
+          "job_id": 145532384038,
+          "observed_at": "2026-12-05T03:44:10.000Z",
+          "queue_seconds": 5,
+          "run_attempt": 1,
+          "run_id": 47474875466,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1"
+        },
+        {
           "execution_seconds": 15,
           "job_id": 145533519858,
           "observed_at": "2026-12-05T03:48:17.000Z",
@@ -368369,18 +370144,27 @@
           "run_attempt": 1,
           "run_id": 47475948847,
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
+        },
+        {
+          "execution_seconds": 20,
+          "job_id": 145549023902,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 1,
-          "median": 15,
-          "p95": 15
+          "count": 2,
+          "median": 17,
+          "p95": 19
         },
         "candidate": {
-          "count": 1,
+          "count": 2,
           "median": 20,
           "p95": 20
         },
@@ -368410,19 +370194,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 1,
-          "median": 4,
-          "p95": 4
+          "count": 2,
+          "median": 4.5,
+          "p95": 5
         },
         "candidate": {
-          "count": 1,
+          "count": 2,
           "median": 4,
           "p95": 4
         },
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 3
+      "total_samples": 4
     },
     {
       "baseline_samples": [
@@ -378531,17 +380315,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 163,
-          "job_id": 145533086090,
-          "observed_at": "2026-12-05T03:48:17.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 47475246244,
-          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1"
-        }
-      ],
-      "candidate_samples": [
-        {
           "execution_seconds": 173,
           "job_id": 145535412141,
           "observed_at": "2026-12-05T03:56:29.000Z",
@@ -378551,18 +380324,29 @@
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
         }
       ],
+      "candidate_samples": [
+        {
+          "execution_seconds": 131,
+          "job_id": 145548629037,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
           "count": 1,
-          "median": 163,
-          "p95": 163
+          "median": 173,
+          "p95": 173
         },
         "candidate": {
           "count": 1,
-          "median": 173,
-          "p95": 173
+          "median": 131,
+          "p95": 131
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -378602,7 +380386,7 @@
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 2
+      "total_samples": 3
     },
     {
       "baseline_samples": [],
@@ -399381,17 +401165,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 35,
-          "job_id": 145533086147,
-          "observed_at": "2026-12-05T03:48:17.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 47475246244,
-          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475246244/attempts/1"
-        }
-      ],
-      "candidate_samples": [
-        {
           "execution_seconds": 36,
           "job_id": 145535412175,
           "observed_at": "2026-12-05T03:56:29.000Z",
@@ -399401,18 +401174,29 @@
           "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47475948847/attempts/1"
         }
       ],
+      "candidate_samples": [
+        {
+          "execution_seconds": 21,
+          "job_id": 145548629003,
+          "observed_at": "2026-12-05T04:42:06.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 47480034922,
+          "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1"
+        }
+      ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
           "count": 1,
-          "median": 35,
-          "p95": 35
+          "median": 36,
+          "p95": 36
         },
         "candidate": {
           "count": 1,
-          "median": 36,
-          "p95": 36
+          "median": 21,
+          "p95": 21
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -399452,7 +401236,7 @@
         "change_percent": null,
         "status": "insufficient_samples"
       },
-      "total_samples": 2
+      "total_samples": 3
     },
     {
       "baseline_samples": [],
@@ -409957,27 +411741,13 @@
     }
   ],
   "first_attempt_at": "2026-08-29T07:43:07.000Z",
-  "last_attempt_at": "2026-12-05T04:41:55.000Z",
+  "last_attempt_at": "2026-12-05T04:42:06.000Z",
   "options": {
     "minSamples": 5,
     "regressionPercent": 20,
     "window": 10
   },
   "recent_attempts": [
-    {
-      "attempt_elapsed_seconds": 149,
-      "conclusion": "success",
-      "execution_span_seconds": 130,
-      "first_job_delay_seconds": 19,
-      "job_execution_seconds": 768,
-      "observed_artifact_bytes_run_scope": 1284794,
-      "repository": "Mesh-LLM/mesh-llm-runner-images",
-      "rerun_delay_seconds": null,
-      "run_attempt": 1,
-      "run_id": 45987912387,
-      "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/45987912387/attempts/1",
-      "workflow": "Build and Push Runner Images"
-    },
     {
       "attempt_elapsed_seconds": null,
       "conclusion": "action_required",
@@ -410383,6 +412153,20 @@
       "run_id": 47480018729,
       "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480018729/attempts/1",
       "workflow": "Packaging Precheck"
+    },
+    {
+      "attempt_elapsed_seconds": 1190,
+      "conclusion": "success",
+      "execution_span_seconds": 1187,
+      "first_job_delay_seconds": 3,
+      "job_execution_seconds": 5346,
+      "observed_artifact_bytes_run_scope": 17289945056,
+      "repository": "Mesh-LLM/mesh-packaging",
+      "rerun_delay_seconds": null,
+      "run_attempt": 1,
+      "run_id": 47480034922,
+      "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47480034922/attempts/1",
+      "workflow": "Packaging · v0.81.0-rc.2"
     }
   ],
   "runner_image_evidence": {
