@@ -1,0 +1,194 @@
+{
+  "artifacts": {
+    "aggregation": "cumulative_observed_artifact_ids",
+    "bytes": 0,
+    "currently_listed_bytes": 0,
+    "items": [],
+    "scope": "run_not_attempt"
+  },
+  "attempt_started_at": "2026-12-05T03:43:58.000Z",
+  "branch": "sunny/mesh-packaging-split-release",
+  "conclusion": "failure",
+  "created_at": "2026-12-05T03:43:58.000Z",
+  "event": "pull_request",
+  "head_sha": "7488ef8cf9585ae6659d2ee05b251ec0976893bb",
+  "jobs": [
+    {
+      "completed_at": "2026-12-05T03:44:48.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-05T03:43:58.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 48,
+      "id": 145531784531,
+      "name": "validate",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572516",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:00.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:03.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:01.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:03.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:06.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:12.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Validate and sample the archive-first matrices",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:11.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 34,
+          "name": "Run TypeScript tests",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:12.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Lint shell scripts",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Validate workflow syntax and policy",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run docker/setup-buildx-action@v4",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Verify package reproducibility and image cache behavior",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Check package-first Dockerfile targets",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Check exact native package filenames",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@v7",
+          "number": 22,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 23,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:47.000Z"
+        }
+      ]
+    }
+  ],
+  "repository": "Mesh-LLM/mesh-packaging",
+  "run_attempt": 1,
+  "run_id": 47474857294,
+  "schema_version": 1,
+  "status": "completed",
+  "timing": {
+    "attempt_elapsed_seconds": 50,
+    "execution_span_seconds": 48,
+    "first_job_delay_seconds": 2,
+    "job_execution_seconds": 48,
+    "rerun_delay_seconds": null
+  },
+  "updated_at": "2026-12-05T03:44:49.000Z",
+  "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474857294/attempts/1",
+  "workflow": {
+    "id": 282304621,
+    "name": "Packaging Precheck",
+    "path": ".github/workflows/images-precheck.yml"
+  }
+}
