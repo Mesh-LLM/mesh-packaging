@@ -1,0 +1,2800 @@
+{
+  "artifacts": {
+    "aggregation": "cumulative_observed_artifact_ids",
+    "bytes": 309671336,
+    "currently_listed_bytes": 309671336,
+    "items": [
+      {
+        "created_at": "2026-12-05T03:44:47.000Z",
+        "expired": false,
+        "expires_at": "2026-12-19T03:44:43.000Z",
+        "id": 15913004815,
+        "listed_in_latest_response": true,
+        "name": "mesh-llm-node-sdk-addon-0.81.0-rc.2-linux-x64",
+        "size_in_bytes": 40907292
+      },
+      {
+        "created_at": "2026-12-05T03:44:55.000Z",
+        "expired": false,
+        "expires_at": "2026-12-19T03:44:50.000Z",
+        "id": 15913187551,
+        "listed_in_latest_response": true,
+        "name": "mesh-llm-node-sdk-addon-0.81.0-rc.2-win32-x64",
+        "size_in_bytes": 38044560
+      },
+      {
+        "created_at": "2026-12-05T03:47:04.000Z",
+        "expired": false,
+        "expires_at": "2027-03-05T03:44:11.000Z",
+        "id": 15913556054,
+        "listed_in_latest_response": true,
+        "name": "packaging-readiness",
+        "size_in_bytes": 637
+      },
+      {
+        "created_at": "2026-12-05T03:45:58.000Z",
+        "expired": false,
+        "expires_at": "2026-12-19T03:45:53.000Z",
+        "id": 15913665874,
+        "listed_in_latest_response": true,
+        "name": "mesh-llm-node-sdk-npm-0.81.0-rc.2",
+        "size_in_bytes": 156237225
+      },
+      {
+        "created_at": "2026-12-05T03:44:43.000Z",
+        "expired": false,
+        "expires_at": "2026-12-19T03:44:40.000Z",
+        "id": 15913840492,
+        "listed_in_latest_response": true,
+        "name": "mesh-llm-node-sdk-addon-0.81.0-rc.2-linux-arm64",
+        "size_in_bytes": 39376480
+      },
+      {
+        "created_at": "2026-12-05T03:44:26.000Z",
+        "expired": false,
+        "expires_at": "2026-12-19T03:44:26.000Z",
+        "id": 15913945307,
+        "listed_in_latest_response": true,
+        "name": "split-release-inputs",
+        "size_in_bytes": 30776
+      },
+      {
+        "created_at": "2026-12-05T03:44:38.000Z",
+        "expired": false,
+        "expires_at": "2026-12-19T03:44:36.000Z",
+        "id": 15914150322,
+        "listed_in_latest_response": true,
+        "name": "mesh-llm-node-sdk-addon-0.81.0-rc.2-darwin-arm64",
+        "size_in_bytes": 35074366
+      }
+    ],
+    "scope": "run_not_attempt"
+  },
+  "attempt_started_at": "2026-12-05T03:44:10.000Z",
+  "branch": "sunny/mesh-packaging-split-release",
+  "conclusion": "failure",
+  "created_at": "2026-12-05T03:44:10.000Z",
+  "event": "workflow_dispatch",
+  "head_sha": "7488ef8cf9585ae6659d2ee05b251ec0976893bb",
+  "jobs": [
+    {
+      "completed_at": "2026-12-05T03:44:29.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-05T03:44:11.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 16,
+      "id": 145531846540,
+      "name": "Resolve immutable upstream release and matrices",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572517",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:13.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:15.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:13.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:18.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:15.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:18.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:26.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run set -euo pipefail",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:21.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Retain verified split release inputs",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:26.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run set -euo pipefail",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:27.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Verify producer product-v2 schema",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:27.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:27.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:27.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:27.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:44:40.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 9,
+      "id": 145531933049,
+      "name": "Verify upstream Node SDK addon macOS ARM64",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572519",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:31.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:32.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:31.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:33.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:32.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:34.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:33.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:34.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:34.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Download, verify, and safely extract immutable addon",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:34.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 6,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:44:36.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:39.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:44:58.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 26,
+      "id": 145531933081,
+      "name": "Verify upstream Node SDK addon Windows x64",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572520",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:32.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:33.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:40.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:36.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:40.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Download, verify, and safely extract immutable addon",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 6,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:44:50.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:55.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:55.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:55.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:55.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:44:48.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 17,
+      "id": 145531933103,
+      "name": "Verify upstream Node SDK addon Linux x64",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572518",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:31.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:33.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:32.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:37.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:33.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:37.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:40.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:43.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Download, verify, and safely extract immutable addon",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:40.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 6,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:44:43.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:47.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:47.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:47.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:45:27.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 56,
+      "id": 145531933128,
+      "name": "Verify Homebrew formula from upstream macOS archive",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "macos-15"
+        ],
+        "name": "GitHub Actions 1000572527",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:31.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:34.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:33.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:34.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:37.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:36.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:37.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:23.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 45,
+          "name": "Download, verify, and render formula",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:23.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 6,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:45:23.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:23.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:23.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@v7",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:23.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:24.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:44:46.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 15,
+      "id": 145531933135,
+      "name": "Verify upstream Node SDK addon Linux ARM64",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572521",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:31.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:34.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:32.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:35.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:34.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:35.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:35.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:35.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:40.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Download, verify, and safely extract immutable addon",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:36.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 6,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:44:40.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:44.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:45:49.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": "cuda",
+        "backend_version": "12",
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 75,
+      "id": 145531933154,
+      "name": "Verify upstream mesh-llm-v0.81.0-rc.2-aarch64-unknown-linux-gnu-cuda-12.tar.gz",
+      "queue_seconds": 5,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "name": "GitHub Actions 1000572523",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:34.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:35.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:37.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:36.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:37.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:37.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:37.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:38.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download archive and checksum sidecar",
+          "number": 5,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:48.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 70,
+          "name": "Compose verified MeshLLM host and Skippy runtime",
+          "number": 6,
+          "phase": "compose",
+          "started_at": "2026-12-05T03:44:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:48.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Prepare verified bundle and provenance artifacts",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:48.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:48.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 8,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:45:48.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:48.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 9,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:45:48.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:48.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:48.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:48.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:48.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:44:48.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 15,
+      "id": 145531933160,
+      "name": "Verify upstream mesh-llm-v0.81.0-rc.2-aarch64-unknown-linux-gnu.tar.gz",
+      "queue_seconds": 4,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "name": "GitHub Actions 1000572522",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:33.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:35.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:34.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:35.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:36.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:39.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download archive and checksum sidecar",
+          "number": 5,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 8,
+          "name": "Compose verified MeshLLM host and Skippy runtime",
+          "number": 6,
+          "phase": "compose",
+          "started_at": "2026-12-05T03:44:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Prepare verified bundle and provenance artifacts",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:47.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 8,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:44:47.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 9,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:44:47.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:47.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:47.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:47.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:46:42.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": "cuda",
+        "backend_version": "13",
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 130,
+      "id": 145531933172,
+      "name": "Verify upstream mesh-llm-v0.81.0-rc.2-x86_64-unknown-linux-gnu-cuda-13.tar.gz",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572524",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:32.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:33.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:41.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:36.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:45.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:41.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:45.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download archive and checksum sidecar",
+          "number": 5,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:47.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:39.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 112,
+          "name": "Compose verified MeshLLM host and Skippy runtime",
+          "number": 6,
+          "phase": "compose",
+          "started_at": "2026-12-05T03:44:47.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:39.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Prepare verified bundle and provenance artifacts",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:39.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 8,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:46:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:39.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 9,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:46:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:39.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:39.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:44:48.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 17,
+      "id": 145531933184,
+      "name": "Verify upstream mesh-llm-v0.81.0-rc.2-x86_64-unknown-linux-gnu.tar.gz",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572528",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:31.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:33.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:32.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:34.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:34.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:35.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:34.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:35.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:36.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download archive and checksum sidecar",
+          "number": 5,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:36.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 10,
+          "name": "Compose verified MeshLLM host and Skippy runtime",
+          "number": 6,
+          "phase": "compose",
+          "started_at": "2026-12-05T03:44:36.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Prepare verified bundle and provenance artifacts",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 8,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 9,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@v7",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:47.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:45:29.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": "cuda",
+        "backend_version": "12",
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 58,
+      "id": 145531933187,
+      "name": "Verify upstream mesh-llm-v0.81.0-rc.2-x86_64-unknown-linux-gnu-cuda-12.tar.gz",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572525",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:31.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:33.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:32.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:34.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:33.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:34.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:34.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:35.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:34.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:35.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download archive and checksum sidecar",
+          "number": 5,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:35.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:27.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 52,
+          "name": "Compose verified MeshLLM host and Skippy runtime",
+          "number": 6,
+          "phase": "compose",
+          "started_at": "2026-12-05T03:44:35.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Prepare verified bundle and provenance artifacts",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:27.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 8,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:45:27.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 9,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:45:27.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:27.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:28.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@v7",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:27.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:28.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:28.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:45:02.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": "vulkan",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 30,
+      "id": 145531933206,
+      "name": "Verify upstream mesh-llm-v0.81.0-rc.2-x86_64-unknown-linux-gnu-vulkan.tar.gz",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572529",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:32.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:35.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:33.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:35.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:43.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:39.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:43.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:44.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download archive and checksum sidecar",
+          "number": 5,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:00.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 16,
+          "name": "Compose verified MeshLLM host and Skippy runtime",
+          "number": 6,
+          "phase": "compose",
+          "started_at": "2026-12-05T03:44:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:00.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Prepare verified bundle and provenance artifacts",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:00.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 8,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:45:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:00.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 9,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:45:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:00.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:00.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:45:26.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": "rocm",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 54,
+      "id": 145531933303,
+      "name": "Verify upstream mesh-llm-v0.81.0-rc.2-x86_64-unknown-linux-gnu-rocm.tar.gz",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572526",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:32.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:33.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:40.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:36.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:40.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:45.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:44.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:46.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download archive and checksum sidecar",
+          "number": 5,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:45.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:24.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 38,
+          "name": "Compose verified MeshLLM host and Skippy runtime",
+          "number": 6,
+          "phase": "compose",
+          "started_at": "2026-12-05T03:44:46.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:24.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Prepare verified bundle and provenance artifacts",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:24.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:24.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 8,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:45:24.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:24.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 9,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:45:24.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:24.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:24.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:24.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:24.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:46:02.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-05T03:44:29.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": "cuda",
+        "backend_version": "13",
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 88,
+      "id": 145531933314,
+      "name": "Verify upstream mesh-llm-v0.81.0-rc.2-aarch64-unknown-linux-gnu-cuda-13.tar.gz",
+      "queue_seconds": 5,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "name": "GitHub Actions 1000572530",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:44:34.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:44:36.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:35.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:37.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:36.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:37.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:44:37.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:38.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:37.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:44:38.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download archive and checksum sidecar",
+          "number": 5,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:44:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:59.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 81,
+          "name": "Compose verified MeshLLM host and Skippy runtime",
+          "number": 6,
+          "phase": "compose",
+          "started_at": "2026-12-05T03:44:38.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Prepare verified bundle and provenance artifacts",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 8,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:45:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 9,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:45:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:59.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@v7",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:46:02.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-05T03:44:58.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 62,
+      "id": 145532065638,
+      "name": "Assemble and dry-run publish Node SDK npm package",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572532",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:45:00.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:45:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:01.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:09.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:05.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:09.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/setup-node@v7",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:13.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 6,
+          "name": "Download Node SDK addons",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:17.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Verify tagged Node SDK console assets",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:23.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Assemble Node SDK package",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:23.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:53.000Z",
+          "conclusion": "success",
+          "execution_seconds": 29,
+          "name": "Test, pack, and dry-run publish",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:24.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 9,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:45:53.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:59.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 16,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:58.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:59.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:59.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:59.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:45:59.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-12-05T03:45:59.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:47:00.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-05T03:46:02.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 55,
+      "id": 145532383992,
+      "name": "Install and start Node SDK Windows x64",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "windows-2022"
+        ],
+        "name": "GitHub Actions 1000572554",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:46:05.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:46:08.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:06.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:15.000Z",
+          "conclusion": "success",
+          "execution_seconds": 7,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:08.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:20.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:15.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:26.000Z",
+          "conclusion": "success",
+          "execution_seconds": 6,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:46:20.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:26.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Install and exercise the assembled package on Unix",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:26.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:56.000Z",
+          "conclusion": "success",
+          "execution_seconds": 30,
+          "name": "Install and exercise the assembled package on Windows",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:26.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:56.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:56.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Post Run actions/checkout@v7",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:56.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:58.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:46:45.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-05T03:46:02.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 40,
+      "id": 145532384025,
+      "name": "Install and start Node SDK macOS ARM64",
+      "queue_seconds": 3,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "macos-15"
+        ],
+        "name": "GitHub Actions 1000572557",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:46:05.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:46:09.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:07.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:12.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:09.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:12.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:26.000Z",
+          "conclusion": "success",
+          "execution_seconds": 13,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:46:13.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:40.000Z",
+          "conclusion": "success",
+          "execution_seconds": 14,
+          "name": "Install and exercise the assembled package on Unix",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:26.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:40.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Install and exercise the assembled package on Windows",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:40.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:41.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:40.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:42.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@v7",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:41.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:43.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:42.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:46:21.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-05T03:46:02.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 17,
+      "id": 145532384033,
+      "name": "Install and start Node SDK Linux x64",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572555",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:46:04.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:46:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:05.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:06.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:07.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:09.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:46:07.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:19.000Z",
+          "conclusion": "success",
+          "execution_seconds": 10,
+          "name": "Install and exercise the assembled package on Unix",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:09.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:19.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Install and exercise the assembled package on Windows",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:19.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:19.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:19.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:19.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@v7",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:19.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:20.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:19.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:46:26.000Z",
+      "conclusion": "success",
+      "created_at": "2026-12-05T03:46:02.000Z",
+      "dimensions": {
+        "arch": "arm64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 19,
+      "id": 145532384038,
+      "name": "Install and start Node SDK Linux ARM64",
+      "queue_seconds": 5,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "name": "GitHub Actions 1000572556",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:46:07.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:46:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:08.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:10.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run actions/setup-node@v7",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:11.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 6,
+          "name": "Run actions/download-artifact@v8",
+          "number": 4,
+          "phase": "artifact_download",
+          "started_at": "2026-12-05T03:46:11.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 7,
+          "name": "Install and exercise the assembled package on Unix",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:17.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:24.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Install and exercise the assembled package on Windows",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:24.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/setup-node@v7",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:24.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@v7",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:24.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:46:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-12-05T03:46:25.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:46:42.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-12-05T03:46:43.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 145532572823,
+      "name": "Verify one immutable host per platform and architecture",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": null,
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:46:43.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-12-05T03:46:42.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-12-05T03:46:43.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 145532573541,
+      "name": "Assemble immutable native package release evidence",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": null,
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:46:43.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-12-05T03:46:42.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-12-05T03:46:43.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 145532573609,
+      "name": "Package and image ${{ matrix.artifact_id }}",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:46:43.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-12-05T03:46:42.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-12-05T03:46:43.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 145532574017,
+      "name": "Assemble exact tested image index",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": null,
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:46:43.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-12-05T03:46:42.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-12-05T03:46:43.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 145532574086,
+      "name": "Promote exact tested image digests",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": null,
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:46:43.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-12-05T03:46:42.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-12-05T03:46:43.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 145532574800,
+      "name": "Publish immutable native package release assets",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": null,
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:46:43.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-12-05T03:47:06.000Z",
+      "conclusion": "failure",
+      "created_at": "2026-12-05T03:47:00.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 4,
+      "id": 145532654657,
+      "name": "Packaging readiness manifest",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000572570",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:47:02.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-05T03:47:03.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-12-05T03:47:03.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:47:03.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Record and enforce required results",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-12-05T03:47:03.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:47:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run actions/upload-artifact@v7",
+          "number": 3,
+          "phase": "artifact_upload",
+          "started_at": "2026-12-05T03:47:03.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:47:04.000Z",
+          "conclusion": "failure",
+          "execution_seconds": 0,
+          "name": "Enforce packaging readiness",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-12-05T03:47:04.000Z"
+        },
+        {
+          "completed_at": "2026-12-05T03:47:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-12-05T03:47:04.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-12-05T03:47:00.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-12-05T03:47:00.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 145532655808,
+      "name": "Publish Node SDK to npm",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": null,
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-12-05T03:47:00.000Z",
+      "status": "completed",
+      "steps": []
+    }
+  ],
+  "repository": "Mesh-LLM/mesh-packaging",
+  "run_attempt": 1,
+  "run_id": 47474875466,
+  "schema_version": 1,
+  "status": "completed",
+  "timing": {
+    "attempt_elapsed_seconds": 176,
+    "execution_span_seconds": 173,
+    "first_job_delay_seconds": 3,
+    "job_execution_seconds": 803,
+    "rerun_delay_seconds": null
+  },
+  "updated_at": "2026-12-05T03:47:07.000Z",
+  "url": "https://github.com/Mesh-LLM/mesh-packaging/actions/runs/47474875466/attempts/1",
+  "workflow": {
+    "id": 282304622,
+    "name": "Packaging · v0.81.0-rc.2",
+    "path": ".github/workflows/images-release.yml"
+  }
+}
