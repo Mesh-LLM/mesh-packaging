@@ -228,12 +228,40 @@ test("composes one split CUDA product from the verified host and catalog runtime
   const rejected = { ...inputs, output: invalidOutput };
   await assert.rejects(composeSplitRelease({ ...rejected, inventory: new Map() }), /missing from the release inventory/);
   await assert.rejects(composeSplitRelease({ ...rejected, keepBundled: true }), /bundled runtime differs/);
+  const unexpectedMetadata = resolve(runtimeRoot, "vulkan-toolchain.json");
+  writeFileSync(unexpectedMetadata, "{}\n");
+  assert.equal(packRuntime().status, 0);
+  const extraEntry = { ...entry, sha256: await sha256File(runtimeArchive) };
+  await assert.rejects(composeSplitRelease({ ...rejected, catalog: { ...catalog, entries: [extraEntry] } }), /vulkan-toolchain\.json/);
+  rmSync(unexpectedMetadata);
   writeFileSync(library, "changed after catalog generation");
   assert.equal(packRuntime().status, 0);
   await assert.rejects(composeSplitRelease(rejected), /runtime archive does not match the catalog digest/);
   const tamperedEntry = { ...entry, sha256: await sha256File(runtimeArchive) };
   await assert.rejects(composeSplitRelease({ ...rejected, catalog: { ...catalog, entries: [tamperedEntry] } }), /runtime file does not match the catalog digest/);
   assert.equal(existsSync(invalidOutput), false);
+});
+
+test("accepts only root Vulkan toolchain metadata bound to runtime provenance", async (t) => {
+  const runtime = mkdtempSync(resolve(tmpdir(), "vulkan-toolchain-"));
+  t.after(() => rmSync(runtime, { recursive: true, force: true }));
+  const manifest = resolve(runtime, "manifest.json");
+  const toolchain = resolve(runtime, "vulkan-toolchain.json");
+  const provenance = resolve(runtime, "provenance.json");
+  writeFileSync(manifest, JSON.stringify({ runtime: { backend: { kind: "vulkan" } } }));
+  writeFileSync(toolchain, '{"sdk_version":"1.4.328.1"}\n');
+  writeFileSync(provenance, JSON.stringify({ files: { "vulkan-toolchain.json": await sha256File(toolchain) } }));
+  assert.deepEqual(await verifyDeclaredRuntimeFiles(runtime), []);
+
+  mkdirSync(resolve(runtime, "unknown"));
+  writeFileSync(resolve(runtime, "unknown/vulkan-toolchain.json"), "{}\n");
+  await assert.rejects(verifyDeclaredRuntimeFiles(runtime), /unknown\/vulkan-toolchain\.json/);
+  rmSync(resolve(runtime, "unknown"), { recursive: true });
+
+  writeFileSync(toolchain, '{"sdk_version":"1.4.328.2"}\n');
+  await assert.rejects(verifyDeclaredRuntimeFiles(runtime), /does not match its provenance digest/);
+  writeFileSync(provenance, "{}\n");
+  await assert.rejects(verifyDeclaredRuntimeFiles(runtime), /does not match its provenance digest/);
 });
 
 test("rejects unsafe runtime IDs before accepting runtime paths", () => {

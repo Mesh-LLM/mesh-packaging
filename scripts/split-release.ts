@@ -7,6 +7,7 @@ import { basename, relative, resolve } from "node:path";
 import { isDeepStrictEqual } from "node:util";
 import { pathToFileURL } from "node:url";
 import {
+  isVulkanToolchainMetadata,
   parseChecksum,
   productBackendForFlavor,
   runTar,
@@ -195,11 +196,13 @@ async function extractRuntime(archive: string, entry: RuntimeEntry, directory: s
     }
   }
 
+  const backend = object(runtime.backend, "Skippy runtime backend").kind;
   const files = { ...entry.files, ...entry.tools };
   for (const item of readdirSync(root, { recursive: true, withFileTypes: true })) {
     if (!item.isFile()) continue;
     const path = relative(root, resolve(item.parentPath, item.name));
-    if (!["manifest.json", "README.md", "provenance.json"].includes(path) && !Object.hasOwn(files, path)) {
+    if (!["manifest.json", "README.md", "provenance.json"].includes(path)
+      && !isVulkanToolchainMetadata(path, backend) && !Object.hasOwn(files, path)) {
       throw new Error(`Skippy runtime file is absent from the verified catalog: ${path}`);
     }
   }
