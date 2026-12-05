@@ -96,8 +96,9 @@ retained package archives, and verify that changed sidecars retain the install
 cache hit. These use synthetic package contents and do not replace the
 release workflow's real MeshLLM readiness and exact-digest QA.
 
-Packages install the host at `/usr/local/bin/mesh-llm` and the selected runtime
-at `/usr/local/lib/mesh-llm/<version>/native-runtimes/<runtime-id>`, alongside
-the product manifest and host import report.
+Packages expose `/usr/local/bin/mesh-llm` as a symlink to the host at
+`/usr/local/lib/mesh-llm/<version>/mesh-llm`. Skippy discovers its selected runtime
+under `native-runtimes/<runtime-id>` beside that host, in the same versioned
+directory as the product manifest and host import report.
 
 Native package repositories are not a current release channel. GitHub Release assets may be published with checksums and SBOMs; apt/apk/pacman repositories remain blocked until the signing requirements in `package-signing.md` are implemented.

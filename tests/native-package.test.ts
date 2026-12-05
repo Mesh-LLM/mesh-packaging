@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, readlinkSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readlinkSync, realpathSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { resolve } from "node:path";
 import { test, type TestContext } from "node:test";
@@ -107,7 +107,7 @@ done
 
 for (const distro of ["ubuntu", "arch"]) {
   for (const plugins of [true, false]) {
-    test(`${distro} package preserves the producer's ${plugins ? "bundled plugin bytes" : "absence of plugins"}`, (t) => {
+    test(`${distro} package keeps the host beside its runtime ${plugins ? "with plugins" : "without plugins"}`, (t) => {
       if (process.platform !== "linux") return t.skip("native package build requires Linux tools");
       const needed = distro === "ubuntu" ? "dpkg-deb" : "zstd";
       if (spawnSync(needed, ["--version"]).status !== 0) return t.skip(`${needed} is not installed`);
@@ -127,7 +127,13 @@ for (const distro of ["ubuntu", "arch"]) {
         : spawnSync("tar", ["--zstd", "-xf", packageFile, "-C", extracted], { encoding: "utf8" });
       assert.equal(extract.status, 0, extract.stderr);
       assert.equal(readlinkSync(resolve(extracted, "usr/local/lib/mesh-llm/native-runtimes")), "0.79.0/native-runtimes");
-      const installed = resolve(extracted, "usr/local/lib/mesh-llm/0.79.0/plugins");
+      const product = resolve(extracted, "usr/local/lib/mesh-llm/0.79.0");
+      const command = resolve(extracted, "usr/local/bin/mesh-llm");
+      assert.equal(readlinkSync(command), "../lib/mesh-llm/0.79.0/mesh-llm");
+      assert.equal(realpathSync(command), realpathSync(resolve(product, "mesh-llm")));
+      assert.deepEqual(readFileSync(command), readFileSync(resolve(bundle, "mesh-llm")));
+      assert.ok(existsSync(resolve(product, "native-runtimes/linux-cuda/manifest.json")));
+      const installed = resolve(product, "plugins");
       assert.equal(existsSync(installed), plugins);
       if (plugins) assert.deepEqual(readFileSync(resolve(installed, pluginArchive)), pluginBytes);
     });
