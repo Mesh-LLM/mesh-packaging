@@ -65,11 +65,13 @@ test("formula rejects installed host bytes that differ from the product manifest
 
 test("formula cleanup kills and reaps a child that ignores TERM within bounded waits", () => {
   const template = readFileSync("packaging/homebrew/Formula/mesh-llm.rb.template", "utf8");
-  const method = template.match(/^  def terminate_test_process\(pid\)\n[\s\S]*?^  end$/m)?.[0];
-  assert.ok(method, "formula must provide bounded forced cleanup");
+  const cleanup = template.match(/^        stopped = %w\[TERM KILL\]\.any\? do \|signal\|\n[\s\S]*?^        flunk "mesh-llm client forced cleanup did not finish" unless stopped$/m)?.[0];
+  assert.ok(cleanup, "formula must provide bounded forced cleanup");
   const result = spawnSync("ruby", ["-e", `
 require "timeout"
-${method}
+def terminate_test_process(pid)
+${cleanup}
+end
 module Timeout
   class << self
     alias original_timeout timeout

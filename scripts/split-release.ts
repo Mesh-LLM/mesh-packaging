@@ -181,10 +181,11 @@ async function extractRuntime(archive: string, entry: RuntimeEntry, directory: s
   if (await sha256File(archive) !== entry.sha256) throw new Error("Skippy runtime archive does not match the catalog digest");
   const { root: relativeRoot, entries } = runtimeArchiveEntries(archive);
   validateArchiveEntryTypes(runTar(["-tvzf", archive]).split(/\r?\n/));
-  // The standalone archive also contains the Skippy CLI. Extract only the runtime.
+  // The list includes directories and descendants. GNU tar must not consume
+  // each descendant recursively before it matches that descendant's own entry.
   const list = resolve(directory, "runtime-members.txt");
   writeFileSync(list, `${entries.join("\n")}\n`);
-  runTar(["-xzf", archive, "-C", directory, "-T", list]);
+  runTar(["-xzf", archive, "-C", directory, "--no-recursion", "-T", list]);
   const root = resolve(directory, relativeRoot);
   const manifest = object(JSON.parse(readFileSync(resolve(root, "manifest.json"), "utf8")), "Skippy runtime manifest");
   const runtime = object(manifest.runtime, "Skippy runtime identity");
