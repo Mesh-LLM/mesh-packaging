@@ -1,6 +1,6 @@
 # CI timing history
 
-1051 recorded attempts. 5778 separate job cohorts. 52 cohorts have a regression signal.
+1061 recorded attempts. 5792 separate job cohorts. 52 cohorts have a regression signal.
 
 Signals require at least 5 known samples in each window and a 20% median increase. Queue and execution are evaluated separately. These are observations across different commits, not proof of a cause.
 
