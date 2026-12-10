@@ -97,12 +97,12 @@ test("split releases bind both upstream identities and restrict fixtures to dry 
     DISPATCH_SKIPPY_RELEASE: "v0.80.12", DISPATCH_EXPECTED_SKIPPY_CATALOG_SHA256: "c".repeat(64),
   };
   const run = (values: Record<string, string>) => spawnSync(
-    "bash", ["-c", `${guard}\nprintf '%s/%s/%s' "$split_release" "$skippy_release" "$repository"`],
+    "bash", ["-c", `${guard}\nprintf '%s/%s/%s/%s/%s' "$split_release" "$skippy_release" "$repository" "$validate_homebrew" "$validate_npm"`],
     { encoding: "utf8", env: { ...process.env, DISPATCH_REPOSITORY: "", INPUT_REPOSITORY: "", ...values } },
   );
   const bound = run(dispatch);
   assert.equal(bound.status, 0, bound.stderr);
-  assert.equal(bound.stdout, "true/v0.80.12/Mesh-LLM/mesh-llm");
+  assert.equal(bound.stdout, "true/v0.80.12/Mesh-LLM/mesh-llm/false/false");
   for (const invalid of [
     { DISPATCH_EXPECTED_MESH_SHA: "" },
     { DISPATCH_EXPECTED_MESH_ASSETS_SHA256: "" },
@@ -115,6 +115,28 @@ test("split releases bind both upstream identities and restrict fixtures to dry 
     { DISPATCH_INVENTORY_FIXTURE_BASE64: "dGVzdA==" },
   ]) {
     assert.notEqual(run({ ...dispatch, ...invalid }).status, 0, JSON.stringify(invalid));
+  }
+  const rehearsal = {
+    ...dispatch,
+    DISPATCH_REF: "v0.81.0-rc.2", DISPATCH_VERSION: "",
+    DISPATCH_INVENTORY_FIXTURE_BASE64: "dGVzdA==",
+    DISPATCH_DRY_RUN: "true", DISPATCH_PUBLISH_IMAGES: "false",
+    DISPATCH_PUBLISH_RELEASE_ASSETS: "false", DISPATCH_PUBLISH_NPM: "false",
+  };
+  const rehearsed = run(rehearsal);
+  assert.equal(rehearsed.status, 0, rehearsed.stderr);
+  assert.equal(rehearsed.stdout, "true/v0.80.12/Mesh-LLM/mesh-llm/true/true");
+  for (const invalid of [
+    { DISPATCH_REF: "v0.81.0" },
+    { DISPATCH_VERSION: "0.81.0-rc.2" },
+    { DISPATCH_DRY_RUN: "false" },
+    { DISPATCH_DRY_RUN: "" },
+    { DISPATCH_PUBLISH_IMAGES: "true" },
+    { DISPATCH_PUBLISH_IMAGES: "" },
+    { DISPATCH_PUBLISH_RELEASE_ASSETS: "true" },
+    { DISPATCH_PUBLISH_NPM: "true" },
+  ]) {
+    assert.notEqual(run({ ...rehearsal, ...invalid }).status, 0, JSON.stringify(invalid));
   }
   const manual = {
     GITHUB_EVENT_NAME: "workflow_dispatch", GITHUB_RUN_ID: "123", GITHUB_RUN_ATTEMPT: "1",
