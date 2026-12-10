@@ -1,0 +1,3102 @@
+{
+  "artifacts": {
+    "aggregation": "cumulative_observed_artifact_ids",
+    "bytes": 2440,
+    "currently_listed_bytes": 2440,
+    "items": [
+      {
+        "created_at": "2026-11-26T08:56:50.000Z",
+        "expired": false,
+        "expires_at": "2026-12-10T08:56:49.000Z",
+        "id": 15100334723,
+        "listed_in_latest_response": true,
+        "name": "sccache-static-abi-x86_64-unknown-linux-gnu-cpu-1",
+        "size_in_bytes": 380
+      },
+      {
+        "created_at": "2026-11-26T09:07:04.000Z",
+        "expired": false,
+        "expires_at": "2026-12-10T09:07:03.000Z",
+        "id": 15101557488,
+        "listed_in_latest_response": true,
+        "name": "sccache-ci-rust-tests-batch-1-1",
+        "size_in_bytes": 413
+      },
+      {
+        "created_at": "2026-11-26T09:01:54.000Z",
+        "expired": false,
+        "expires_at": "2026-12-10T09:01:52.000Z",
+        "id": 15101626084,
+        "listed_in_latest_response": true,
+        "name": "sccache-safetensors-runtime-smoke-1",
+        "size_in_bytes": 411
+      },
+      {
+        "created_at": "2026-11-26T09:06:16.000Z",
+        "expired": false,
+        "expires_at": "2026-12-10T09:06:15.000Z",
+        "id": 15102076551,
+        "listed_in_latest_response": true,
+        "name": "sccache-ci-rust-tests-batch-3-1",
+        "size_in_bytes": 412
+      },
+      {
+        "created_at": "2026-11-26T09:04:41.000Z",
+        "expired": false,
+        "expires_at": "2026-12-10T09:04:40.000Z",
+        "id": 15102340381,
+        "listed_in_latest_response": true,
+        "name": "sccache-ci-rust-tests-batch-0-1",
+        "size_in_bytes": 413
+      },
+      {
+        "created_at": "2026-11-26T09:03:01.000Z",
+        "expired": false,
+        "expires_at": "2026-12-10T09:03:00.000Z",
+        "id": 15102525244,
+        "listed_in_latest_response": true,
+        "name": "sccache-ci-rust-tests-batch-2-1",
+        "size_in_bytes": 411
+      }
+    ],
+    "scope": "run_not_attempt"
+  },
+  "attempt_started_at": "2026-11-26T08:53:39.000Z",
+  "branch": "fix/igpu-available-ram",
+  "conclusion": "success",
+  "created_at": "2026-11-26T08:53:39.000Z",
+  "event": "pull_request",
+  "head_sha": "8ecf5334278b72b7381d5601362b8cffc6fd9cf0",
+  "jobs": [
+    {
+      "completed_at": "2026-11-26T08:54:08.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T08:53:40.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 26,
+      "id": 139796279243,
+      "name": "Plan Linux",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561485",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:53:42.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T08:53:45.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T08:53:42.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:53:56.000Z",
+          "conclusion": "success",
+          "execution_seconds": 11,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-26T08:53:45.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:53:57.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Validate immutable PR identity",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T08:53:56.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 9,
+          "name": "Compute changed files and affected crates",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-26T08:53:57.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Bound planner change input",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:06.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Build canonical plan",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:06.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Build canonical plan",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:06.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Compute changed files and affected crates",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:06.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:06.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:07.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T08:54:17.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T08:54:09.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 7,
+      "id": 139796512854,
+      "name": "Linux / Freeze protected automation source",
+      "queue_seconds": 1,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561496",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:54:10.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T08:54:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:11.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:16.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:11.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:16.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Freeze the protected commit",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:16.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:16.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:17.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T08:54:33.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T08:54:09.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 22,
+      "id": 139796513124,
+      "name": "Linux / Product linux x64 automation / Product automation (linux-x64)",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561497",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:54:11.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T08:54:12.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:12.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:12.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Admit hosted product executor",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:12.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:12.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 13,
+          "name": "Produce immutable product-source automation",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:17.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Produce immutable product-source automation",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:30.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:31.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:30.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:31.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:31.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T08:54:18.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 46,
+      "id": 139796589198,
+      "name": "Linux / Protected linux x64 automation / Protected automation (linux-x64)",
+      "queue_seconds": 1,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561505",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:54:19.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T08:54:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:20.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Admit native protected executor",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:22.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:33.000Z",
+          "conclusion": "success",
+          "execution_seconds": 11,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:22.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:54:33.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Freeze protected automation source",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:33.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:55:03.000Z",
+          "conclusion": "success",
+          "execution_seconds": 30,
+          "name": "Produce immutable protected automation",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-26T08:54:33.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:55:03.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Produce immutable protected automation",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-26T08:55:03.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:55:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-26T08:55:03.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:55:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-26T08:55:04.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T08:55:15.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T08:55:05.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 8,
+      "id": 139796982824,
+      "name": "Linux / Static ABI / Select protected static ABI runner",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561512",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:07.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T08:55:08.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T08:55:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:55:12.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-26T08:55:08.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:55:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Select provider for the static ABI role",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T08:55:12.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:55:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve runner size and target",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-26T08:55:13.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:55:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-26T08:55:13.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:55:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-26T08:55:13.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:05.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796985188,
+      "name": "Linux / Console artifact",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:05.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796985333,
+      "name": "Linux / Neutral Linux host",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": "rocm",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796985745,
+      "name": "Linux / Native Linux rocm runtime",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": "vulkan",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796985848,
+      "name": "Linux / Native Linux vulkan runtime",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": "rocm",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796986118,
+      "name": "Linux / Linux rocm product",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": "cpu",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796986271,
+      "name": "Linux / Linux cpu product",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": "cpu",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796986289,
+      "name": "Linux / Native Linux cpu runtime",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": "cuda",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796986346,
+      "name": "Linux / Native Linux cuda runtime",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": "cuda",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796986627,
+      "name": "Linux / Linux cuda product",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": "rocm",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796987005,
+      "name": "Linux / Linux rocm product smoke",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": "cuda",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796987020,
+      "name": "Linux / Linux cuda product smoke",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": "vulkan",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796987119,
+      "name": "Linux / Linux vulkan product",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796987680,
+      "name": "Linux / Linux rust SDK smoke",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": "cpu",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796988375,
+      "name": "Linux / Linux cpu product smoke",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:55:05.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:55:06.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": "vulkan",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139796988403,
+      "name": "Linux / Linux vulkan product smoke",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:06.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:56:52.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T08:55:15.000Z",
+      "dimensions": {
+        "arch": "amd64",
+        "backend": "cpu",
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 95,
+      "id": 139797059229,
+      "name": "Linux / Static ABI / Static ABI input (x86_64-unknown-linux-gnu, cpu)",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561516",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:55:17.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T08:55:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T08:55:18.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:16.000Z",
+          "conclusion": "success",
+          "execution_seconds": 55,
+          "name": "Initialize containers",
+          "number": 2,
+          "phase": "container_setup",
+          "started_at": "2026-11-26T08:55:21.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:16.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:16.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:16.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Verify prebuilt static ABI environment",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:21.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Restore product-source automation",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:22.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:23.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Prepare automation for callers without a product-source producer",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:23.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve static ABI toolchain epoch",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:23.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run ./.github/actions/configure-sccache-gha",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:24.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 23,
+          "name": "Prepare patched llama.cpp checkout",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:24.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Identify patched llama.cpp for cache reuse",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:47.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Cache portable static ABI input",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:47.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Restore and verify cached portable static ABI",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:47.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:48.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Build and archive immutable static ABI input",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:48.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:49.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Upload immutable static ABI input",
+          "number": 15,
+          "phase": "artifact_upload",
+          "started_at": "2026-11-26T08:56:48.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Capture static ABI sccache evidence",
+          "number": 16,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:49.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Cache portable static ABI input",
+          "number": 30,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:50.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:50.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 31,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:50.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Stop containers",
+          "number": 32,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:50.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:56:51.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 33,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:51.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T08:57:10.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T08:56:53.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 15,
+      "id": 139797860011,
+      "name": "Linux / Rust tests / Select Rust test runner",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561537",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:56:55.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T08:56:59.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:56.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:57:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 8,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-26T08:56:59.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:57:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Select provider for the Rust test role",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T08:57:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:57:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-26T08:57:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:57:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-26T08:57:07.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T08:56:53.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:56:53.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139797862263,
+      "name": "Linux / Linux kotlin SDK smoke",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:56:53.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T08:56:53.000Z",
+      "conclusion": "skipped",
+      "created_at": "2026-11-26T08:56:53.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": null,
+      "id": 139797862782,
+      "name": "Linux / Kotlin SDK input",
+      "queue_seconds": null,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": null,
+        "labels": [],
+        "name": null,
+        "provider": null,
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:56:53.000Z",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "completed_at": "2026-11-26T09:15:50.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T08:57:10.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 1118,
+      "id": 139797995818,
+      "name": "Linux / Rust tests / SafeTensors runtime smoke",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561541",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:57:12.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T08:57:20.000Z",
+          "conclusion": "success",
+          "execution_seconds": 7,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T08:57:13.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 98,
+          "name": "Initialize containers",
+          "number": 2,
+          "phase": "container_setup",
+          "started_at": "2026-11-26T08:57:20.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:58.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:02.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:58.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:02.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve product source layout",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:02.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Verify prebuilt test environment",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:02.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Restore product-source automation",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve static ABI toolchain epoch",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:11.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 16,
+          "name": "Run ./.github/actions/restore-sccache-seed",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:11.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:28.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run ./.github/actions/configure-sccache-gha",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 37,
+          "name": "Prepare patched llama.cpp",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:28.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:08.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Download immutable static ABI input",
+          "number": 12,
+          "phase": "artifact_download",
+          "started_at": "2026-11-26T09:00:05.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:08.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Restore immutable static ABI input",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:08.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:08.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Prepare UI placeholder",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:08.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:08.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve SafeTensors checkpoint manifest",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:08.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Download pinned SafeTensors checkpoint",
+          "number": 16,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:08.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:01:52.000Z",
+          "conclusion": "success",
+          "execution_seconds": 101,
+          "name": "Build and locate the SafeTensors smoke test",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:11.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:01:54.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Capture SafeTensors smoke cache evidence",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-11-26T09:01:52.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:15:46.000Z",
+          "conclusion": "success",
+          "execution_seconds": 832,
+          "name": "Exercise every current direct-load quantization",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-11-26T09:01:54.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:15:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 37,
+          "phase": null,
+          "started_at": "2026-11-26T09:15:46.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:15:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Stop containers",
+          "number": 38,
+          "phase": null,
+          "started_at": "2026-11-26T09:15:47.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:15:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 39,
+          "phase": null,
+          "started_at": "2026-11-26T09:15:47.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T09:04:49.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T08:57:10.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 457,
+      "id": 139797995835,
+      "name": "Linux / Rust tests / Rust tests (batch-0)",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561542",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:57:12.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T08:57:18.000Z",
+          "conclusion": "success",
+          "execution_seconds": 6,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T08:57:12.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:20.000Z",
+          "conclusion": "success",
+          "execution_seconds": 122,
+          "name": "Initialize containers",
+          "number": 2,
+          "phase": "container_setup",
+          "started_at": "2026-11-26T08:57:18.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:20.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:20.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:20.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve product source layout",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:24.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:28.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Verify prebuilt test environment",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:24.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Restore product-source automation",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:28.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve static ABI toolchain epoch",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:30.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:42.000Z",
+          "conclusion": "success",
+          "execution_seconds": 12,
+          "name": "Run ./.github/actions/restore-sccache-seed",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:30.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:43.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run ./.github/actions/configure-sccache-gha",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:42.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:43.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve protected test package names",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:43.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:43.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve planned batch crates against the checked-out workspace",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:43.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:44.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Prepare UI placeholder",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:43.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:15.000Z",
+          "conclusion": "success",
+          "execution_seconds": 31,
+          "name": "Prepare patched llama.cpp for static ABI verification",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:44.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:29.000Z",
+          "conclusion": "success",
+          "execution_seconds": 14,
+          "name": "Check bindgen-generated FFI bindings freshness",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:15.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Download immutable static ABI input",
+          "number": 16,
+          "phase": "artifact_download",
+          "started_at": "2026-11-26T09:00:29.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:31.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Restore immutable static ABI input",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:30.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:31.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Resolve Skippy correctness model when required",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:31.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Restore Skippy correctness model cache when required",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:31.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download Skippy correctness model when required",
+          "number": 20,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:31.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Verify Skippy correctness model when required",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:31.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Save trusted Skippy correctness model cache",
+          "number": 22,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:31.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Resolve Skippy rollback correctness model when required",
+          "number": 23,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:31.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Restore Skippy rollback correctness model cache when required",
+          "number": 24,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:31.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download Skippy rollback correctness model when required",
+          "number": 25,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:31.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Verify Skippy rollback correctness model when required",
+          "number": 26,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:31.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Save trusted Skippy rollback correctness model cache",
+          "number": 27,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:31.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Install pinned Claude Code integration client",
+          "number": 28,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:04:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 248,
+          "name": "Run isolated Cargo tests for the batch",
+          "number": 29,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:04:39.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Report test disk usage",
+          "number": 30,
+          "phase": null,
+          "started_at": "2026-11-26T09:04:39.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:04:41.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Capture Rust test cache evidence",
+          "number": 31,
+          "phase": null,
+          "started_at": "2026-11-26T09:04:39.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:04:41.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 61,
+          "phase": null,
+          "started_at": "2026-11-26T09:04:41.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:04:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 7,
+          "name": "Stop containers",
+          "number": 62,
+          "phase": null,
+          "started_at": "2026-11-26T09:04:41.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:04:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 63,
+          "phase": null,
+          "started_at": "2026-11-26T09:04:48.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T09:07:09.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T08:57:10.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 597,
+      "id": 139797995846,
+      "name": "Linux / Rust tests / Rust tests (batch-1)",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561539",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:57:12.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T08:57:18.000Z",
+          "conclusion": "success",
+          "execution_seconds": 5,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T08:57:13.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:16.000Z",
+          "conclusion": "success",
+          "execution_seconds": 58,
+          "name": "Initialize containers",
+          "number": 2,
+          "phase": "container_setup",
+          "started_at": "2026-11-26T08:57:18.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:16.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:16.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 7,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:16.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:23.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve product source layout",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:23.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:26.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Verify prebuilt test environment",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:23.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:29.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Restore product-source automation",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:26.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Resolve static ABI toolchain epoch",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:29.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 17,
+          "name": "Run ./.github/actions/restore-sccache-seed",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:30.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run ./.github/actions/configure-sccache-gha",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:47.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Resolve protected test package names",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:47.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve planned batch crates against the checked-out workspace",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:48.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Prepare UI placeholder",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:48.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:13.000Z",
+          "conclusion": "success",
+          "execution_seconds": 25,
+          "name": "Prepare patched llama.cpp for static ABI verification",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:48.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:24.000Z",
+          "conclusion": "success",
+          "execution_seconds": 11,
+          "name": "Check bindgen-generated FFI bindings freshness",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:13.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:26.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Download immutable static ABI input",
+          "number": 16,
+          "phase": "artifact_download",
+          "started_at": "2026-11-26T08:59:24.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:27.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Restore immutable static ABI input",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:26.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Resolve Skippy correctness model when required",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Restore Skippy correctness model cache when required",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download Skippy correctness model when required",
+          "number": 20,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Verify Skippy correctness model when required",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Save trusted Skippy correctness model cache",
+          "number": 22,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Resolve Skippy rollback correctness model when required",
+          "number": 23,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Restore Skippy rollback correctness model cache when required",
+          "number": 24,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download Skippy rollback correctness model when required",
+          "number": 25,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Verify Skippy rollback correctness model when required",
+          "number": 26,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:27.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Save trusted Skippy rollback correctness model cache",
+          "number": 27,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:29.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Install pinned Claude Code integration client",
+          "number": 28,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:27.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:07:02.000Z",
+          "conclusion": "success",
+          "execution_seconds": 453,
+          "name": "Run isolated Cargo tests for the batch",
+          "number": 29,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:29.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:07:02.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Report test disk usage",
+          "number": 30,
+          "phase": null,
+          "started_at": "2026-11-26T09:07:02.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:07:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Capture Rust test cache evidence",
+          "number": 31,
+          "phase": null,
+          "started_at": "2026-11-26T09:07:02.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:07:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 61,
+          "phase": null,
+          "started_at": "2026-11-26T09:07:05.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:07:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Stop containers",
+          "number": 62,
+          "phase": null,
+          "started_at": "2026-11-26T09:07:05.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:07:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 63,
+          "phase": null,
+          "started_at": "2026-11-26T09:07:07.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T09:06:20.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T08:57:10.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 548,
+      "id": 139797995896,
+      "name": "Linux / Rust tests / Rust tests (batch-3)",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561543",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:57:12.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T08:57:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T08:57:13.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:15.000Z",
+          "conclusion": "success",
+          "execution_seconds": 58,
+          "name": "Initialize containers",
+          "number": 2,
+          "phase": "container_setup",
+          "started_at": "2026-11-26T08:57:17.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:16.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:15.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 6,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:16.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:22.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve product source layout",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:22.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Verify prebuilt test environment",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:22.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:28.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Restore product-source automation",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:28.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve static ABI toolchain epoch",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:28.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 19,
+          "name": "Run ./.github/actions/restore-sccache-seed",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:28.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:47.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run ./.github/actions/configure-sccache-gha",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:47.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Resolve protected test package names",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:47.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve planned batch crates against the checked-out workspace",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:48.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:58:48.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Prepare UI placeholder",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:48.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:11.000Z",
+          "conclusion": "success",
+          "execution_seconds": 23,
+          "name": "Prepare patched llama.cpp for static ABI verification",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-11-26T08:58:48.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:21.000Z",
+          "conclusion": "success",
+          "execution_seconds": 10,
+          "name": "Check bindgen-generated FFI bindings freshness",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:11.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Download immutable static ABI input",
+          "number": 16,
+          "phase": "artifact_download",
+          "started_at": "2026-11-26T08:59:21.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Restore immutable static ABI input",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Resolve Skippy correctness model when required",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Restore Skippy correctness model cache when required",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download Skippy correctness model when required",
+          "number": 20,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Verify Skippy correctness model when required",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Save trusted Skippy correctness model cache",
+          "number": 22,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Resolve Skippy rollback correctness model when required",
+          "number": 23,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Restore Skippy rollback correctness model cache when required",
+          "number": 24,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download Skippy rollback correctness model when required",
+          "number": 25,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Verify Skippy rollback correctness model when required",
+          "number": 26,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Save trusted Skippy rollback correctness model cache",
+          "number": 27,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:25.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Install pinned Claude Code integration client",
+          "number": 28,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:06:14.000Z",
+          "conclusion": "success",
+          "execution_seconds": 409,
+          "name": "Run isolated Cargo tests for the batch",
+          "number": 29,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:25.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:06:14.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Report test disk usage",
+          "number": 30,
+          "phase": null,
+          "started_at": "2026-11-26T09:06:14.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:06:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 3,
+          "name": "Capture Rust test cache evidence",
+          "number": 31,
+          "phase": null,
+          "started_at": "2026-11-26T09:06:14.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:06:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 61,
+          "phase": null,
+          "started_at": "2026-11-26T09:06:17.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:06:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Stop containers",
+          "number": 62,
+          "phase": null,
+          "started_at": "2026-11-26T09:06:17.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:06:17.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 63,
+          "phase": null,
+          "started_at": "2026-11-26T09:06:17.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T09:03:06.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T08:57:10.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 354,
+      "id": 139797995900,
+      "name": "Linux / Rust tests / Rust tests (batch-2)",
+      "queue_seconds": 2,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561540",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T08:57:12.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T08:57:18.000Z",
+          "conclusion": "success",
+          "execution_seconds": 6,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T08:57:12.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 108,
+          "name": "Initialize containers",
+          "number": 2,
+          "phase": "container_setup",
+          "started_at": "2026-11-26T08:57:18.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Run Mesh-LLM/mesh-llm/.github/actions/audit-depot-pr-isolation@ed07043b84d720aab30e75ed2f038f7042576f16",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:06.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:06.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve product source layout",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:14.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Verify prebuilt test environment",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:16.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Restore product-source automation",
+          "number": 7,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:14.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:16.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve static ABI toolchain epoch",
+          "number": 8,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:16.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:29.000Z",
+          "conclusion": "success",
+          "execution_seconds": 13,
+          "name": "Run ./.github/actions/restore-sccache-seed",
+          "number": 9,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:16.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run ./.github/actions/configure-sccache-gha",
+          "number": 10,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:29.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve protected test package names",
+          "number": 11,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:30.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:30.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Resolve planned batch crates against the checked-out workspace",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:30.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:31.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Prepare UI placeholder",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:30.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T08:59:54.000Z",
+          "conclusion": "success",
+          "execution_seconds": 23,
+          "name": "Prepare patched llama.cpp for static ABI verification",
+          "number": 14,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:31.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 11,
+          "name": "Check bindgen-generated FFI bindings freshness",
+          "number": 15,
+          "phase": null,
+          "started_at": "2026-11-26T08:59:54.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Download immutable static ABI input",
+          "number": 16,
+          "phase": "artifact_download",
+          "started_at": "2026-11-26T09:00:05.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Restore immutable static ABI input",
+          "number": 17,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Resolve Skippy correctness model when required",
+          "number": 18,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Restore Skippy correctness model cache when required",
+          "number": 19,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download Skippy correctness model when required",
+          "number": 20,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Verify Skippy correctness model when required",
+          "number": 21,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Save trusted Skippy correctness model cache",
+          "number": 22,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Resolve Skippy rollback correctness model when required",
+          "number": 23,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Restore Skippy rollback correctness model cache when required",
+          "number": 24,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Download Skippy rollback correctness model when required",
+          "number": 25,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Verify Skippy rollback correctness model when required",
+          "number": 26,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Save trusted Skippy rollback correctness model cache",
+          "number": 27,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:00:07.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Install pinned Claude Code integration client",
+          "number": 28,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:03:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 173,
+          "name": "Run isolated Cargo tests for the batch",
+          "number": 29,
+          "phase": null,
+          "started_at": "2026-11-26T09:00:07.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:03:00.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Report test disk usage",
+          "number": 30,
+          "phase": null,
+          "started_at": "2026-11-26T09:03:00.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:03:01.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Capture Rust test cache evidence",
+          "number": 31,
+          "phase": null,
+          "started_at": "2026-11-26T09:03:00.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:03:02.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 61,
+          "phase": null,
+          "started_at": "2026-11-26T09:03:01.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:03:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 2,
+          "name": "Stop containers",
+          "number": 62,
+          "phase": null,
+          "started_at": "2026-11-26T09:03:02.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:03:04.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 63,
+          "phase": null,
+          "started_at": "2026-11-26T09:03:04.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T09:16:07.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T09:15:51.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 15,
+      "id": 139807466018,
+      "name": "Linux / CI / Linux",
+      "queue_seconds": 1,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561559",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T09:15:52.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T09:15:54.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T09:15:53.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:15:58.000Z",
+          "conclusion": "success",
+          "execution_seconds": 4,
+          "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-26T09:15:54.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:16:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 7,
+          "name": "Run ./.github/actions/prepare-ci-controller",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T09:15:58.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:16:05.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Validate planned Linux jobs",
+          "number": 4,
+          "phase": null,
+          "started_at": "2026-11-26T09:16:05.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:16:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 1,
+          "name": "Run ./.github/actions/report-ci-lane",
+          "number": 5,
+          "phase": null,
+          "started_at": "2026-11-26T09:16:05.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:16:06.000Z",
+          "conclusion": "skipped",
+          "execution_seconds": null,
+          "name": "Enforce Linux result",
+          "number": 6,
+          "phase": null,
+          "started_at": "2026-11-26T09:16:06.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:16:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+          "number": 12,
+          "phase": null,
+          "started_at": "2026-11-26T09:16:06.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:16:06.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 13,
+          "phase": null,
+          "started_at": "2026-11-26T09:16:06.000Z"
+        }
+      ]
+    },
+    {
+      "completed_at": "2026-11-26T09:16:12.000Z",
+      "conclusion": "success",
+      "created_at": "2026-11-26T09:16:08.000Z",
+      "dimensions": {
+        "arch": null,
+        "backend": null,
+        "backend_version": null,
+        "image_backend_id": null,
+        "image_environment": null,
+        "row_id": null,
+        "source": "job_name_and_runner_labels"
+      },
+      "execution_seconds": 3,
+      "id": 139807619822,
+      "name": "PR / Linux",
+      "queue_seconds": 1,
+      "reused_from_previous_attempt": false,
+      "runner": {
+        "group": "GitHub Actions",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "name": "GitHub Actions 1000561560",
+        "provider": "github-hosted",
+        "provider_source": "runner_labels"
+      },
+      "started_at": "2026-11-26T09:16:09.000Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-11-26T09:16:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Set up job",
+          "number": 1,
+          "phase": null,
+          "started_at": "2026-11-26T09:16:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:16:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Enforce Linux result",
+          "number": 2,
+          "phase": null,
+          "started_at": "2026-11-26T09:16:10.000Z"
+        },
+        {
+          "completed_at": "2026-11-26T09:16:10.000Z",
+          "conclusion": "success",
+          "execution_seconds": 0,
+          "name": "Complete job",
+          "number": 3,
+          "phase": null,
+          "started_at": "2026-11-26T09:16:10.000Z"
+        }
+      ]
+    }
+  ],
+  "repository": "Mesh-LLM/mesh-llm",
+  "run_attempt": 1,
+  "run_id": 45787026621,
+  "schema_version": 1,
+  "status": "completed",
+  "timing": {
+    "attempt_elapsed_seconds": 1353,
+    "execution_span_seconds": 1350,
+    "first_job_delay_seconds": 3,
+    "job_execution_seconds": 3311,
+    "rerun_delay_seconds": null
+  },
+  "updated_at": "2026-11-26T09:16:14.000Z",
+  "url": "https://github.com/Mesh-LLM/mesh-llm/actions/runs/45787026621/attempts/1",
+  "workflow": {
+    "id": 333343583,
+    "name": "PR · Linux",
+    "path": ".github/workflows/pr_linux.yml"
+  }
+}
