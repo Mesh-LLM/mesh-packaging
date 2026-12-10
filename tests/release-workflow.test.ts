@@ -85,6 +85,55 @@ test("identity-bound dispatch is all-or-none during legacy rollout", () => {
   assert.notEqual(run({ DISPATCH_CORRELATION_ID: "mesh-123-1-v0.78.0" }).status, 0);
 });
 
+test("split releases bind both upstream identities and restrict fixtures to dry runs", () => {
+  const meta = section(release, "      - id: meta", "      - id: matrix");
+  const guard = section(meta, "          set -euo pipefail", '          release_json=')
+    .replace(/^ {10}/gm, "");
+  const dispatch = {
+    GITHUB_EVENT_NAME: "repository_dispatch", GITHUB_RUN_ID: "123", GITHUB_RUN_ATTEMPT: "1",
+    DISPATCH_REF: "v0.81.0", DISPATCH_VERSION: "0.81.0",
+    DISPATCH_CORRELATION_ID: "mesh-123-1", DISPATCH_EXPECTED_MESH_SHA: "a".repeat(40),
+    DISPATCH_EXPECTED_MESH_ASSETS_SHA256: "b".repeat(64), DISPATCH_SKIPPY_REPOSITORY: "Mesh-LLM/skippy",
+    DISPATCH_SKIPPY_RELEASE: "v0.80.12", DISPATCH_EXPECTED_SKIPPY_CATALOG_SHA256: "c".repeat(64),
+  };
+  const run = (values: Record<string, string>) => spawnSync(
+    "bash", ["-c", `${guard}\nprintf '%s/%s/%s' "$split_release" "$skippy_release" "$repository"`],
+    { encoding: "utf8", env: { ...process.env, DISPATCH_REPOSITORY: "", INPUT_REPOSITORY: "", ...values } },
+  );
+  const bound = run(dispatch);
+  assert.equal(bound.status, 0, bound.stderr);
+  assert.equal(bound.stdout, "true/v0.80.12/Mesh-LLM/mesh-llm");
+  for (const invalid of [
+    { DISPATCH_EXPECTED_MESH_SHA: "" },
+    { DISPATCH_EXPECTED_MESH_ASSETS_SHA256: "" },
+    { DISPATCH_EXPECTED_SKIPPY_CATALOG_SHA256: "" },
+    { DISPATCH_EXPECTED_MANIFEST_SHA256: "d".repeat(64) },
+    { DISPATCH_CORRELATION_ID: "mesh-123-1-v0.81.0" },
+    { DISPATCH_REPOSITORY: "wrong/mesh-llm" },
+    { DISPATCH_SKIPPY_REPOSITORY: "wrong/skippy" },
+    { DISPATCH_INVENTORY_ARTIFACT_ID: "456" },
+    { DISPATCH_INVENTORY_FIXTURE_BASE64: "dGVzdA==" },
+  ]) {
+    assert.notEqual(run({ ...dispatch, ...invalid }).status, 0, JSON.stringify(invalid));
+  }
+  const manual = {
+    GITHUB_EVENT_NAME: "workflow_dispatch", GITHUB_RUN_ID: "123", GITHUB_RUN_ATTEMPT: "1",
+    INPUT_REF: "v0.81.0-rc.2", INPUT_VERSION: "0.81.0-rc.2",
+    INPUT_EXPECTED_MESH_SHA: "a".repeat(40), INPUT_EXPECTED_MESH_ASSETS_SHA256: "b".repeat(64),
+    INPUT_SKIPPY_RELEASE: "v0.80.11", INPUT_EXPECTED_SKIPPY_CATALOG_SHA256: "c".repeat(64),
+    INPUT_INVENTORY_FIXTURE_BASE64: "dGVzdA==",
+  };
+  assert.equal(run(manual).status, 0);
+  for (const invalid of [
+    { INPUT_DRY_RUN: "false" },
+    { INPUT_PUBLISH_IMAGES: "true" },
+    { INPUT_PUBLISH_RELEASE_ASSETS: "true" },
+    { INPUT_PUBLISH_NPM: "true" },
+  ]) {
+    assert.notEqual(run({ ...manual, ...invalid }).status, 0, JSON.stringify(invalid));
+  }
+});
+
 test("published release prerelease metadata is required and passed to the planner", () => {
   const assignment = release.split("\n").find((line) => line.trimStart().startsWith('upstream_prerelease="$('));
   assert.ok(assignment);
@@ -134,6 +183,24 @@ test("terminal readiness records exact release identity and rejects every requir
   assert.equal(success.upstream.manifest_sha256, env.MANIFEST_SHA256);
   assert.deepEqual(success.requested, { publish_images: "true", publish_release_assets: "true", publish_npm: "true" });
   assert.equal(success.results.npm_package, "success");
+  const split = {
+    SPLIT_RELEASE: "true", CORRELATION_ID: "mesh-123-1", MANIFEST_SHA256: "",
+    MESH_ASSETS_SHA256: "c".repeat(64), SKIPPY_REPOSITORY: "Mesh-LLM/skippy",
+    SKIPPY_RELEASE: "v0.80.12", SKIPPY_CATALOG_SHA256: "d".repeat(64),
+  };
+  const splitRun = run(split);
+  assert.equal(splitRun.status, 0, splitRun.stderr);
+  const splitReceipt = JSON.parse(readFileSync(resolve(cwd, "packaging-readiness.json"), "utf8"));
+  assert.equal(splitReceipt.schema, "mesh-packaging-readiness-v2");
+  assert.deepEqual(splitReceipt.upstream, {
+    repository: env.MESH_REPOSITORY, ref: env.MESH_REF, sha: env.MESH_SHA,
+    assets_sha256: split.MESH_ASSETS_SHA256,
+  });
+  assert.deepEqual(splitReceipt.skippy, {
+    repository: split.SKIPPY_REPOSITORY, release: split.SKIPPY_RELEASE,
+    catalog_sha256: split.SKIPPY_CATALOG_SHA256,
+  });
+  assert.notEqual(run({ ...split, UPSTREAM: "failure" }).status, 0);
   for (const [environment, resultField] of [
     ["NPM_ADDONS", "npm_addons"], ["NPM_PACKAGE", "npm_package"], ["NPM_PREFLIGHT", "npm_preflight"],
   ]) {
@@ -339,6 +406,18 @@ test("publication reconstructs original artifact IDs from a small verified hando
   assert.match(publisher, /cmp expected-package-matrix\.json assembled\/package-matrix\.json/);
   assert.ok(publisher.indexOf("release-handoff.ts reconstruct") < publisher.indexOf("gh release create"));
   assert.match(publisher, /environment: release/);
+});
+
+test("the verified bundle crosses jobs as a tar so file modes survive", () => {
+  const upstream = section(release, "  upstream:", "  upstream-host-invariant:");
+  assert.match(upstream, /tar -C artifacts -cf artifacts\/upstream\.tar upstream\n/);
+  assert.match(upstream, /name: \$\{\{ matrix\.upstream_artifact_id \}\}\n\s+path: artifacts\/upstream\.tar\n/);
+  const download = row.indexOf("name: ${{ fromJSON(inputs.row_json).upstream_artifact_id }}");
+  const unpack = row.indexOf("tar -C artifacts -xpf artifacts/upstream.tar");
+  const build = row.indexOf("target: native-package-artifact");
+  assert.ok(download !== -1 && download < unpack && unpack < build);
+  assert.match(row.slice(download, unpack), /^name: [^\n]+\n\s+path: artifacts\n/);
+  assert.doesNotMatch(row, /path: artifacts\/upstream\n/);
 });
 
 test("every native build receives immutable source epoch and every image selects exact package", () => {

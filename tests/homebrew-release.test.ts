@@ -65,11 +65,13 @@ test("formula rejects installed host bytes that differ from the product manifest
 
 test("formula cleanup kills and reaps a child that ignores TERM within bounded waits", () => {
   const template = readFileSync("packaging/homebrew/Formula/mesh-llm.rb.template", "utf8");
-  const method = template.match(/^  def terminate_test_process\(pid\)\n[\s\S]*?^  end$/m)?.[0];
-  assert.ok(method, "formula must provide bounded forced cleanup");
+  const cleanup = template.match(/^        stopped = %w\[TERM KILL\]\.any\? do \|signal\|\n[\s\S]*?^        flunk "mesh-llm client forced cleanup did not finish" unless stopped$/m)?.[0];
+  assert.ok(cleanup, "formula must provide bounded forced cleanup");
   const result = spawnSync("ruby", ["-e", `
 require "timeout"
-${method}
+def terminate_test_process(pid)
+${cleanup}
+end
 module Timeout
   class << self
     alias original_timeout timeout
@@ -131,7 +133,7 @@ test("formula ships the native runtime past keg relocation and proves it loads",
   // `runtime list` exits 0 and still prints a warning naming any rejected
   // runtime, so asserting on "native runtime" alone passes on a broken install.
   assert.doesNotMatch(template, /assert_match "native runtime"/);
-  assert.match(template, /assert_match "meshllm-native-runtime-darwin-aarch64-metal", runtimes/);
+  assert.match(template, /assert_match manifest\.fetch\("runtime"\)\.fetch\("id"\), runtimes/);
   assert.match(template, /refute_match "malformed native runtime", runtimes/);
   assert.match(template, /refute_match "No local native runtimes found", runtimes/);
 });

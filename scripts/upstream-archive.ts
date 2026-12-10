@@ -17,14 +17,19 @@ type Inputs = {
 };
 
 const runtimeIdPattern = /^[A-Za-z0-9][A-Za-z0-9._-]*$/;
+const vulkanToolchainMetadata = "vulkan-toolchain.json";
 
 function isRuntimeLicenseEntry(relative: string): boolean {
   return /^licenses\/[A-Za-z0-9][A-Za-z0-9._-]*$/.test(relative);
 }
 
 function isStructuralRuntimeFile(relative: string): boolean {
-  return relative === "manifest.json" || relative === "README.md"
+  return relative === "manifest.json" || relative === "README.md" || relative === "provenance.json"
     || relative.startsWith("lib/") || relative.startsWith("tools/");
+}
+
+export function isVulkanToolchainMetadata(relative: string, backend: unknown): boolean {
+  return backend === "vulkan" && relative === vulkanToolchainMetadata;
 }
 
 export function productBackendForFlavor(flavor: string): string {
@@ -188,7 +193,9 @@ function filesBelow(root: string, current = root): string[] {
   });
 }
 
-type RuntimeManifest = { runtime?: { files?: unknown; platform?: { os?: unknown; min_glibc?: unknown } } };
+type RuntimeManifest = {
+  runtime?: { backend?: { kind?: unknown }; files?: unknown; platform?: { os?: unknown; min_glibc?: unknown } };
+};
 
 function readRuntimeManifest(runtimeDir: string): RuntimeManifest {
   return JSON.parse(readFileSync(resolve(runtimeDir, "manifest.json"), "utf8"));
@@ -207,10 +214,20 @@ export function validateRuntimeMinGlibc(runtimeDir: string): string | null {
 }
 
 export async function verifyDeclaredRuntimeFiles(runtimeDir: string): Promise<string[]> {
-  const licenses = filesBelow(runtimeDir)
-    .map((path) => path.slice(runtimeDir.length + 1).replaceAll("\\", "/"))
-    .filter((relative) => !isStructuralRuntimeFile(relative)).sort();
-  const raw = readRuntimeManifest(runtimeDir)?.runtime?.files;
+  const runtime = readRuntimeManifest(runtimeDir)?.runtime;
+  const files = filesBelow(runtimeDir).map((path) => path.slice(runtimeDir.length + 1).replaceAll("\\", "/"));
+  const toolchain = files.find((relative) => isVulkanToolchainMetadata(relative, runtime?.backend?.kind));
+  if (toolchain) {
+    // Skippy adds this metadata after writing the runtime manifest and records it in provenance.
+    const provenance = JSON.parse(readFileSync(resolve(runtimeDir, "provenance.json"), "utf8"));
+    const expected = provenance?.files?.[toolchain];
+    if (typeof expected !== "string" || !/^[0-9a-f]{64}$/.test(expected)
+      || await sha256File(resolve(runtimeDir, toolchain)) !== expected) {
+      throw new Error("Vulkan toolchain metadata does not match its provenance digest");
+    }
+  }
+  const licenses = files.filter((relative) => relative !== toolchain && !isStructuralRuntimeFile(relative)).sort();
+  const raw = runtime?.files;
   const declared = raw && typeof raw === "object" && !Array.isArray(raw) ? raw as Record<string, unknown> : {};
   const declaredLicenses: string[] = [];
   for (const relative of Object.keys(declared)) {
@@ -260,7 +277,7 @@ export function sha256Tree(root: string): string {
   return digest.digest("hex");
 }
 
-function runTar(args: string[]): string {
+export function runTar(args: string[]): string {
   const result = spawnSync("tar", args, { encoding: "utf8" });
   if (result.status !== 0) throw new Error(`tar ${args[0]} failed: ${result.stderr.trim()}`);
   return result.stdout;

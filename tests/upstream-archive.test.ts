@@ -19,6 +19,7 @@ import {
   verifyAndExtract,
   verifyDeclaredRuntimeFiles,
 } from "../scripts/upstream-archive.ts";
+import { composeSplitRelease, readCatalog, releaseInventory, selectRuntime } from "../scripts/split-release.ts";
 
 test("maps versioned CUDA flavors to the product backend", () => {
   assert.equal(productBackendForFlavor("cuda-12"), "cuda");
@@ -76,6 +77,7 @@ type FixtureOptions = {
   declaredFiles?: Record<string, string>;
   licenses?: { name: string; contents: string; declare?: boolean; digest?: string }[];
   plugins?: { name: string; contents: string }[];
+  hostImports?: (hostSha256: string) => Record<string, unknown>;
 };
 
 async function fixture(t: { after(callback: () => void): void }, options: FixtureOptions = {}) {
@@ -108,6 +110,9 @@ async function fixture(t: { after(callback: () => void): void }, options: Fixtur
     ...native, runtime: { ...native.runtime, files, libraries: ["lib/libllama.so"] }, ...options.runtimeOverride,
   }));
   const hostSha256 = await sha256File(resolve(bundle, "mesh-llm"));
+  if (options.hostImports) {
+    writeFileSync(resolve(bundle, "host-imports.json"), JSON.stringify(options.hostImports(hostSha256)));
+  }
   const runtimeSha256 = sha256Tree(runtime);
   const runtimeManifestSha256 = await sha256File(resolve(runtime, "manifest.json"));
   writeFileSync(resolve(bundle, "product-manifest.json"), JSON.stringify({
@@ -149,6 +154,133 @@ test("verifies checksum, layout, extraction, and provenance", async (t) => {
     source_url: "https://example.test/archive",
     version: "0.73.1",
   });
+});
+
+test("split release inventory rejects noncanonical or ambiguous asset names", () => {
+  const sha = "a".repeat(64);
+  assert.deepEqual([...releaseInventory(Buffer.from(`${sha}  a.tar.gz\n${sha}  b.tar.gz\n`))], [
+    ["a.tar.gz", sha], ["b.tar.gz", sha],
+  ]);
+  for (const text of [
+    `${sha}  a.tar.gz`, `${sha}  a.tar.gz\r\n`, `${sha}  a.tar.gz\n\n`, `${sha}  ../a.tar.gz\n`,
+    `${sha}  b.tar.gz\n${sha}  a.tar.gz\n`, `${sha}  a.tar.gz\n${sha}  a.tar.gz\n`,
+    `${sha}  release-assets.sha256\n`, `${sha} a.tar.gz\n`,
+  ]) {
+    assert.throws(() => releaseInventory(Buffer.from(text)), /release inventory/);
+  }
+});
+
+test("composes one split CUDA product from the verified host and catalog runtime", async (t) => {
+  const hostImports = (sha: string) => ({ binary_sha256: sha, rejected_imports: [] });
+  const data = await fixture(t, { hostImports });
+  const runtimeRoot = resolve(data.directory, "skippy-stage/native-runtimes/linux-cuda12");
+  mkdirSync(resolve(runtimeRoot, "lib"), { recursive: true });
+  mkdirSync(resolve(runtimeRoot, "tools"), { recursive: true });
+  const library = resolve(runtimeRoot, "lib/libllama.so");
+  const tool = resolve(runtimeRoot, "tools/skippy-package-builder");
+  writeFileSync(library, "cuda library");
+  writeFileSync(tool, "#!/bin/sh\nexit 0\n", { mode: 0o755 });
+  const identity = {
+    ...runtimeManifest().runtime,
+    id: "linux-cuda12",
+    backend: { kind: "cuda", cuda: { toolkit_major: 12 } },
+    libraries: ["lib/libllama.so"],
+    files: { "lib/libllama.so": await sha256File(library) },
+    tools: { "tools/skippy-package-builder": await sha256File(tool) },
+  };
+  writeFileSync(resolve(runtimeRoot, "manifest.json"), JSON.stringify({ schema_version: 2, runtime: identity }));
+  const runtimeArchive = resolve(data.directory, "skippy-v1.2.0-linux-x86_64-cuda12.tar.gz");
+  const packRuntime = () => spawnSync("tar", ["-czf", runtimeArchive, "-C", resolve(data.directory, "skippy-stage"), "."]);
+  assert.equal(packRuntime().status, 0);
+  const entry = {
+    ...identity,
+    sha256: await sha256File(runtimeArchive),
+    url: `https://github.com/Mesh-LLM/skippy/releases/download/v1.2.0/${basename(runtimeArchive)}`,
+  };
+  const catalogData = { schema_version: 2, release_version: "1.2.0", skippy_abi: "7", artifacts: [entry] };
+  const catalog = readCatalog(Buffer.from(JSON.stringify(catalogData)), "v1.2.0");
+  const inventory = new Map([
+    [basename(data.archive), await sha256File(data.archive)],
+    [basename(data.checksum), await sha256File(data.checksum)],
+  ]);
+  const output = resolve(data.directory, "split-output");
+  const inputs = {
+    archive: data.archive, checksum: data.checksum, output, inventory, catalog,
+    meshTag: "v0.73.1", target: "x86_64-unknown-linux-gnu", flavor: "cuda-12", runtimeArchive,
+  };
+  await composeSplitRelease(inputs);
+  assert.equal(await sha256File(resolve(output, "mesh-llm")), data.hostSha256);
+  assert.deepEqual(JSON.parse(readFileSync(resolve(output, "host-imports.json"), "utf8")), hostImports(data.hostSha256));
+  assert.deepEqual(readdirSync(resolve(output, "native-runtimes")), [identity.id]);
+  const installed = resolve(output, "native-runtimes", identity.id);
+  assert.equal(sha256Tree(installed), sha256Tree(runtimeRoot));
+  assert.equal(statSync(resolve(installed, "tools/skippy-package-builder")).mode & 0o777, 0o755);
+  const manifest = JSON.parse(readFileSync(resolve(output, "product-manifest.json"), "utf8"));
+  assert.equal(manifest.backend, "cuda");
+  assert.equal(manifest.runtime.id, identity.id);
+  const provenance = JSON.parse(readFileSync(resolve(output, "upstream-provenance.json"), "utf8"));
+  assert.equal(provenance.runtime_archive_sha256, entry.sha256);
+  assert.equal(provenance.runtime_source_url, entry.url);
+  assert.throws(() => selectRuntime(catalog, inputs.target, "cuda-13"), /found 0/);
+  assert.throws(() => selectRuntime({ ...catalog, entries: [entry, entry] }, inputs.target, "cuda-12"), /found 2/);
+
+  const invalidOutput = resolve(data.directory, "invalid-output");
+  const rejected = { ...inputs, output: invalidOutput };
+  await assert.rejects(composeSplitRelease({ ...rejected, inventory: new Map() }), /missing from the release inventory/);
+  await assert.rejects(composeSplitRelease({ ...rejected, keepBundled: true }), /bundled runtime differs/);
+  const entryWithoutTools: Record<string, unknown> = { ...entry };
+  delete entryWithoutTools.tools;
+  await assert.rejects(
+    composeSplitRelease({ ...rejected, catalog: { ...catalog, entries: [entryWithoutTools] } }),
+    /runtime tools do not match/,
+  );
+  const unexpectedMetadata = resolve(runtimeRoot, "vulkan-toolchain.json");
+  writeFileSync(unexpectedMetadata, "{}\n");
+  assert.equal(packRuntime().status, 0);
+  const extraEntry = { ...entry, sha256: await sha256File(runtimeArchive) };
+  await assert.rejects(composeSplitRelease({ ...rejected, catalog: { ...catalog, entries: [extraEntry] } }), /vulkan-toolchain\.json/);
+  rmSync(unexpectedMetadata);
+  writeFileSync(library, "changed after catalog generation");
+  assert.equal(packRuntime().status, 0);
+  await assert.rejects(composeSplitRelease(rejected), /runtime archive does not match the catalog digest/);
+  const tamperedEntry = { ...entry, sha256: await sha256File(runtimeArchive) };
+  await assert.rejects(composeSplitRelease({ ...rejected, catalog: { ...catalog, entries: [tamperedEntry] } }), /runtime file does not match the catalog digest/);
+  assert.equal(existsSync(invalidOutput), false);
+
+  writeFileSync(library, "cuda library");
+  rmSync(tool);
+  writeFileSync(resolve(runtimeRoot, "manifest.json"), JSON.stringify({
+    schema_version: 2, runtime: { ...identity, tools: {} },
+  }));
+  assert.equal(packRuntime().status, 0);
+  const toolFreeCatalog = {
+    ...catalog, entries: [{ ...entryWithoutTools, sha256: await sha256File(runtimeArchive) }],
+  };
+  const toolFreeOutput = resolve(data.directory, "tool-free-output");
+  await composeSplitRelease({ ...inputs, output: toolFreeOutput, catalog: toolFreeCatalog });
+  assert.equal(sha256Tree(resolve(toolFreeOutput, "native-runtimes", identity.id)), sha256Tree(runtimeRoot));
+});
+
+test("accepts only root Vulkan toolchain metadata bound to runtime provenance", async (t) => {
+  const runtime = mkdtempSync(resolve(tmpdir(), "vulkan-toolchain-"));
+  t.after(() => rmSync(runtime, { recursive: true, force: true }));
+  const manifest = resolve(runtime, "manifest.json");
+  const toolchain = resolve(runtime, "vulkan-toolchain.json");
+  const provenance = resolve(runtime, "provenance.json");
+  writeFileSync(manifest, JSON.stringify({ runtime: { backend: { kind: "vulkan" } } }));
+  writeFileSync(toolchain, '{"sdk_version":"1.4.328.1"}\n');
+  writeFileSync(provenance, JSON.stringify({ files: { "vulkan-toolchain.json": await sha256File(toolchain) } }));
+  assert.deepEqual(await verifyDeclaredRuntimeFiles(runtime), []);
+
+  mkdirSync(resolve(runtime, "unknown"));
+  writeFileSync(resolve(runtime, "unknown/vulkan-toolchain.json"), "{}\n");
+  await assert.rejects(verifyDeclaredRuntimeFiles(runtime), /unknown\/vulkan-toolchain\.json/);
+  rmSync(resolve(runtime, "unknown"), { recursive: true });
+
+  writeFileSync(toolchain, '{"sdk_version":"1.4.328.2"}\n');
+  await assert.rejects(verifyDeclaredRuntimeFiles(runtime), /does not match its provenance digest/);
+  writeFileSync(provenance, "{}\n");
+  await assert.rejects(verifyDeclaredRuntimeFiles(runtime), /does not match its provenance digest/);
 });
 
 test("rejects unsafe runtime IDs before accepting runtime paths", () => {
