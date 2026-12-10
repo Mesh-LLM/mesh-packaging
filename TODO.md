@@ -6,6 +6,8 @@
   Homebrew, and npm lanes using published MeshLLM and Skippy assets with
   publication disabled, then check the v2 readiness receipt, original executable
   modes, and runtime discovery through the installed command without overrides.
+  Verify the same full validation and a matching receipt from MeshLLM's
+  authenticated repository dispatch.
   Keep legacy release validation passing.
 
 - [x] Keep runtime tools executable in native packages and images.

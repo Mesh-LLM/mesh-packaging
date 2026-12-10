@@ -210,6 +210,16 @@ jobs:
             validate_npm="$publish_npm"
             native_selector=all
             npm_selector=all
+            if [[ -n "${DISPATCH_INVENTORY_FIXTURE_BASE64:-}" ]]; then
+              # The fixture replaces the redundant version field in the dispatch payload.
+              [[ "${DISPATCH_DRY_RUN:-}" == true && "${DISPATCH_PUBLISH_IMAGES:-}" == false &&
+                 "${DISPATCH_PUBLISH_RELEASE_ASSETS:-}" == false && "${DISPATCH_PUBLISH_NPM:-}" == false &&
+                 -z "$version" && "$ref" == v*-* ]] || { echo "dispatch fixtures require a prerelease dry run with publication disabled" >&2; exit 1; }
+              inventory_fixture_base64="$DISPATCH_INVENTORY_FIXTURE_BASE64"
+              version="${ref#v}"
+              validate_homebrew=true
+              validate_npm=true
+            fi
           else
             validate_native="${INPUT_VALIDATE_NATIVE:-true}"
             validate_homebrew="${INPUT_VALIDATE_HOMEBREW:-false}"
@@ -245,7 +255,7 @@ jobs:
             [[ "$skippy_repository" == Mesh-LLM/skippy ]] || { echo "only Mesh-LLM/skippy is accepted" >&2; exit 1; }
           fi
           if [[ "$GITHUB_EVENT_NAME" == repository_dispatch ]]; then
-            [[ -z "${DISPATCH_INVENTORY_ARTIFACT_ID:-}${inventory_artifact_id:-}${DISPATCH_INVENTORY_FIXTURE_BASE64:-}${inventory_fixture_base64:-}" ]] || { echo "inventory fixtures are manual dry-run inputs only" >&2; exit 1; }
+            [[ -z "${DISPATCH_INVENTORY_ARTIFACT_ID:-}${inventory_artifact_id:-}" ]] || { echo "inventory artifact IDs are manual dry-run inputs only" >&2; exit 1; }
           fi
           if [[ "$GITHUB_EVENT_NAME" == repository_dispatch && "$split_release" == false ]]; then
             if [[ -n "${DISPATCH_EXPECTED_MESH_SHA:-}" || -n "${DISPATCH_EXPECTED_MANIFEST_SHA256:-}" || -n "${DISPATCH_CORRELATION_ID:-}" ]]; then
