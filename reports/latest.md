@@ -1,6 +1,6 @@
 # CI timing history
 
-1077 recorded attempts. 5849 separate job cohorts. 61 cohorts have a regression signal.
+1079 recorded attempts. 5854 separate job cohorts. 61 cohorts have a regression signal.
 
 Signals require at least 5 known samples in each window and a 20% median increase. Queue and execution are evaluated separately. These are observations across different commits, not proof of a cause.
 
@@ -79,8 +79,6 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 
 | Repository / workflow | Attempt | Result | Attempt elapsed | Job execution sum | Rerun delay | Observed run artifact bytes |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Mesh-LLM/mesh-llm / PR · macOS | [46087189201/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46087189201/attempts/1) | success | 199s | 193s | unknown | 0 |
-| Mesh-LLM/mesh-llm / PR · Linux | [46087189343/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46087189343/attempts/1) | failure | 508s | 670s | unknown | 16270377 |
 | Mesh-LLM/mesh-llm / PR · Quality | [46087297862/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46087297862/attempts/1) | success | 2743s | 4098s | unknown | 591202 |
 | Mesh-LLM/mesh-llm-runner-images / Build and Push Runner Images | [46102167582/1](https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1) | success | 439s | 5971s | unknown | 1281903 |
 | Mesh-LLM/mesh-llm / PR · Quality | [45910740460/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740460/attempts/2) | startup_failure | unknown | unknown | 172544s | 0 |
@@ -108,13 +106,14 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-packaging / Packaging Precheck | [48472918842/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/48472918842/attempts/1) | success | 144s | 141s | unknown | 0 |
 | Mesh-LLM/mesh-packaging / Packaging Precheck | [48473884535/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/48473884535/attempts/1) | success | 134s | 131s | unknown | 0 |
 | Mesh-LLM/mesh-packaging / Packaging · mesh-48476917841-1 | [48476970914/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/48476970914/attempts/1) | success | 1300s | 5203s | unknown | 17289940209 |
+| Mesh-LLM/mesh-llm / Release | [48517023788/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/48517023788/attempts/1) | cancelled | 3618s | 25396s | unknown | 1943531098 |
+| Mesh-LLM/mesh-llm / Release | [48517023788/2](https://github.com/Mesh-LLM/mesh-llm/actions/runs/48517023788/attempts/2) | success | 8184s | 8172s | 44361s | 1943531098 |
 | Mesh-LLM/mesh-packaging / Packaging · mesh-48517023788-2 | [48685137478/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/48685137478/attempts/1) | success | 1547s | 6464s | unknown | 17306234882 |
 
 Job execution sums include overlapping jobs and are not wall-clock durations. Artifact bytes preserve unique IDs ever observed for the whole run, including artifacts no longer listed by GitHub, and must not be summed across rerun attempts. Reused successful jobs are excluded from rerun execution. Attempt elapsed includes queueing and gaps between jobs.
 
 ## Recent failures and cancellations
 
-- [Mesh-LLM/mesh-llm 45965329113/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45965329113/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 45976027647/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976027647/attempts/1): failure.
 - [Mesh-LLM/mesh-llm 45976027732/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976027732/attempts/1): failure.
 - [Mesh-LLM/mesh-llm 45976028036/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/45976028036/attempts/1): failure.
@@ -130,7 +129,7 @@ Job execution sums include overlapping jobs and are not wall-clock durations. Ar
 - [Mesh-LLM/mesh-llm 46046341332/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46046341332/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 46046341424/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46046341424/attempts/1): action_required.
 - [Mesh-LLM/mesh-llm 46046341505/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46046341505/attempts/1): action_required.
-- [Mesh-LLM/mesh-llm 46046341621/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46046341621/attempts/1): action_required.
+- [Mesh-LLM/mesh-llm 46046341621/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46046341621/attempts/1): failure.
 - [Mesh-LLM/mesh-llm 46087189180/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46087189180/attempts/1): failure.
   - Windows / Windows products / Select Windows product runner: Select provider for the Windows product role.
   - Windows / CI / Windows: Enforce Windows result.
@@ -183,6 +182,7 @@ Job execution sums include overlapping jobs and are not wall-clock durations. Ar
   - Package and image ubuntu-rocm-7.0-amd64 / Produce native package: Verify and install package.
   - Package and image arch-cuda-13.3.1-amd64 / Produce native package: Verify and install package.
   - Packaging readiness manifest: Enforce packaging readiness.
+- [Mesh-LLM/mesh-llm 48517023788/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/48517023788/attempts/1): cancelled.
 
 ## Optional runner image producer evidence
 
