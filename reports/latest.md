@@ -1,6 +1,6 @@
 # CI timing history
 
-1076 recorded attempts. 5849 separate job cohorts. 52 cohorts have a regression signal.
+1077 recorded attempts. 5849 separate job cohorts. 61 cohorts have a regression signal.
 
 Signals require at least 5 known samples in each window and a 20% median increase. Queue and execution are evaluated separately. These are observations across different commits, not proof of a cause.
 
@@ -13,10 +13,14 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-llm / Linux / Linux product smoke / CUDA inference smoke / Skippy Inference Smoke Tests | self-hosted | execution | 117s | 192s | 63.7% | 6 / 6 |
 | Mesh-LLM/mesh-llm / Linux / Rust tests / Select Rust test runner | github-hosted | execution | 7s | 8s | 23.1% | 8 / 8 |
 | Mesh-LLM/mesh-llm / Quality / Quality / Rust Clippy (batch-1) | github-hosted | queue | 2s | 3s | 50.0% | 5 / 5 |
+| Mesh-LLM/mesh-packaging / Verify upstream Node SDK addon Linux ARM64 | github-hosted | execution | 9s | 14s | 55.6% | 5 / 5 |
 | Mesh-LLM/mesh-llm / Plan Windows | github-hosted | execution | 12s | 26s | 116.7% | 7 / 7 |
+| Mesh-LLM/mesh-packaging / Verify upstream mesh-llm- release -x86_64-unknown-linux-gnu.tar.gz | github-hosted | execution | 19s | 23s | 21.1% | 5 / 5 |
 | Mesh-LLM/mesh-llm / Quality / CI / Quality | github-hosted | execution | 10s | 15s | 50.0% | 7 / 7 |
 | Mesh-LLM/mesh-llm / macOS / Swift SDK input / Swift target (aarch64-apple-ios) | github-hosted | execution | 494s | 1328s | 168.8% | 6 / 6 |
+| Mesh-LLM/mesh-packaging / Verify Homebrew formula from upstream macOS archive | github-hosted | execution | 64s | 92s | 43.8% | 5 / 5 |
 | Mesh-LLM/mesh-llm-runner-images / prepare | github-hosted | execution | 26s | 34s | 30.8% | 5 / 5 |
+| Mesh-LLM/mesh-packaging / Verify upstream mesh-llm- release -x86_64-unknown-linux-gnu-vulkan.tar.gz | github-hosted | execution | 27s | 39s | 44.4% | 5 / 5 |
 | Mesh-LLM/mesh-llm-runner-images / Stage public rocm72 / Assemble public rocm72 index | github-hosted | queue | 2s | 3s | 50.0% | 5 / 5 |
 | Mesh-LLM/mesh-llm-runner-images / Stage public rocm72 / Assemble public rocm72 index | github-hosted | execution | 29s | 37s | 27.6% | 5 / 5 |
 | Mesh-LLM/mesh-llm / macOS / macOS checks / Select platform-check runner | github-hosted | execution | 7s | 9s | 21.4% | 6 / 6 |
@@ -28,9 +32,12 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-llm-runner-images / Stage public cpu / Assemble public cpu index | github-hosted | execution | 24s | 33s | 37.5% | 5 / 5 |
 | Mesh-LLM/mesh-llm / Plan Linux | github-hosted | execution | 14s | 25s | 75.0% | 8 / 8 |
 | Mesh-LLM/mesh-llm / Windows / CI / Windows | github-hosted | execution | 8s | 18s | 125.0% | 7 / 7 |
+| Mesh-LLM/mesh-packaging / Verify upstream Node SDK addon Windows x64 | github-hosted | execution | 11s | 15s | 36.4% | 5 / 5 |
+| Mesh-LLM/mesh-packaging / Verify upstream Node SDK addon Linux x64 | github-hosted | execution | 11s | 16s | 45.5% | 5 / 5 |
 | Mesh-LLM/mesh-llm / Linux / Linux product smoke / Model download smoke / HuggingFace download smoke | github-hosted | execution | 140s | 177s | 26.4% | 7 / 7 |
 | Mesh-LLM/mesh-llm / macOS / Swift SDK input / Swift target (aarch64-apple-darwin) | github-hosted | execution | 633s | 1083s | 71.1% | 6 / 6 |
 | Mesh-LLM/mesh-llm-runner-images / Assemble self-hosted compatibility index | github-hosted | execution | 25s | 33s | 32.0% | 5 / 5 |
+| Mesh-LLM/mesh-packaging / Verify upstream mesh-llm- release -aarch64-unknown-linux-gnu.tar.gz | github-hosted | execution | 17s | 21s | 23.5% | 5 / 5 |
 | Mesh-LLM/mesh-llm-runner-images / Stage self-hosted cuda13 / self-hosted cuda13 amd64 | github-hosted | execution | 268s | 339s | 26.5% | 5 / 5 |
 | Mesh-LLM/mesh-llm-runner-images / Validate public browser / public browser amd64 | github-hosted | queue | 2s | 3s | 25.0% | 10 / 10 |
 | Mesh-LLM/mesh-llm-runner-images / Stage public web / Assemble public web index | github-hosted | execution | 22s | 29s | 31.8% | 5 / 5 |
@@ -40,6 +47,7 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-llm-runner-images / Stage self-hosted rocm72 / Assemble self-hosted rocm72 index | github-hosted | execution | 20s | 31s | 55.0% | 5 / 5 |
 | Mesh-LLM/mesh-llm-runner-images / Stage self-hosted vulkan / Assemble self-hosted vulkan index | github-hosted | execution | 27s | 38s | 40.7% | 5 / 5 |
 | Mesh-LLM/mesh-llm-runner-images / Stage public vulkan / public vulkan amd64 | github-hosted | queue | 2s | 3s | 50.0% | 5 / 5 |
+| Mesh-LLM/mesh-packaging / Resolve immutable upstream release and matrices | github-hosted | execution | 8s | 13s | 62.5% | 5 / 5 |
 | Mesh-LLM/mesh-llm / Windows / Windows checks / Platform checks (windows-log-store) | github-hosted | queue | 2s | 1467s | 73250.0% | 7 / 7 |
 | Mesh-LLM/mesh-llm / Linux / Linux product smoke / Core inference smoke / Skippy Inference Smoke Tests | github-hosted | execution | 165s | 248s | 50.3% | 7 / 7 |
 | Mesh-LLM/mesh-llm / Windows / Windows products / Windows product (cuda) | github-hosted | execution | 129s | 165s | 27.9% | 7 / 7 |
@@ -65,12 +73,12 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-llm-runner-images / Stage public cuda13 / public cuda13 arm64 | github-hosted | queue | 4s | 5s | 25.0% | 5 / 5 |
 | Mesh-LLM/mesh-llm / macOS / Neutral macOS host / Select macOS host runner | github-hosted | queue | 2s | 3s | 25.0% | 6 / 6 |
 | Mesh-LLM/mesh-llm / macOS / Neutral macOS host / Select macOS host runner | github-hosted | execution | 7s | 9s | 38.5% | 6 / 6 |
+| Mesh-LLM/mesh-packaging / Verify upstream Node SDK addon macOS ARM64 | github-hosted | execution | 9s | 14s | 55.6% | 5 / 5 |
 
 ## Recent attempts
 
 | Repository / workflow | Attempt | Result | Attempt elapsed | Job execution sum | Rerun delay | Observed run artifact bytes |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Mesh-LLM/mesh-llm / PR · Quality | [46087189200/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46087189200/attempts/1) | cancelled | 93s | unknown | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · macOS | [46087189201/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46087189201/attempts/1) | success | 199s | 193s | unknown | 0 |
 | Mesh-LLM/mesh-llm / PR · Linux | [46087189343/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46087189343/attempts/1) | failure | 508s | 670s | unknown | 16270377 |
 | Mesh-LLM/mesh-llm / PR · Quality | [46087297862/1](https://github.com/Mesh-LLM/mesh-llm/actions/runs/46087297862/attempts/1) | success | 2743s | 4098s | unknown | 591202 |
@@ -100,6 +108,7 @@ Runner provider and backend dimensions come from labels and job names. Unknown v
 | Mesh-LLM/mesh-packaging / Packaging Precheck | [48472918842/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/48472918842/attempts/1) | success | 144s | 141s | unknown | 0 |
 | Mesh-LLM/mesh-packaging / Packaging Precheck | [48473884535/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/48473884535/attempts/1) | success | 134s | 131s | unknown | 0 |
 | Mesh-LLM/mesh-packaging / Packaging · mesh-48476917841-1 | [48476970914/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/48476970914/attempts/1) | success | 1300s | 5203s | unknown | 17289940209 |
+| Mesh-LLM/mesh-packaging / Packaging · mesh-48517023788-2 | [48685137478/1](https://github.com/Mesh-LLM/mesh-packaging/actions/runs/48685137478/attempts/1) | success | 1547s | 6464s | unknown | 17306234882 |
 
 Job execution sums include overlapping jobs and are not wall-clock durations. Artifact bytes preserve unique IDs ever observed for the whole run, including artifacts no longer listed by GitHub, and must not be summed across rerun attempts. Reused successful jobs are excluded from rerun execution. Attempt elapsed includes queueing and gaps between jobs.
 
