@@ -1,5 +1,5 @@
 {
-  "attempts": 1081,
+  "attempts": 1083,
   "cohorts": [
     {
       "baseline_samples": [
@@ -672,15 +672,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 323,
-          "job_id": 102162540677,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 286,
           "job_id": 102756736123,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -715,9 +706,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 354,
           "job_id": 128895622398,
@@ -726,7 +715,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 288,
           "job_id": 131776704150,
@@ -762,6 +753,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 426,
+          "job_id": 158999421598,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -769,15 +769,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 323,
+          "median": 336,
           "p95": 542
         },
         "candidate": {
           "count": 5,
-          "median": 354,
-          "p95": 369
+          "median": 361,
+          "p95": 426
         },
-        "change_percent": 9.597523219814242,
+        "change_percent": 7.440476190476186,
         "status": "within_threshold"
       },
       "id": "00ab2543cca8b2c9",
@@ -815,7 +815,7 @@
         "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [
@@ -3057,6 +3057,72 @@
           "count": 1,
           "median": 2,
           "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 116,
+          "job_id": 158986728067,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 5,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 116,
+          "p95": 116
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "02089667f363febf",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "cuda13",
+        "image_environment": "public",
+        "job": "Validate public cuda13 / public cuda13 arm64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 5,
+          "p95": 5
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -29835,6 +29901,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 121,
+          "job_id": 158986727804,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 121,
+          "p95": 121
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "1258e3b682bedd2d",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cpu",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "cpu",
+        "image_environment": "public",
+        "job": "Validate public cpu / public cpu amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 3,
+          "p95": 3
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 429,
           "job_id": 106066541218,
           "observed_at": "2026-09-20T10:52:22.000Z",
@@ -33736,6 +33868,72 @@
           "ubuntu-24.04"
         ],
         "workflow": ".github/workflows/pr_linux.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 42,
+          "job_id": 158986004196,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 42,
+          "p95": 42
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "1512e0798b166204",
+      "identity": {
+        "arch": null,
+        "attempt_kind": "first_attempt",
+        "backend": null,
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "Workflow and candidate policy",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
       },
       "queue": {
         "baseline": {
@@ -42985,15 +43183,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 24,
-          "job_id": 102164219623,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 32,
           "job_id": 102757483787,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -43028,9 +43217,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 26,
           "job_id": 128897062662,
@@ -43039,7 +43226,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 25,
           "job_id": 131778851360,
@@ -43075,6 +43264,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 34,
+          "job_id": 159003813616,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -43087,10 +43285,10 @@
         },
         "candidate": {
           "count": 5,
-          "median": 26,
-          "p95": 30
+          "median": 30,
+          "p95": 34
         },
-        "change_percent": -13.33333333333333,
+        "change_percent": 0,
         "status": "within_threshold"
       },
       "id": "1b6b1d82a10a8cfb",
@@ -43122,13 +43320,13 @@
         },
         "candidate": {
           "count": 5,
-          "median": 1,
+          "median": 2,
           "p95": 2
         },
-        "change_percent": -66.66666666666667,
+        "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [
@@ -65105,15 +65303,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 324,
-          "job_id": 102162540864,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 267,
           "job_id": 102756736355,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -65148,9 +65337,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 354,
           "job_id": 128895622284,
@@ -65159,7 +65346,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 302,
           "job_id": 131776703934,
@@ -65195,6 +65384,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 449,
+          "job_id": 158999421143,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -65202,15 +65400,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 324,
+          "median": 354,
           "p95": 575
         },
         "candidate": {
           "count": 5,
           "median": 353,
-          "p95": 358
+          "p95": 449
         },
-        "change_percent": 8.950617283950614,
+        "change_percent": -0.28248587570621764,
         "status": "within_threshold"
       },
       "id": "27f566db6bd9ad59",
@@ -65248,7 +65446,7 @@
         "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -71381,15 +71579,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 29,
-          "job_id": 102163221391,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 4,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 22,
           "job_id": 102757018796,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -71424,9 +71613,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 29,
           "job_id": 128896278764,
@@ -71435,7 +71622,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 32,
           "job_id": 131777346771,
@@ -71471,6 +71660,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 28,
+          "job_id": 159000437979,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -71513,18 +71711,18 @@
       "queue": {
         "baseline": {
           "count": 5,
-          "median": 4,
+          "median": 9,
           "p95": 198
         },
         "candidate": {
           "count": 5,
           "median": 2,
-          "p95": 9
+          "p95": 3
         },
-        "change_percent": -50,
+        "change_percent": -77.77777777777779,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -72263,15 +72461,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 26,
-          "job_id": 102162376388,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 22,
           "job_id": 102756658325,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -72306,9 +72495,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 34,
           "job_id": 128895469947,
@@ -72317,7 +72504,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 34,
           "job_id": 131776448529,
@@ -72353,6 +72542,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 25,
+          "job_id": 158999133765,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -72360,16 +72558,16 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 26,
-          "p95": 33
+          "median": 31,
+          "p95": 34
         },
         "candidate": {
           "count": 5,
-          "median": 34,
+          "median": 29,
           "p95": 38
         },
-        "change_percent": 30.76923076923077,
-        "status": "regression_signal"
+        "change_percent": -6.451612903225811,
+        "status": "within_threshold"
       },
       "id": "2c0ab6d826b9bc1d",
       "identity": {
@@ -72401,12 +72599,12 @@
         "candidate": {
           "count": 5,
           "median": 2,
-          "p95": 2
+          "p95": 3
         },
         "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -76963,15 +77161,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 227,
-          "job_id": 102162540800,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 5,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 160,
           "job_id": 102756735998,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -77006,9 +77195,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 64,
           "job_id": 128895622490,
@@ -77017,7 +77204,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 175,
           "job_id": 131776704596,
@@ -77053,6 +77242,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 213,
+          "job_id": 158999421201,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -77060,16 +77258,16 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 227,
+          "median": 160,
           "p95": 321
         },
         "candidate": {
           "count": 5,
-          "median": 203,
+          "median": 213,
           "p95": 252
         },
-        "change_percent": -10.572687224669608,
-        "status": "within_threshold"
+        "change_percent": 33.12500000000001,
+        "status": "regression_signal"
       },
       "id": "2e4103139f4bf80d",
       "identity": {
@@ -77101,12 +77299,12 @@
         "candidate": {
           "count": 5,
           "median": 4,
-          "p95": 160
+          "p95": 6
         },
         "change_percent": -19.999999999999996,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -77659,6 +77857,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 294,
+          "job_id": 102162541300,
+          "observed_at": "2026-09-08T17:16:07.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 34256062098,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
+        },
+        {
           "execution_seconds": 223,
           "job_id": 102756736113,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -77731,23 +77938,32 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 436,
+          "job_id": 158999421621,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 4,
-          "median": 281.5,
+          "count": 5,
+          "median": 294,
           "p95": 532
         },
         "candidate": {
-          "count": 4,
-          "median": 313.5,
-          "p95": 348
+          "count": 5,
+          "median": 326,
+          "p95": 436
         },
-        "change_percent": null,
-        "status": "insufficient_samples"
+        "change_percent": 10.88435374149659,
+        "status": "within_threshold"
       },
       "id": "2ea38db15249381b",
       "identity": {
@@ -77772,19 +77988,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 4,
-          "median": 4.5,
+          "count": 5,
+          "median": 4,
           "p95": 616
         },
         "candidate": {
-          "count": 4,
+          "count": 5,
           "median": 2,
           "p95": 3
         },
-        "change_percent": null,
-        "status": "insufficient_samples"
+        "change_percent": -50,
+        "status": "within_threshold"
       },
-      "total_samples": 9
+      "total_samples": 10
     },
     {
       "baseline_samples": [],
@@ -86227,15 +86443,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 359,
-          "job_id": 102162540657,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 253,
           "job_id": 102756736382,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -86270,9 +86477,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 213,
           "job_id": 128895622478,
@@ -86281,7 +86486,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 303,
           "job_id": 131776703952,
@@ -86317,6 +86524,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 449,
+          "job_id": 158999421311,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -86324,16 +86540,16 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 351,
+          "median": 253,
           "p95": 581
         },
         "candidate": {
           "count": 5,
-          "median": 303,
-          "p95": 370
+          "median": 341,
+          "p95": 449
         },
-        "change_percent": -13.675213675213671,
-        "status": "within_threshold"
+        "change_percent": 34.78260869565217,
+        "status": "regression_signal"
       },
       "id": "33de8006cc4181b4",
       "identity": {
@@ -86359,18 +86575,18 @@
       "queue": {
         "baseline": {
           "count": 5,
-          "median": 3,
+          "median": 5,
           "p95": 501
         },
         "candidate": {
           "count": 5,
           "median": 2,
-          "p95": 162
+          "p95": 2
         },
-        "change_percent": -33.333333333333336,
+        "change_percent": -60,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [
@@ -90727,15 +90943,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 17,
-          "job_id": 102164388046,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 39,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 24,
           "job_id": 102757707886,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -90770,9 +90977,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 32,
           "job_id": 128897112090,
@@ -90781,7 +90986,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 27,
           "job_id": 131778768270,
@@ -90817,6 +91024,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 26,
+          "job_id": 159003773840,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -90824,15 +91040,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 24,
+          "median": 32,
           "p95": 39
         },
         "candidate": {
           "count": 5,
-          "median": 27,
+          "median": 26,
           "p95": 41
         },
-        "change_percent": 12.5,
+        "change_percent": -18.75,
         "status": "within_threshold"
       },
       "id": "361a774e89de2c14",
@@ -90870,7 +91086,7 @@
         "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -110788,6 +111004,72 @@
       "total_samples": 3
     },
     {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 121,
+          "job_id": 158986728305,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 121,
+          "p95": 121
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "421a18b8d81ff76f",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "web",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "web",
+        "image_environment": "public",
+        "job": "Validate public web / public web amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 3,
+          "p95": 3
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
       "baseline_samples": [
         {
           "execution_seconds": 8,
@@ -126146,15 +126428,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 18,
-          "job_id": 102164251232,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 23,
           "job_id": 102757562510,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -126189,9 +126462,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 33,
           "job_id": 128897044136,
@@ -126200,7 +126471,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 29,
           "job_id": 131778781011,
@@ -126236,6 +126509,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 27,
+          "job_id": 159003956446,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -126243,16 +126525,16 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 24,
+          "median": 30,
           "p95": 35
         },
         "candidate": {
           "count": 5,
-          "median": 33,
+          "median": 29,
           "p95": 40
         },
-        "change_percent": 37.5,
-        "status": "regression_signal"
+        "change_percent": -3.3333333333333326,
+        "status": "within_threshold"
       },
       "id": "4af937223df20952",
       "identity": {
@@ -126289,7 +126571,7 @@
         "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -129270,15 +129552,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 238,
-          "job_id": 102162540830,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 5,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 177,
           "job_id": 102756736072,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -129313,9 +129586,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 195,
           "job_id": 128895622419,
@@ -129324,7 +129595,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 178,
           "job_id": 131776704236,
@@ -129360,6 +129633,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 222,
+          "job_id": 158999421669,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -129367,15 +129649,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 238,
+          "median": 195,
           "p95": 436
         },
         "candidate": {
           "count": 5,
-          "median": 206,
+          "median": 216,
           "p95": 267
         },
-        "change_percent": -13.4453781512605,
+        "change_percent": 10.769230769230775,
         "status": "within_threshold"
       },
       "id": "4c5a3f1dc39385eb",
@@ -129402,18 +129684,18 @@
       "queue": {
         "baseline": {
           "count": 5,
-          "median": 5,
+          "median": 6,
           "p95": 346
         },
         "candidate": {
           "count": 5,
           "median": 4,
-          "p95": 6
+          "p95": 4
         },
-        "change_percent": -19.999999999999996,
+        "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -129764,6 +130046,72 @@
         "status": "insufficient_samples"
       },
       "total_samples": 3
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 113,
+          "job_id": 158986727747,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 5,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 113,
+          "p95": 113
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "4c83764083c083e6",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "cpu",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "cpu",
+        "image_environment": "public",
+        "job": "Validate public cpu / public cpu arm64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 5,
+          "p95": 5
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
     },
     {
       "baseline_samples": [],
@@ -134344,15 +134692,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 224,
-          "job_id": 102162542636,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 5,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 160,
           "job_id": 102756736087,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -134387,9 +134726,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 86,
           "job_id": 128895622432,
@@ -134398,7 +134735,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 187,
           "job_id": 131776704106,
@@ -134434,6 +134773,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 214,
+          "job_id": 158999421604,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -134441,16 +134789,16 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 224,
+          "median": 160,
           "p95": 323
         },
         "candidate": {
           "count": 5,
-          "median": 205,
+          "median": 214,
           "p95": 251
         },
-        "change_percent": -8.482142857142861,
-        "status": "within_threshold"
+        "change_percent": 33.74999999999999,
+        "status": "regression_signal"
       },
       "id": "4f0dd5cf0c0be627",
       "identity": {
@@ -134482,12 +134830,12 @@
         "candidate": {
           "count": 5,
           "median": 4,
-          "p95": 101
+          "p95": 4
         },
         "change_percent": -19.999999999999996,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -136028,15 +136376,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 55,
-          "job_id": 102162052739,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 58,
           "job_id": 102756463654,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -136071,9 +136410,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 49,
           "job_id": 128895255862,
@@ -136082,7 +136419,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 37,
           "job_id": 131776181527,
@@ -136118,6 +136457,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 46,
+          "job_id": 158998649570,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -136125,7 +136473,7 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 55,
+          "median": 54,
           "p95": 59
         },
         "candidate": {
@@ -136133,7 +136481,7 @@
           "median": 46,
           "p95": 51
         },
-        "change_percent": -16.36363636363637,
+        "change_percent": -14.814814814814813,
         "status": "within_threshold"
       },
       "id": "4fea46f84b081e2c",
@@ -136171,7 +136519,7 @@
         "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -141422,6 +141770,72 @@
           "ubuntu-24.04"
         ],
         "workflow": ".github/workflows/pr_quality.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 47,
+          "job_id": 158986727910,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 47,
+          "p95": 47
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "52f02795af5a0f6d",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "browser",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "browser",
+        "image_environment": "public",
+        "job": "Validate public browser / public browser amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
       },
       "queue": {
         "baseline": {
@@ -147970,15 +148384,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 119,
-          "job_id": 102162540509,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 80,
           "job_id": 102756736086,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -148013,9 +148418,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 153,
           "job_id": 128895622433,
@@ -148024,7 +148427,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 80,
           "job_id": 131776704490,
@@ -148060,6 +148465,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 94,
+          "job_id": 158999421527,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -148067,15 +148481,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 119,
+          "median": 153,
           "p95": 205
         },
         "candidate": {
           "count": 5,
           "median": 82,
-          "p95": 153
+          "p95": 94
         },
-        "change_percent": -31.092436974789916,
+        "change_percent": -46.40522875816993,
         "status": "within_threshold"
       },
       "id": "56a90d611abb4bf6",
@@ -148102,18 +148516,18 @@
       "queue": {
         "baseline": {
           "count": 5,
-          "median": 2,
+          "median": 3,
           "p95": 658
         },
         "candidate": {
           "count": 5,
           "median": 2,
-          "p95": 3
+          "p95": 2
         },
-        "change_percent": 0,
+        "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -156788,6 +157202,72 @@
       "total_samples": 2
     },
     {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 126,
+          "job_id": 158986727930,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 126,
+          "p95": 126
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "5ba9613382a570b2",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cpu",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "cpu",
+        "image_environment": "self-hosted",
+        "job": "Validate self-hosted cpu / self-hosted cpu amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 3,
+          "p95": 3
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
       "baseline_samples": [
         {
           "execution_seconds": 133,
@@ -162847,6 +163327,72 @@
           "count": 1,
           "median": 2,
           "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 116,
+          "job_id": 158986728357,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 5,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 116,
+          "p95": 116
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "5f70d5ac5b29b4b8",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "cuda13",
+        "image_environment": "self-hosted",
+        "job": "Validate self-hosted cuda13 / self-hosted cuda13 arm64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 5,
+          "p95": 5
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -174127,6 +174673,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 21,
+          "job_id": 158986478756,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 21,
+          "p95": 21
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "66da9a4b7fee6268",
+      "identity": {
+        "arch": null,
+        "attempt_kind": "first_attempt",
+        "backend": null,
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": null,
+        "image_environment": null,
+        "job": "prepare",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 42,
           "job_id": 121583856249,
           "observed_at": "2026-10-26T12:55:47.000Z",
@@ -178492,15 +179104,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 332,
-          "job_id": 102162541011,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 258,
           "job_id": 102756736262,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -178535,9 +179138,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 366,
           "job_id": 128895622275,
@@ -178546,7 +179147,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 313,
           "job_id": 131776704322,
@@ -178582,6 +179185,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 475,
+          "job_id": 158999421438,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -178589,15 +179201,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 332,
+          "median": 342,
           "p95": 590
         },
         "candidate": {
           "count": 5,
           "median": 344,
-          "p95": 381
+          "p95": 475
         },
-        "change_percent": 3.6144578313253017,
+        "change_percent": 0.5847953216374213,
         "status": "within_threshold"
       },
       "id": "6973a8548860b0b0",
@@ -178624,7 +179236,7 @@
       "queue": {
         "baseline": {
           "count": 5,
-          "median": 3,
+          "median": 2,
           "p95": 543
         },
         "candidate": {
@@ -178632,10 +179244,10 @@
           "median": 2,
           "p95": 3
         },
-        "change_percent": -33.333333333333336,
+        "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [
@@ -180779,15 +181391,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 347,
-          "job_id": 102162541007,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 266,
           "job_id": 102756736139,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -180822,9 +181425,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 372,
           "job_id": 128895622399,
@@ -180833,7 +181434,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 294,
           "job_id": 131776704519,
@@ -180869,6 +181472,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 451,
+          "job_id": 158999421159,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -180876,15 +181488,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 347,
+          "median": 356,
           "p95": 592
         },
         "candidate": {
           "count": 5,
-          "median": 372,
-          "p95": 443
+          "median": 382,
+          "p95": 451
         },
-        "change_percent": 7.204610951008639,
+        "change_percent": 7.303370786516861,
         "status": "within_threshold"
       },
       "id": "6acdf5a53fb0a4ce",
@@ -180922,7 +181534,7 @@
         "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -183209,15 +183821,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 305,
-          "job_id": 102162541306,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 268,
           "job_id": 102756736251,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -183252,9 +183855,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 339,
           "job_id": 128895622271,
@@ -183263,7 +183864,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 299,
           "job_id": 131776704444,
@@ -183299,6 +183902,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 431,
+          "job_id": 158999421458,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -183311,10 +183923,10 @@
         },
         "candidate": {
           "count": 5,
-          "median": 339,
-          "p95": 356
+          "median": 345,
+          "p95": 431
         },
-        "change_percent": 26.49253731343284,
+        "change_percent": 28.73134328358209,
         "status": "regression_signal"
       },
       "id": "6c46df619f74dfad",
@@ -183352,7 +183964,7 @@
         "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [
@@ -187837,15 +188449,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 118,
-          "job_id": 102162540970,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 81,
           "job_id": 102756736117,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -187880,9 +188483,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 153,
           "job_id": 128895622431,
@@ -187891,7 +188492,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 88,
           "job_id": 131776704525,
@@ -187927,6 +188530,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 99,
+          "job_id": 158999421826,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -187940,7 +188552,7 @@
         "candidate": {
           "count": 5,
           "median": 88,
-          "p95": 153
+          "p95": 115
         },
         "change_percent": -17.757009345794394,
         "status": "within_threshold"
@@ -187969,18 +188581,18 @@
       "queue": {
         "baseline": {
           "count": 5,
-          "median": 2,
+          "median": 3,
           "p95": 382
         },
         "candidate": {
           "count": 5,
           "median": 2,
-          "p95": 3
+          "p95": 2
         },
-        "change_percent": 0,
+        "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -188883,6 +189495,72 @@
         "status": "insufficient_samples"
       },
       "total_samples": 4
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 117,
+          "job_id": 158986728244,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 117,
+          "p95": 117
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "6fd8d83be7da55db",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "rocm",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "rocm70",
+        "image_environment": "public",
+        "job": "Validate public rocm70 / public rocm70 amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
     },
     {
       "baseline_samples": [],
@@ -191119,6 +191797,72 @@
       "total_samples": 3
     },
     {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 114,
+          "job_id": 158986727931,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 5,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 114,
+          "p95": 114
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "70d098ea7bfd7f7c",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "cuda12",
+        "image_environment": "public",
+        "job": "Validate public cuda12 / public cuda12 arm64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 5,
+          "p95": 5
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
       "baseline_samples": [
         {
           "execution_seconds": 15,
@@ -192213,6 +192957,72 @@
         "status": "insufficient_samples"
       },
       "total_samples": 2
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 124,
+          "job_id": 158986727806,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 124,
+          "p95": 124
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "719f43800374da69",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "vulkan",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "vulkan",
+        "image_environment": "public",
+        "job": "Validate public vulkan / public vulkan amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 3,
+          "p95": 3
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
     },
     {
       "baseline_samples": [
@@ -204877,15 +205687,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 308,
-          "job_id": 102162540851,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 267,
           "job_id": 102756736050,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -204920,9 +205721,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 337,
           "job_id": 128895622394,
@@ -204931,7 +205730,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 298,
           "job_id": 131776704172,
@@ -204967,6 +205768,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 436,
+          "job_id": 158999421684,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -204979,10 +205789,10 @@
         },
         "candidate": {
           "count": 5,
-          "median": 337,
-          "p95": 366
+          "median": 348,
+          "p95": 436
         },
-        "change_percent": 25.278810408921927,
+        "change_percent": 29.368029739776947,
         "status": "regression_signal"
       },
       "id": "799a004d7bacd277",
@@ -205020,7 +205830,7 @@
         "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [
@@ -205517,15 +206327,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 322,
-          "job_id": 102162540711,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 284,
           "job_id": 102756736144,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -205560,9 +206361,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 352,
           "job_id": 128895622345,
@@ -205571,7 +206370,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 290,
           "job_id": 131776704206,
@@ -205607,6 +206408,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 427,
+          "job_id": 158999421676,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -205620,7 +206430,7 @@
         "candidate": {
           "count": 5,
           "median": 352,
-          "p95": 362
+          "p95": 427
         },
         "change_percent": 23.943661971830977,
         "status": "regression_signal"
@@ -205655,12 +206465,12 @@
         "candidate": {
           "count": 5,
           "median": 2,
-          "p95": 2
+          "p95": 3
         },
         "change_percent": -50,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -206346,6 +207156,72 @@
           "count": 1,
           "median": 3,
           "p95": 3
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 106,
+          "job_id": 158986727775,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 5,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 106,
+          "p95": 106
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "7a4985fe5a806db0",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "vulkan",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "vulkan",
+        "image_environment": "self-hosted",
+        "job": "Validate self-hosted vulkan / self-hosted vulkan arm64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 5,
+          "p95": 5
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -207836,6 +208712,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 137,
+          "job_id": 158986728025,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 137,
+          "p95": 137
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "7b2ce50144feed4c",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "cuda12",
+        "image_environment": "public",
+        "job": "Validate public cuda12 / public cuda12 amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": null,
           "job_id": 124304353222,
           "observed_at": "2026-10-30T20:46:18.000Z",
@@ -209119,15 +210061,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 293,
-          "job_id": 102162540654,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 219,
           "job_id": 102756736059,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -209162,9 +210095,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 339,
           "job_id": 128895622377,
@@ -209173,7 +210104,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 301,
           "job_id": 131776704561,
@@ -209209,6 +210142,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 433,
+          "job_id": 158999421461,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 1,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -209216,15 +210158,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 293,
+          "median": 318,
           "p95": 528
         },
         "candidate": {
           "count": 5,
           "median": 337,
-          "p95": 340
+          "p95": 433
         },
-        "change_percent": 15.017064846416384,
+        "change_percent": 5.974842767295607,
         "status": "within_threshold"
       },
       "id": "7c51b2528d7f2ca3",
@@ -209251,18 +210193,18 @@
       "queue": {
         "baseline": {
           "count": 5,
-          "median": 2,
+          "median": 3,
           "p95": 395
         },
         "candidate": {
           "count": 5,
           "median": 2,
-          "p95": 3
+          "p95": 2
         },
-        "change_percent": 0,
+        "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -209872,6 +210814,72 @@
           "count": 1,
           "median": 5,
           "p95": 5
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 133,
+          "job_id": 158986728169,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 133,
+          "p95": 133
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "7c8fb9271c0169cf",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "rocm",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "rocm70",
+        "image_environment": "self-hosted",
+        "job": "Validate self-hosted rocm70 / self-hosted rocm70 amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -213030,15 +214038,6 @@
       "baseline_samples": [
         {
           "execution_seconds": 22,
-          "job_id": 102164391686,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
-          "execution_seconds": 22,
           "job_id": 102757649980,
           "observed_at": "2026-09-10T05:28:34.000Z",
           "queue_seconds": 3,
@@ -213072,9 +214071,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 27,
           "job_id": 128897120221,
@@ -213083,7 +214080,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 41,
           "job_id": 131778858771,
@@ -213119,6 +214118,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 22,
+          "job_id": 159003977802,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -213167,12 +214175,12 @@
         "candidate": {
           "count": 5,
           "median": 2,
-          "p95": 3
+          "p95": 2
         },
         "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -222910,15 +223918,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 27,
-          "job_id": 102163229736,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 24,
           "job_id": 102757019145,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -222953,9 +223952,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 30,
           "job_id": 128896279907,
@@ -222964,7 +223961,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 23,
           "job_id": 131777297578,
@@ -223000,6 +223999,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 30,
+          "job_id": 159000386751,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -223007,7 +224015,7 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 27,
+          "median": 28,
           "p95": 32
         },
         "candidate": {
@@ -223015,7 +224023,7 @@
           "median": 29,
           "p95": 36
         },
-        "change_percent": 7.407407407407418,
+        "change_percent": 3.571428571428581,
         "status": "within_threshold"
       },
       "id": "8465742f2feacb57",
@@ -223043,17 +224051,17 @@
         "baseline": {
           "count": 5,
           "median": 3,
-          "p95": 6
+          "p95": 39
         },
         "candidate": {
           "count": 5,
           "median": 2,
-          "p95": 39
+          "p95": 3
         },
         "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [
@@ -249765,15 +250773,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 23,
-          "job_id": 102164531066,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 27,
           "job_id": 102757646979,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -249808,9 +250807,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 24,
           "job_id": 128897196297,
@@ -249819,7 +250816,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 34,
           "job_id": 131778801950,
@@ -249855,6 +250854,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 23,
+          "job_id": 159003994535,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 1,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -249908,7 +250916,7 @@
         "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [
@@ -250725,6 +251733,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 9,
+          "job_id": 102164986801,
+          "observed_at": "2026-09-08T17:16:07.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 34256062098,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
+        },
+        {
           "execution_seconds": 11,
           "job_id": 102757908027,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -250797,23 +251814,32 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 11,
+          "job_id": 159004920764,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 4,
-          "median": 10.5,
+          "count": 5,
+          "median": 10,
           "p95": 12
         },
         "candidate": {
-          "count": 4,
-          "median": 10.5,
+          "count": 5,
+          "median": 11,
           "p95": 14
         },
-        "change_percent": null,
-        "status": "insufficient_samples"
+        "change_percent": 10.000000000000009,
+        "status": "within_threshold"
       },
       "id": "9523da4fd57323b1",
       "identity": {
@@ -250838,19 +251864,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 4,
+          "count": 5,
           "median": 2,
           "p95": 3
         },
         "candidate": {
-          "count": 4,
+          "count": 5,
           "median": 2,
-          "p95": 2
+          "p95": 3
         },
-        "change_percent": null,
-        "status": "insufficient_samples"
+        "change_percent": 0,
+        "status": "within_threshold"
       },
-      "total_samples": 9
+      "total_samples": 10
     },
     {
       "baseline_samples": [
@@ -251201,6 +252227,72 @@
         "status": "insufficient_samples"
       },
       "total_samples": 2
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 100,
+          "job_id": 158986727795,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 5,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 100,
+          "p95": 100
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "955a78f641808e20",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "vulkan",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "vulkan",
+        "image_environment": "public",
+        "job": "Validate public vulkan / public vulkan arm64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 5,
+          "p95": 5
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
     },
     {
       "baseline_samples": [],
@@ -258593,15 +259685,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 19,
-          "job_id": 102164234655,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 18,
           "job_id": 102757484326,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -258636,9 +259719,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 27,
           "job_id": 128897059718,
@@ -258647,7 +259728,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 35,
           "job_id": 131778793966,
@@ -258683,6 +259766,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 22,
+          "job_id": 159003975324,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -258690,7 +259782,7 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 19,
+          "median": 25,
           "p95": 183
         },
         "candidate": {
@@ -258698,7 +259790,7 @@
           "median": 35,
           "p95": 52
         },
-        "change_percent": 84.21052631578947,
+        "change_percent": 39.99999999999999,
         "status": "regression_signal"
       },
       "id": "99cdecaf5ff750f1",
@@ -258736,7 +259828,7 @@
         "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -260841,15 +261933,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 296,
-          "job_id": 102162540585,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 4,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 241,
           "job_id": 102756736095,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -260884,9 +261967,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 336,
           "job_id": 128895622418,
@@ -260895,7 +261976,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 291,
           "job_id": 131776704682,
@@ -260931,6 +262014,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 445,
+          "job_id": 158999421782,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -260943,10 +262035,10 @@
         },
         "candidate": {
           "count": 5,
-          "median": 336,
-          "p95": 347
+          "median": 345,
+          "p95": 445
         },
-        "change_percent": 39.419087136929456,
+        "change_percent": 43.15352697095436,
         "status": "regression_signal"
       },
       "id": "9b2940dc2359892d",
@@ -260984,7 +262076,7 @@
         "change_percent": -50,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -264930,6 +266022,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 132,
+          "job_id": 158986727680,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 132,
+          "p95": 132
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "9d74e9446998abf2",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "cuda12",
+        "image_environment": "self-hosted",
+        "job": "Validate self-hosted cuda12 / self-hosted cuda12 amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 3,
+          "p95": 3
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 96,
           "job_id": 122155950542,
           "observed_at": "2026-10-27T11:07:01.000Z",
@@ -265052,6 +266210,72 @@
           "count": 1,
           "median": 2,
           "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 111,
+          "job_id": 158986728021,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 5,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 111,
+          "p95": 111
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "9d8cb79aabff90b7",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "cpu",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "cpu",
+        "image_environment": "self-hosted",
+        "job": "Validate self-hosted cpu / self-hosted cpu arm64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 5,
+          "p95": 5
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -267645,15 +268869,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 298,
-          "job_id": 102162540855,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 220,
           "job_id": 102756736150,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -267688,9 +268903,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 340,
           "job_id": 128895622437,
@@ -267699,7 +268912,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 302,
           "job_id": 131776704606,
@@ -267735,6 +268950,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 448,
+          "job_id": 158999421357,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -267747,10 +268971,10 @@
         },
         "candidate": {
           "count": 5,
-          "median": 340,
-          "p95": 346
+          "median": 345,
+          "p95": 448
         },
-        "change_percent": 48.47161572052401,
+        "change_percent": 50.655021834061145,
         "status": "regression_signal"
       },
       "id": "9f674e1e97e794f4",
@@ -267783,12 +269007,12 @@
         "candidate": {
           "count": 5,
           "median": 2,
-          "p95": 3
+          "p95": 2
         },
         "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -269728,6 +270952,72 @@
           "count": 1,
           "median": 2,
           "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 127,
+          "job_id": 158986728426,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 127,
+          "p95": 127
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "a0b1422321f004f2",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "rocm",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "rocm72",
+        "image_environment": "self-hosted",
+        "job": "Validate self-hosted rocm72 / self-hosted rocm72 amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 3,
+          "p95": 3
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -286577,6 +287867,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 120,
+          "job_id": 158986728361,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 120,
+          "p95": 120
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "aa97524962f09127",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "cuda13",
+        "image_environment": "self-hosted",
+        "job": "Validate self-hosted cuda13 / self-hosted cuda13 amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 3,
+          "p95": 3
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 186,
           "job_id": 114757175967,
           "observed_at": "2026-10-12T09:23:01.000Z",
@@ -290958,15 +292314,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 241,
-          "job_id": 102162540613,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 5,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 179,
           "job_id": 102756736219,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -291001,9 +292348,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 74,
           "job_id": 128895622495,
@@ -291012,7 +292357,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 180,
           "job_id": 131776704235,
@@ -291048,6 +292395,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 219,
+          "job_id": 158999421681,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 5,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -291055,16 +292411,16 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 241,
+          "median": 179,
           "p95": 341
         },
         "candidate": {
           "count": 5,
-          "median": 204,
+          "median": 219,
           "p95": 274
         },
-        "change_percent": -15.352697095435685,
-        "status": "within_threshold"
+        "change_percent": 22.3463687150838,
+        "status": "regression_signal"
       },
       "id": "ad2b3770b3b5459d",
       "identity": {
@@ -291096,12 +292452,12 @@
         "candidate": {
           "count": 5,
           "median": 5,
-          "p95": 134
+          "p95": 6
         },
         "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -306462,15 +307818,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 226,
-          "job_id": 102162540837,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 5,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 164,
           "job_id": 102756736016,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -306505,9 +307852,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 78,
           "job_id": 128895622515,
@@ -306516,7 +307861,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 181,
           "job_id": 131776704600,
@@ -306552,6 +307899,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 215,
+          "job_id": 158999421590,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -306559,16 +307915,16 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 226,
+          "median": 166,
           "p95": 324
         },
         "candidate": {
           "count": 5,
-          "median": 213,
+          "median": 215,
           "p95": 252
         },
-        "change_percent": -5.752212389380529,
-        "status": "within_threshold"
+        "change_percent": 29.518072289156617,
+        "status": "regression_signal"
       },
       "id": "b7263229036af8bf",
       "identity": {
@@ -306594,18 +307950,18 @@
       "queue": {
         "baseline": {
           "count": 5,
-          "median": 5,
-          "p95": 88
+          "median": 58,
+          "p95": 126
         },
         "candidate": {
           "count": 5,
           "median": 4,
-          "p95": 126
+          "p95": 6
         },
-        "change_percent": -19.999999999999996,
+        "change_percent": -93.10344827586206,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [
@@ -307776,15 +309132,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 227,
-          "job_id": 102162540811,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 5,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 161,
           "job_id": 102756736169,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -307819,9 +309166,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 193,
           "job_id": 128895622350,
@@ -307830,7 +309175,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 178,
           "job_id": 131776704503,
@@ -307866,6 +309213,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 221,
+          "job_id": 158999421377,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -307873,15 +309229,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 227,
+          "median": 193,
           "p95": 325
         },
         "candidate": {
           "count": 5,
-          "median": 205,
+          "median": 221,
           "p95": 255
         },
-        "change_percent": -9.691629955947134,
+        "change_percent": 14.507772020725396,
         "status": "within_threshold"
       },
       "id": "b7d6372f38e4da83",
@@ -307908,7 +309264,7 @@
       "queue": {
         "baseline": {
           "count": 5,
-          "median": 5,
+          "median": 4,
           "p95": 365
         },
         "candidate": {
@@ -307916,10 +309272,10 @@
           "median": 4,
           "p95": 4
         },
-        "change_percent": -19.999999999999996,
+        "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -319402,15 +320758,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 29,
-          "job_id": 102164450364,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 37,
           "job_id": 102757618390,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -319445,9 +320792,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 28,
           "job_id": 128897168162,
@@ -319456,7 +320801,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 27,
           "job_id": 131778936270,
@@ -319492,6 +320839,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 29,
+          "job_id": 159004239220,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -319534,7 +320890,7 @@
       "queue": {
         "baseline": {
           "count": 5,
-          "median": 3,
+          "median": 2,
           "p95": 50
         },
         "candidate": {
@@ -319542,10 +320898,10 @@
           "median": 2,
           "p95": 2
         },
-        "change_percent": -33.333333333333336,
+        "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -326645,15 +328001,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 32,
-          "job_id": 102164311262,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 29,
           "job_id": 102757648282,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -326688,9 +328035,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 25,
           "job_id": 128897049540,
@@ -326699,7 +328044,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 35,
           "job_id": 131778822233,
@@ -326735,6 +328082,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 27,
+          "job_id": 159003847961,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -326742,15 +328098,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 30,
+          "median": 29,
           "p95": 107
         },
         "candidate": {
           "count": 5,
-          "median": 25,
+          "median": 27,
           "p95": 35
         },
-        "change_percent": -16.666666666666664,
+        "change_percent": -6.896551724137934,
         "status": "within_threshold"
       },
       "id": "c31f01494d312600",
@@ -326788,7 +328144,7 @@
         "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [
@@ -330197,6 +331553,72 @@
         "status": "insufficient_samples"
       },
       "total_samples": 2
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 117,
+          "job_id": 158986727678,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 5,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 117,
+          "p95": 117
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "c4bcf70ae3cc3460",
+      "identity": {
+        "arch": "arm64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "cuda12",
+        "image_environment": "self-hosted",
+        "job": "Validate self-hosted cuda12 / self-hosted cuda12 arm64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 5,
+          "p95": 5
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
     },
     {
       "baseline_samples": [],
@@ -336929,6 +338351,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 35,
+          "job_id": 102164766866,
+          "observed_at": "2026-09-08T17:16:07.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 34256062098,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
+        },
+        {
           "execution_seconds": 19,
           "job_id": 102757836661,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -337001,23 +338432,32 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 33,
+          "job_id": 159004556556,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 4,
-          "median": 25,
-          "p95": 30
+          "count": 5,
+          "median": 29,
+          "p95": 35
         },
         "candidate": {
-          "count": 4,
-          "median": 26.5,
-          "p95": 32
+          "count": 5,
+          "median": 28,
+          "p95": 33
         },
-        "change_percent": null,
-        "status": "insufficient_samples"
+        "change_percent": -3.4482758620689613,
+        "status": "within_threshold"
       },
       "id": "c96b9e9fa0527271",
       "identity": {
@@ -337042,19 +338482,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 4,
+          "count": 5,
           "median": 2,
           "p95": 3
         },
         "candidate": {
-          "count": 4,
+          "count": 5,
           "median": 2,
-          "p95": 2
+          "p95": 3
         },
-        "change_percent": null,
-        "status": "insufficient_samples"
+        "change_percent": 0,
+        "status": "within_threshold"
       },
-      "total_samples": 9
+      "total_samples": 10
     },
     {
       "baseline_samples": [
@@ -347611,6 +349051,15 @@
     {
       "baseline_samples": [
         {
+          "execution_seconds": 20,
+          "job_id": 102164234185,
+          "observed_at": "2026-09-08T17:16:07.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 34256062098,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
+        },
+        {
           "execution_seconds": 35,
           "job_id": 102757511752,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -347683,23 +349132,32 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 39,
+          "job_id": 159003847733,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
       "excluded_ambiguous_samples": 0,
       "execution": {
         "baseline": {
-          "count": 4,
-          "median": 34,
+          "count": 5,
+          "median": 33,
           "p95": 35
         },
         "candidate": {
-          "count": 4,
-          "median": 27,
+          "count": 5,
+          "median": 28,
           "p95": 47
         },
-        "change_percent": null,
-        "status": "insufficient_samples"
+        "change_percent": -15.151515151515149,
+        "status": "within_threshold"
       },
       "id": "d046de3cdc439278",
       "identity": {
@@ -347724,19 +349182,19 @@
       },
       "queue": {
         "baseline": {
-          "count": 4,
+          "count": 5,
           "median": 2,
           "p95": 3
         },
         "candidate": {
-          "count": 4,
+          "count": 5,
           "median": 2,
-          "p95": 2
+          "p95": 3
         },
-        "change_percent": null,
-        "status": "insufficient_samples"
+        "change_percent": 0,
+        "status": "within_threshold"
       },
-      "total_samples": 9
+      "total_samples": 10
     },
     {
       "baseline_samples": [
@@ -352933,15 +354391,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 243,
-          "job_id": 102162540672,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 5,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 179,
           "job_id": 102756736271,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -352976,9 +354425,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 135,
           "job_id": 128895622395,
@@ -352987,7 +354434,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 175,
           "job_id": 131776704199,
@@ -353023,6 +354472,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 223,
+          "job_id": 158999421717,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -353030,16 +354488,16 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 243,
+          "median": 179,
           "p95": 387
         },
         "candidate": {
           "count": 5,
-          "median": 212,
+          "median": 223,
           "p95": 272
         },
-        "change_percent": -12.757201646090532,
-        "status": "within_threshold"
+        "change_percent": 24.581005586592177,
+        "status": "regression_signal"
       },
       "id": "d34b8f97a9db041d",
       "identity": {
@@ -353071,12 +354529,12 @@
         "candidate": {
           "count": 5,
           "median": 4,
-          "p95": 64
+          "p95": 4
         },
         "change_percent": -19.999999999999996,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -358293,6 +359751,72 @@
           "count": 1,
           "median": 1,
           "p95": 1
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 121,
+          "job_id": 158986728304,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 121,
+          "p95": 121
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "d6087c6e885125b0",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "rocm",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "rocm72",
+        "image_environment": "public",
+        "job": "Validate public rocm72 / public rocm72 amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 3,
+          "p95": 3
         },
         "change_percent": null,
         "status": "insufficient_samples"
@@ -364727,6 +366251,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 45,
+          "job_id": 158986727588,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 45,
+          "p95": 45
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "da55120c22a6f78f",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "ui",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "ui",
+        "image_environment": "public",
+        "job": "Validate public ui / public ui amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 2,
+          "p95": 2
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 9,
           "job_id": 109314108442,
           "observed_at": "2026-09-29T07:25:18.000Z",
@@ -369474,15 +371064,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 294,
-          "job_id": 102162541278,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 219,
           "job_id": 102756736019,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -369517,9 +371098,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 338,
           "job_id": 128895622351,
@@ -369528,7 +371107,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 293,
           "job_id": 131776704157,
@@ -369564,6 +371145,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 449,
+          "job_id": 158999421559,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -369571,15 +371161,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 294,
+          "median": 320,
           "p95": 523
         },
         "candidate": {
           "count": 5,
           "median": 331,
-          "p95": 353
+          "p95": 449
         },
-        "change_percent": 12.585034013605444,
+        "change_percent": 3.4375000000000044,
         "status": "within_threshold"
       },
       "id": "dcd803eb7fff7b98",
@@ -369612,12 +371202,12 @@
         "candidate": {
           "count": 5,
           "median": 2,
-          "p95": 3
+          "p95": 2
         },
         "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [
@@ -370601,15 +372191,6 @@
       "baseline_samples": [
         {
           "execution_seconds": 26,
-          "job_id": 102164288918,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
-          "execution_seconds": 26,
           "job_id": 102757655426,
           "observed_at": "2026-09-10T05:28:34.000Z",
           "queue_seconds": 2,
@@ -370643,9 +372224,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 24,
           "job_id": 128897056064,
@@ -370654,7 +372233,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 38,
           "job_id": 131778837601,
@@ -370690,6 +372271,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 29,
+          "job_id": 159003798390,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -370743,7 +372333,7 @@
         "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -388361,6 +389951,72 @@
       "baseline_samples": [],
       "candidate_samples": [
         {
+          "execution_seconds": 139,
+          "job_id": 158986728161,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 139,
+          "p95": 139
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "e8c2a039a147eec9",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "cuda",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "cuda13",
+        "image_environment": "public",
+        "job": "Validate public cuda13 / public cuda13 amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 3,
+          "p95": 3
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
           "execution_seconds": 7,
           "job_id": 117603614827,
           "observed_at": "2026-10-18T06:04:48.000Z",
@@ -397852,15 +399508,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 31,
-          "job_id": 102164394904,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 33,
           "job_id": 102757713251,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -397895,9 +399542,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 27,
           "job_id": 128897125351,
@@ -397906,7 +399551,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 36,
           "job_id": 131778762681,
@@ -397942,6 +399589,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 38,
+          "job_id": 159003751984,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -397954,10 +399610,10 @@
         },
         "candidate": {
           "count": 5,
-          "median": 31,
+          "median": 36,
           "p95": 43
         },
-        "change_percent": -6.060606060606055,
+        "change_percent": 9.090909090909083,
         "status": "within_threshold"
       },
       "id": "ed97b21cc5e94fef",
@@ -397995,7 +399651,7 @@
         "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [
@@ -398460,15 +400116,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 26,
-          "job_id": 102164602370,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 2,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 34,
           "job_id": 102757601529,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -398503,9 +400150,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 23,
           "job_id": 128897197126,
@@ -398514,7 +400159,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 27,
           "job_id": 131778866634,
@@ -398550,6 +400197,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 39,
+          "job_id": 159003976374,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 2,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -398562,10 +400218,10 @@
         },
         "candidate": {
           "count": 5,
-          "median": 26,
+          "median": 27,
           "p95": 42
         },
-        "change_percent": -10.344827586206895,
+        "change_percent": -6.896551724137934,
         "status": "within_threshold"
       },
       "id": "edfbb70c956de2b8",
@@ -398603,7 +400259,7 @@
         "change_percent": -33.333333333333336,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -403652,6 +405308,72 @@
         "status": "insufficient_samples"
       },
       "total_samples": 2
+    },
+    {
+      "baseline_samples": [],
+      "candidate_samples": [
+        {
+          "execution_seconds": 137,
+          "job_id": 158986727715,
+          "observed_at": "2026-12-23T22:05:38.000Z",
+          "queue_seconds": 3,
+          "run_attempt": 1,
+          "run_id": 51449179665,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1"
+        }
+      ],
+      "comparison_eligible": true,
+      "excluded_ambiguous_samples": 0,
+      "execution": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 137,
+          "p95": 137
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "id": "f0a760e1b6342c9f",
+      "identity": {
+        "arch": "amd64",
+        "attempt_kind": "first_attempt",
+        "backend": "vulkan",
+        "backend_version": null,
+        "branch": "fix/windows-gpu-admission-hold",
+        "conclusion": "success",
+        "event": "pull_request",
+        "image_backend_id": "vulkan",
+        "image_environment": "self-hosted",
+        "job": "Validate self-hosted vulkan / self-hosted vulkan amd64",
+        "provider": "github-hosted",
+        "repository": "Mesh-LLM/mesh-llm-runner-images",
+        "row_id": null,
+        "runner_group": "GitHub Actions",
+        "runner_labels": [
+          "ubuntu-24.04"
+        ],
+        "workflow": ".github/workflows/build-and-push.yml"
+      },
+      "queue": {
+        "baseline": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        },
+        "candidate": {
+          "count": 1,
+          "median": 3,
+          "p95": 3
+        },
+        "change_percent": null,
+        "status": "insufficient_samples"
+      },
+      "total_samples": 1
     },
     {
       "baseline_samples": [],
@@ -415796,15 +417518,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 29,
-          "job_id": 102164254499,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 3,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 23,
           "job_id": 102757488247,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -415839,9 +417552,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 34,
           "job_id": 128897064342,
@@ -415850,7 +417561,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 24,
           "job_id": 131778858563,
@@ -415886,6 +417599,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 21,
+          "job_id": 159003972432,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 1,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -415893,15 +417615,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 29,
+          "median": 30,
           "p95": 34
         },
         "candidate": {
           "count": 5,
-          "median": 34,
+          "median": 26,
           "p95": 52
         },
-        "change_percent": 17.24137931034482,
+        "change_percent": -13.33333333333333,
         "status": "within_threshold"
       },
       "id": "f813f56d1513eac3",
@@ -415928,7 +417650,7 @@
       "queue": {
         "baseline": {
           "count": 5,
-          "median": 3,
+          "median": 2,
           "p95": 166
         },
         "candidate": {
@@ -415936,10 +417658,10 @@
           "median": 2,
           "p95": 2
         },
-        "change_percent": -33.333333333333336,
+        "change_percent": 0,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -416648,15 +418370,6 @@
     {
       "baseline_samples": [
         {
-          "execution_seconds": 236,
-          "job_id": 102162541104,
-          "observed_at": "2026-09-08T17:16:07.000Z",
-          "queue_seconds": 5,
-          "run_attempt": 1,
-          "run_id": 34256062098,
-          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/34256062098/attempts/1"
-        },
-        {
           "execution_seconds": 175,
           "job_id": 102756736266,
           "observed_at": "2026-09-10T05:28:34.000Z",
@@ -416691,9 +418404,7 @@
           "run_attempt": 1,
           "run_id": 41541864277,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/41541864277/attempts/1"
-        }
-      ],
-      "candidate_samples": [
+        },
         {
           "execution_seconds": 191,
           "job_id": 128895622258,
@@ -416702,7 +418413,9 @@
           "run_attempt": 1,
           "run_id": 42534357033,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/42534357033/attempts/1"
-        },
+        }
+      ],
+      "candidate_samples": [
         {
           "execution_seconds": 181,
           "job_id": 131776704480,
@@ -416738,6 +418451,15 @@
           "run_attempt": 1,
           "run_id": 46102167582,
           "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/46102167582/attempts/1"
+        },
+        {
+          "execution_seconds": 220,
+          "job_id": 158999421444,
+          "observed_at": "2026-12-23T22:25:51.000Z",
+          "queue_seconds": 4,
+          "run_attempt": 1,
+          "run_id": 51452927336,
+          "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1"
         }
       ],
       "comparison_eligible": true,
@@ -416745,15 +418467,15 @@
       "execution": {
         "baseline": {
           "count": 5,
-          "median": 236,
+          "median": 191,
           "p95": 330
         },
         "candidate": {
           "count": 5,
-          "median": 207,
+          "median": 220,
           "p95": 269
         },
-        "change_percent": -12.288135593220339,
+        "change_percent": 15.18324607329844,
         "status": "within_threshold"
       },
       "id": "f88ba09dc9d1844e",
@@ -416786,12 +418508,12 @@
         "candidate": {
           "count": 5,
           "median": 4,
-          "p95": 5
+          "p95": 4
         },
         "change_percent": -19.999999999999996,
         "status": "within_threshold"
       },
-      "total_samples": 10
+      "total_samples": 11
     },
     {
       "baseline_samples": [],
@@ -430544,41 +432266,13 @@
     }
   ],
   "first_attempt_at": "2026-08-29T07:43:07.000Z",
-  "last_attempt_at": "2026-12-21T04:30:00.000Z",
+  "last_attempt_at": "2026-12-23T22:25:51.000Z",
   "options": {
     "minSamples": 5,
     "regressionPercent": 20,
     "window": 10
   },
   "recent_attempts": [
-    {
-      "attempt_elapsed_seconds": null,
-      "conclusion": "startup_failure",
-      "execution_span_seconds": null,
-      "first_job_delay_seconds": null,
-      "job_execution_seconds": null,
-      "observed_artifact_bytes_run_scope": 0,
-      "repository": "Mesh-LLM/mesh-llm",
-      "rerun_delay_seconds": 172544,
-      "run_attempt": 2,
-      "run_id": 45910740460,
-      "url": "https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740460/attempts/2",
-      "workflow": "PR · Quality"
-    },
-    {
-      "attempt_elapsed_seconds": null,
-      "conclusion": "startup_failure",
-      "execution_span_seconds": null,
-      "first_job_delay_seconds": null,
-      "job_execution_seconds": null,
-      "observed_artifact_bytes_run_scope": 0,
-      "repository": "Mesh-LLM/mesh-llm",
-      "rerun_delay_seconds": 172604,
-      "run_attempt": 2,
-      "run_id": 45910740703,
-      "url": "https://github.com/Mesh-LLM/mesh-llm/actions/runs/45910740703/attempts/2",
-      "workflow": "PR · Linux"
-    },
     {
       "attempt_elapsed_seconds": null,
       "conclusion": "startup_failure",
@@ -430969,6 +432663,34 @@
       "run_attempt": 1,
       "run_id": 50728485922,
       "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/50728485922/attempts/1",
+      "workflow": "Build and Push Runner Images"
+    },
+    {
+      "attempt_elapsed_seconds": 211,
+      "conclusion": "success",
+      "execution_span_seconds": 208,
+      "first_job_delay_seconds": 3,
+      "job_execution_seconds": 2703,
+      "observed_artifact_bytes_run_scope": 927444,
+      "repository": "Mesh-LLM/mesh-llm-runner-images",
+      "rerun_delay_seconds": null,
+      "run_attempt": 1,
+      "run_id": 51449179665,
+      "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51449179665/attempts/1",
+      "workflow": "Build and Push Runner Images"
+    },
+    {
+      "attempt_elapsed_seconds": 636,
+      "conclusion": "success",
+      "execution_span_seconds": 634,
+      "first_job_delay_seconds": 2,
+      "job_execution_seconds": 8244,
+      "observed_artifact_bytes_run_scope": 1370046,
+      "repository": "Mesh-LLM/mesh-llm-runner-images",
+      "rerun_delay_seconds": null,
+      "run_attempt": 1,
+      "run_id": 51452927336,
+      "url": "https://github.com/Mesh-LLM/mesh-llm-runner-images/actions/runs/51452927336/attempts/1",
       "workflow": "Build and Push Runner Images"
     }
   ],
